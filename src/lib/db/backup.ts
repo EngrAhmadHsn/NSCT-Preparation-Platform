@@ -1,0 +1,98 @@
+import {
+  db,
+  type BookmarkRecord,
+  type ChatThreadRecord,
+  type ProgressRecord,
+  type QuizAttemptRecord,
+  type ReviewCardRecord,
+  type UsageRecord,
+} from './database';
+import { clearSettings, readSettings, updateSettings } from '../settings/store';
+import { DEFAULT_SETTINGS, type Settings } from '../settings/types';
+
+export interface BackupFile {
+  app: 'nsct-prep';
+  version: 1;
+  exportedAt: string;
+  settings: Settings;
+  progress: ProgressRecord[];
+  quizAttempts: QuizAttemptRecord[];
+  reviewDeck: ReviewCardRecord[];
+  chatThreads: ChatThreadRecord[];
+  bookmarks: BookmarkRecord[];
+  usageLog: UsageRecord[];
+}
+
+/** Exports study data. API keys are excluded so a backup file is safe to share. */
+export async function exportBackup(): Promise<BackupFile> {
+  const { keys: _keys, ...settingsWithoutKeys } = readSettings();
+  void _keys;
+  return {
+    app: 'nsct-prep',
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    settings: settingsWithoutKeys as Settings,
+    progress: await db.progress.toArray(),
+    quizAttempts: await db.quizAttempts.toArray(),
+    reviewDeck: await db.reviewDeck.toArray(),
+    chatThreads: await db.chatThreads.toArray(),
+    bookmarks: await db.bookmarks.toArray(),
+    usageLog: await db.usageLog.toArray(),
+  };
+}
+
+function isBackupFile(value: unknown): value is BackupFile {
+  if (typeof value !== 'object' || value === null) return false;
+  const candidate = value as Partial<BackupFile>;
+  return candidate.app === 'nsct-prep' && candidate.version === 1;
+}
+
+export async function importBackup(raw: string): Promise<void> {
+  const parsed: unknown = JSON.parse(raw);
+  if (!isBackupFile(parsed)) throw new Error('Not an NSCT Prep backup file.');
+
+  await db.transaction(
+    'rw',
+    [db.progress, db.quizAttempts, db.reviewDeck, db.chatThreads, db.bookmarks, db.usageLog],
+    async () => {
+      await Promise.all([
+        db.progress.clear(),
+        db.quizAttempts.clear(),
+        db.reviewDeck.clear(),
+        db.chatThreads.clear(),
+        db.bookmarks.clear(),
+        db.usageLog.clear(),
+      ]);
+      await Promise.all([
+        db.progress.bulkPut(parsed.progress ?? []),
+        db.quizAttempts.bulkPut(parsed.quizAttempts ?? []),
+        db.reviewDeck.bulkPut(parsed.reviewDeck ?? []),
+        db.chatThreads.bulkPut(parsed.chatThreads ?? []),
+        db.bookmarks.bulkPut(parsed.bookmarks ?? []),
+        db.usageLog.bulkPut(parsed.usageLog ?? []),
+      ]);
+    },
+  );
+
+  const { keys: _keys, ...settingsWithoutKeys } = parsed.settings ?? DEFAULT_SETTINGS;
+  void _keys;
+  updateSettings((previous) => ({ ...settingsWithoutKeys, keys: previous.keys }) as Settings);
+}
+
+export async function eraseAllData(): Promise<void> {
+  await db.transaction(
+    'rw',
+    [db.progress, db.quizAttempts, db.reviewDeck, db.chatThreads, db.bookmarks, db.usageLog],
+    async () => {
+      await Promise.all([
+        db.progress.clear(),
+        db.quizAttempts.clear(),
+        db.reviewDeck.clear(),
+        db.chatThreads.clear(),
+        db.bookmarks.clear(),
+        db.usageLog.clear(),
+      ]);
+    },
+  );
+  clearSettings();
+}
