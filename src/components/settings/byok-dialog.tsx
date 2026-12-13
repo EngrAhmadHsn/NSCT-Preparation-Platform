@@ -15,78 +15,90 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Separator } from '@/components/ui/separator';
 import { fetchModels, testConnection, type ModelInfo } from '@/lib/ai/client';
-import { PRICING_SOURCES, PRICING_VERIFIED_AT, lookupPrice, priceKey } from '@/lib/ai/pricing';
-import { PROVIDER_ORDER, PROVIDERS } from '@/lib/ai/providers';
+import { lookupPrice } from '@/lib/ai/pricing';
+import { ENDPOINT_PRESETS, isHttpsUrl, normalizeBaseUrl, presetByBaseUrl } from '@/lib/ai/presets';
 import { updateSettings, useSettings } from '@/lib/settings/store';
-import type { ProviderId } from '@/lib/settings/types';
 
-type TestState = { provider: ProviderId; model: string; status: 'running' | 'ok' | 'error'; message: string };
+type TestState = { baseUrl: string; model: string; status: 'running' | 'ok' | 'error'; message: string };
 
 export function ByokDialog({ triggerLabel = 'API key & model' }: { triggerLabel?: string }) {
   const settings = useSettings();
-  const provider = settings.provider;
-  const definition = PROVIDERS[provider];
-  const model = settings.models[provider] ?? '';
-  const key = settings.keys[provider] ?? '';
-  const override = settings.prices[priceKey(provider, model)];
-  const knownPrice = lookupPrice(provider, model, settings.prices);
+  const { baseUrl, apiKey, model, label } = settings.byok;
+  const override = lookupPrice(model, settings.prices);
+  const preset = presetByBaseUrl(baseUrl);
 
   const [revealed, setRevealed] = useState(false);
-  const [loaded, setLoaded] = useState<{ provider: ProviderId; models: ModelInfo[] } | null>(null);
-  const [loadState, setLoadState] = useState<{ provider: ProviderId; status: 'running' | 'error'; message: string } | null>(
-    null,
-  );
+  const [loaded, setLoaded] = useState<{ baseUrl: string; models: ModelInfo[] } | null>(null);
+  const [loadState, setLoadState] = useState<{ baseUrl: string; status: 'running' | 'error'; message: string } | null>(null);
   const [test, setTest] = useState<TestState | null>(null);
 
-  const modelOptions = loaded?.provider === provider ? loaded.models : [];
-  const suggestions = modelOptions.length > 0 ? modelOptions.map((entry) => entry.id) : definition.suggestedModels;
+  const modelOptions = loaded && normalizeBaseUrl(loaded.baseUrl) === normalizeBaseUrl(baseUrl) ? loaded.models : [];
+  const suggestions = modelOptions.length > 0 ? modelOptions.map((entry) => entry.id) : (preset?.suggestedModels ?? []);
+  const baseUrlValid = isHttpsUrl(baseUrl);
 
-  function setProvider(next: ProviderId): void {
-    updateSettings({ provider: next });
+  function setBaseUrl(value: string): void {
+    updateSettings((previous) => ({ ...previous, byok: { ...previous.byok, baseUrl: value } }));
   }
 
   function setKey(value: string): void {
-    updateSettings((previous) => ({ ...previous, keys: { ...previous.keys, [provider]: value } }));
+    updateSettings((previous) => ({ ...previous, byok: { ...previous.byok, apiKey: value } }));
   }
 
   function setModel(value: string): void {
     updateSettings((previous) => {
       const info = modelOptions.find((entry) => entry.id === value);
-      const next = { ...previous, models: { ...previous.models, [provider]: value } };
+      const next = { ...previous, byok: { ...previous.byok, model: value } };
       if (info?.inputPerMillion !== undefined && info.outputPerMillion !== undefined) {
         next.prices = {
           ...previous.prices,
-          [priceKey(provider, value)]: { input: info.inputPerMillion, output: info.outputPerMillion },
+          [value]: { input: info.inputPerMillion, output: info.outputPerMillion },
         };
       }
       return next;
     });
   }
 
+  function setLabel(value: string): void {
+    updateSettings((previous) => ({ ...previous, byok: { ...previous.byok, label: value } }));
+  }
+
+  function applyPreset(presetId: string): void {
+    const next = ENDPOINT_PRESETS.find((p) => p.id === presetId);
+    if (!next) return;
+    updateSettings((previous) => ({
+      ...previous,
+      byok: {
+        ...previous.byok,
+        baseUrl: next.baseUrl || previous.byok.baseUrl,
+        label: next.id === 'custom' ? previous.byok.label || 'Custom' : next.label,
+        model: next.suggestedModels[0] ?? previous.byok.model,
+      },
+    }));
+  }
+
   function setPrice(field: 'input' | 'output', raw: string): void {
     const amount = Number(raw);
     updateSettings((previous) => {
-      const id = priceKey(provider, model);
       const prices = { ...previous.prices };
-      if (!raw.trim() || !Number.isFinite(amount) || amount < 0) {
-        delete prices[id];
+      if (!raw.trim() || !Number.isFinite(amount) || amount < 0 || !model.trim()) {
+        delete prices[model.trim()];
         return { ...previous, prices };
       }
-      const current = prices[id] ?? knownPrice ?? { input: 0, output: 0 };
-      prices[id] = { ...current, [field]: amount };
+      const current = prices[model.trim()] ?? { input: 0, output: 0 };
+      prices[model.trim()] = { ...current, [field]: amount };
       return { ...previous, prices };
     });
   }
 
   async function loadModels(): Promise<void> {
-    setLoadState({ provider, status: 'running', message: '' });
+    setLoadState({ baseUrl, status: 'running', message: '' });
     try {
-      const models = await fetchModels(provider);
-      setLoaded({ provider, models });
+      const models = await fetchModels(baseUrl, apiKey);
+      setLoaded({ baseUrl, models });
       setLoadState(null);
     } catch (error) {
       setLoadState({
-        provider,
+        baseUrl,
         status: 'error',
         message: error instanceof Error ? error.message : 'Could not load models.',
       });
@@ -94,15 +106,16 @@ export function ByokDialog({ triggerLabel = 'API key & model' }: { triggerLabel?
   }
 
   async function runTest(): Promise<void> {
-    setTest({ provider, model, status: 'running', message: '' });
-    const result = await testConnection(provider, model);
-    setTest({ provider, model, status: result.ok ? 'ok' : 'error', message: result.message });
+    setTest({ baseUrl, model, status: 'running', message: '' });
+    const result = await testConnection(baseUrl, apiKey, model);
+    setTest({ baseUrl, model, status: result.ok ? 'ok' : 'error', message: result.message });
   }
 
-  const showTest = test !== null && test.provider === provider && test.model === model;
-  const showLoadState = loadState !== null && loadState.provider === provider;
+  const showTest = test !== null && test.baseUrl === baseUrl && test.model === model;
+  const showLoadState = loadState !== null && loadState.baseUrl === baseUrl;
   const loadStatus = showLoadState ? loadState.status : null;
   const testStatus = showTest ? test.status : null;
+  const ready = baseUrlValid && Boolean(apiKey.trim()) && Boolean(model.trim());
 
   return (
     <Dialog>
@@ -113,38 +126,63 @@ export function ByokDialog({ triggerLabel = 'API key & model' }: { triggerLabel?
       </DialogTrigger>
       <DialogContent className="max-w-xl">
         <DialogHeader>
-          <DialogTitle>Bring your own API key</DialogTitle>
+          <DialogTitle>Bring your own API endpoint</DialogTitle>
           <DialogDescription>
-            Your key stays in this browser. Each request goes directly from your browser to {definition.label} —
-            there is no server in between, and nothing is stored or logged anywhere else.
+            Any OpenAI-compatible endpoint works: paste a base URL, your API key, and a model id. Requests go
+            directly from this browser to that endpoint — there is no server in between, and the key is never
+            stored anywhere else.
           </DialogDescription>
         </DialogHeader>
 
-        <div className="flex flex-wrap gap-2" role="group" aria-label="Provider">
-          {PROVIDER_ORDER.map((id) => (
-            <Button
-              key={id}
-              size="sm"
-              variant={id === provider ? 'default' : 'outline'}
-              aria-pressed={id === provider}
-              onClick={() => setProvider(id)}
-            >
-              {PROVIDERS[id].label}
-            </Button>
-          ))}
+        <div className="grid gap-2">
+          <Label htmlFor="byok-preset">Preset (optional)</Label>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Endpoint preset">
+            {ENDPOINT_PRESETS.map((p) => (
+              <Button
+                key={p.id}
+                size="sm"
+                variant={preset?.id === p.id ? 'default' : 'outline'}
+                aria-pressed={preset?.id === p.id}
+                onClick={() => applyPreset(p.id)}
+              >
+                {p.label}
+              </Button>
+            ))}
+          </div>
+        </div>
+
+        <div className="grid gap-2">
+          <Label htmlFor="byok-base-url">Base URL</Label>
+          <Input
+            id="byok-base-url"
+            type="url"
+            autoComplete="off"
+            spellCheck={false}
+            placeholder="https://api.openai.com/v1"
+            value={baseUrl}
+            onChange={(event) => setBaseUrl(event.target.value)}
+            aria-invalid={!baseUrlValid}
+          />
+          <p className="text-xs text-muted-foreground">
+            The API root, e.g. <code>https://api.openai.com/v1</code>, <code>https://api.groq.com/openai/v1</code> or
+            your own gateway. A trailing <code>/chat/completions</code> is stripped.
+          </p>
+          {!baseUrlValid ? <p className="text-xs text-destructive">Enter a valid http(s) base URL.</p> : null}
         </div>
 
         <div className="grid gap-2">
           <div className="flex items-center justify-between">
-            <Label htmlFor="byok-key">{definition.label} API key</Label>
-            <a
-              className="text-xs text-primary underline-offset-4 hover:underline"
-              href={definition.keyUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Create a key
-            </a>
+            <Label htmlFor="byok-key">API key</Label>
+            {preset?.keyUrl ? (
+              <a
+                className="text-xs text-primary underline-offset-4 hover:underline"
+                href={preset.keyUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Create a key
+              </a>
+            ) : null}
           </div>
           <div className="flex gap-2">
             <Input
@@ -152,8 +190,8 @@ export function ByokDialog({ triggerLabel = 'API key & model' }: { triggerLabel?
               type={revealed ? 'text' : 'password'}
               autoComplete="off"
               spellCheck={false}
-              placeholder={definition.keyPlaceholder}
-              value={key}
+              placeholder="sk-..."
+              value={apiKey}
               onChange={(event) => setKey(event.target.value)}
             />
             <Button
@@ -170,7 +208,7 @@ export function ByokDialog({ triggerLabel = 'API key & model' }: { triggerLabel?
         <div className="grid gap-2">
           <div className="flex items-center justify-between">
             <Label htmlFor="byok-model">Model id</Label>
-            <Button variant="ghost" size="sm" onClick={loadModels} disabled={loadStatus === 'running'}>
+            <Button variant="ghost" size="sm" onClick={loadModels} disabled={loadStatus === 'running' || !baseUrlValid}>
               {loadStatus === 'running' ? <Loader2 className="animate-spin" /> : <RefreshCw />}
               Load models
             </Button>
@@ -180,7 +218,7 @@ export function ByokDialog({ triggerLabel = 'API key & model' }: { triggerLabel?
             list="byok-model-options"
             autoComplete="off"
             spellCheck={false}
-            placeholder={definition.defaultModel ?? 'e.g. model-id from the provider docs'}
+            placeholder="e.g. gpt-4o-mini"
             value={model}
             onChange={(event) => setModel(event.target.value)}
           />
@@ -189,14 +227,28 @@ export function ByokDialog({ triggerLabel = 'API key & model' }: { triggerLabel?
               <option key={id} value={id} />
             ))}
           </datalist>
-          <p className="text-xs text-muted-foreground">{definition.notes}</p>
+          <p className="text-xs text-muted-foreground">
+            Cheap chat models are enough for tutoring and quiz generation. Loading fetches <code>{'{baseUrl}'}/models</code>.
+          </p>
           {loadStatus === 'error' ? <p className="text-xs text-destructive">{loadState?.message}</p> : null}
+        </div>
+
+        <div className="grid gap-2">
+          <Label htmlFor="byok-label">Label (optional, shown in the header)</Label>
+          <Input
+            id="byok-label"
+            autoComplete="off"
+            spellCheck={false}
+            placeholder="e.g. OpenAI, Groq, My gateway"
+            value={label}
+            onChange={(event) => setLabel(event.target.value)}
+          />
         </div>
 
         <Separator />
 
         <div className="grid gap-2">
-          <Label>Cost estimate (USD per million tokens)</Label>
+          <Label>Cost estimate (USD per million tokens, optional)</Label>
           <div className="grid grid-cols-2 gap-2">
             <div className="grid gap-1">
               <Label htmlFor="byok-price-in" className="text-xs text-muted-foreground">
@@ -206,7 +258,7 @@ export function ByokDialog({ triggerLabel = 'API key & model' }: { triggerLabel?
                 id="byok-price-in"
                 inputMode="decimal"
                 placeholder="unknown"
-                value={override?.input ?? knownPrice?.input ?? ''}
+                value={override?.input ?? ''}
                 onChange={(event) => setPrice('input', event.target.value)}
               />
             </div>
@@ -218,24 +270,20 @@ export function ByokDialog({ triggerLabel = 'API key & model' }: { triggerLabel?
                 id="byok-price-out"
                 inputMode="decimal"
                 placeholder="unknown"
-                value={override?.output ?? knownPrice?.output ?? ''}
+                value={override?.output ?? ''}
                 onChange={(event) => setPrice('output', event.target.value)}
               />
             </div>
           </div>
           <p className="text-xs text-muted-foreground">
             {override
-              ? 'Using the price you entered.'
-              : knownPrice
-                ? `Bundled price verified on ${PRICING_VERIFIED_AT}${
-                    PRICING_SOURCES[provider] ? ` from ${new URL(PRICING_SOURCES[provider]).hostname}` : ''
-                  }.`
-                : 'No price for this model yet; enter one to see cost estimates.'}
+              ? 'Using the price you entered for this model.'
+              : 'No price for this model yet; enter one to see cost estimates, or load models from an endpoint that reports pricing.'}
           </p>
         </div>
 
         <div className="flex items-center gap-3">
-          <Button onClick={runTest} disabled={!key || !model || testStatus === 'running'}>
+          <Button onClick={runTest} disabled={!ready || testStatus === 'running'}>
             {testStatus === 'running' ? <Loader2 className="animate-spin" /> : null}
             Test connection
           </Button>

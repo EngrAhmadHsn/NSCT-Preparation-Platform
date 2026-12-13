@@ -5,15 +5,16 @@ import { readSettings } from '../settings/store';
 import type { UsageFeature } from '../db/database';
 import { estimateCostUsd, lookupPrice, type TokenUsage } from './pricing';
 
-/** Records one provider call locally so the session and lifetime counters stay accurate. */
+/** Records one endpoint call locally so the session and lifetime counters stay accurate. */
 export async function recordUsage(feature: UsageFeature, usage: TokenUsage): Promise<void> {
   const settings = readSettings();
-  const model = settings.models[settings.provider] ?? '';
-  const price = lookupPrice(settings.provider, model, settings.prices);
+  const model = settings.byok.model.trim();
+  const price = lookupPrice(model, settings.prices);
+  const provider = settings.byok.label || new URL(settings.byok.baseUrl || 'https://api.openai.com/v1').hostname;
 
   await logUsage({
     startedAt: new Date().toISOString(),
-    provider: settings.provider,
+    provider,
     model,
     feature,
     inputTokens: usage.inputTokens ?? 0,

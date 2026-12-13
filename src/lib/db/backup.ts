@@ -25,13 +25,14 @@ export interface BackupFile {
 
 /** Exports study data. API keys are excluded so a backup file is safe to share. */
 export async function exportBackup(): Promise<BackupFile> {
-  const { keys: _keys, ...settingsWithoutKeys } = readSettings();
-  void _keys;
+  const settings = readSettings();
+  const { apiKey: _apiKey, ...byokWithoutKey } = settings.byok;
+  void _apiKey;
   return {
     app: 'nsct-prep',
     version: 1,
     exportedAt: new Date().toISOString(),
-    settings: settingsWithoutKeys as Settings,
+    settings: { ...settings, byok: { ...byokWithoutKey, apiKey: '' } },
     progress: await db.progress.toArray(),
     quizAttempts: await db.quizAttempts.toArray(),
     reviewDeck: await db.reviewDeck.toArray(),
@@ -74,9 +75,11 @@ export async function importBackup(raw: string): Promise<void> {
     },
   );
 
-  const { keys: _keys, ...settingsWithoutKeys } = parsed.settings ?? DEFAULT_SETTINGS;
-  void _keys;
-  updateSettings((previous) => ({ ...settingsWithoutKeys, keys: previous.keys }) as Settings);
+  const imported = parsed.settings ?? DEFAULT_SETTINGS;
+  updateSettings((previous) => ({
+    ...imported,
+    byok: { ...imported.byok, apiKey: previous.byok.apiKey },
+  }));
 }
 
 export async function eraseAllData(): Promise<void> {

@@ -52,12 +52,14 @@ at all.
   keyword fallback if the worker fails). Only the top chunks, inside a token
   budget, are sent to the model.
 - **AI (direct from the browser)**: the deployed site is a pure static
-  export, so there is no server proxy. The AI SDK calls your provider
-  directly from the browser with your own key (Anthropic uses its
-  direct-browser-access header). Errors are redacted so the key never
-  appears in messages. Works with Anthropic, Google, Groq, OpenAI, or
-  OpenRouter, on your own key. (The optional self-hosted server proxy is
-  kept under `docs/server-proxy-reference/`.)
+  export, so there is no server proxy. Bring your own endpoint: paste any
+  OpenAI-compatible **base URL** (e.g. `https://api.openai.com/v1`,
+  `https://api.groq.com/openai/v1`, `https://openrouter.ai/api/v1`, or your
+  own gateway), your API key, and a model id. The AI SDK calls
+  `{baseUrl}/chat/completions` directly from your browser; model lists come
+  from `{baseUrl}/models`. Errors are redacted so the key never appears in
+  messages. (The old optional self-hosted server proxy is kept under
+  `docs/server-proxy-reference/`.)
 - **Tutor**: answers only from the current course's chunks and notes, with
   inline `[n]` citations and a context preview showing exactly what was
   sent. Socratic by design: it asks a guiding question first instead of
@@ -97,10 +99,10 @@ storage only.
 
 ## Privacy model
 
-- Keys: browser `localStorage` only, sent directly to your chosen provider,
+- Keys: browser `localStorage` only, sent directly to your chosen endpoint,
   redacted from errors, stripped from backups.
 - Study data: IndexedDB on this device; nothing leaves except the retrieval
-  context you send to your own chosen provider when you use the tutor or
+  context you send to your own chosen endpoint when you use the tutor or
   AI practice.
 - Server: none. The deployed site is fully static; no request handler,
   cookie, or log touches your key or prompts.

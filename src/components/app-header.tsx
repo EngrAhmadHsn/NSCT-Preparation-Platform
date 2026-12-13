@@ -6,7 +6,7 @@ import { KeyRound } from 'lucide-react';
 import { ByokDialog } from '@/components/settings/byok-dialog';
 import { UsageMeter } from '@/components/settings/usage-meter';
 import { Badge } from '@/components/ui/badge';
-import { PROVIDERS } from '@/lib/ai/providers';
+import { isByokReady } from '@/lib/ai/client';
 import { useSettings } from '@/lib/settings/store';
 import { cn } from '@/lib/utils';
 
@@ -22,7 +22,7 @@ const NAV = [
 export function AppHeader() {
   const settings = useSettings();
   const pathname = usePathname();
-  const ready = Boolean(settings.keys[settings.provider]) && Boolean(settings.models[settings.provider]);
+  const ready = isByokReady();
 
   return (
     <header className="border-b border-border bg-card">
@@ -55,7 +55,7 @@ export function AppHeader() {
           <UsageMeter />
           {ready ? (
             <Badge variant="secondary">
-              {PROVIDERS[settings.provider].label} · {settings.models[settings.provider]}
+              {settings.byok.label || 'Custom'} · {settings.byok.model}
             </Badge>
           ) : (
             <Badge variant="warning">

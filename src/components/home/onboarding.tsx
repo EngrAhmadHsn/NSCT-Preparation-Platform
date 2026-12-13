@@ -4,13 +4,14 @@ import Link from 'next/link';
 import { KeyRound, MapPin } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { ByokDialog } from '@/components/settings/byok-dialog';
+import { isByokReady } from '@/lib/ai/client';
 import { useSettings } from '@/lib/settings/store';
 import { useDueReviewCount } from '@/lib/db/queries';
 
 export function Onboarding({ programmeCount }: { programmeCount: number }) {
   const settings = useSettings();
   const due = useDueReviewCount(null);
-  const hasKey = Boolean(settings.keys[settings.provider]) && Boolean(settings.models[settings.provider]);
+  const hasKey = isByokReady();
   const hasProgramme = Boolean(settings.examProfile.programme);
 
   if (hasKey && hasProgramme && due === 0) return null;

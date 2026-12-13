@@ -9,11 +9,37 @@ let cached: Settings | null = null;
 function parse(raw: string | null): Settings {
   if (!raw) return DEFAULT_SETTINGS;
   try {
-    const parsed = JSON.parse(raw) as Partial<Settings>;
+    const parsed = JSON.parse(raw) as Partial<Settings> & {
+      provider?: string;
+      models?: Record<string, string>;
+      keys?: Record<string, string>;
+    };
+    // Migrate legacy per-provider settings ({provider, keys{}, models{}}) once.
+    const legacyByok =
+      !parsed.byok && parsed.provider
+        ? {
+            baseUrl:
+              parsed.provider === 'groq'
+                ? 'https://api.groq.com/openai/v1'
+                : parsed.provider === 'openrouter'
+                  ? 'https://openrouter.ai/api/v1'
+                  : parsed.provider === 'google'
+                    ? 'https://generativelanguage.googleapis.com/v1beta/openai'
+                    : 'https://api.openai.com/v1',
+            apiKey: parsed.keys?.[parsed.provider] ?? '',
+            model: parsed.models?.[parsed.provider] ?? DEFAULT_SETTINGS.byok.model,
+            label: parsed.provider === 'custom' ? 'Custom' : parsed.provider,
+          }
+        : null;
     return {
-      provider: parsed.provider ?? DEFAULT_SETTINGS.provider,
-      models: parsed.models ?? {},
-      keys: parsed.keys ?? {},
+      byok: parsed.byok
+        ? {
+            baseUrl: parsed.byok.baseUrl ?? DEFAULT_SETTINGS.byok.baseUrl,
+            apiKey: parsed.byok.apiKey ?? '',
+            model: parsed.byok.model ?? DEFAULT_SETTINGS.byok.model,
+            label: parsed.byok.label ?? DEFAULT_SETTINGS.byok.label,
+          }
+        : (legacyByok ?? DEFAULT_SETTINGS.byok),
       prices: parsed.prices ?? {},
       examProfile: {
         programme: parsed.examProfile?.programme ?? '',

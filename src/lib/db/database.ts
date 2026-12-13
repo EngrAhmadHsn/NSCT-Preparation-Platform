@@ -1,6 +1,5 @@
 import Dexie, { type Table } from 'dexie';
 import type { UIMessage } from 'ai';
-import type { ProviderId } from '../settings/types';
 
 export type QuizMode = 'practice' | 'ai' | 'mock' | 'review';
 export type UsageFeature = 'tutor' | 'quiz' | 'mock' | 'part-b' | 'test';
@@ -64,7 +63,7 @@ export interface BookmarkRecord {
 export interface UsageRecord {
   id?: number;
   startedAt: string;
-  provider: ProviderId;
+  provider: string;
   model: string;
   feature: UsageFeature;
   inputTokens: number;
