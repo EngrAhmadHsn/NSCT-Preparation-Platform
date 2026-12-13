@@ -1,0 +1,42 @@
+import type { Metadata, Viewport } from 'next';
+import { AppHeader } from '@/components/app-header';
+import { ThemeApplier } from '@/components/theme-applier';
+import './globals.css';
+
+export const metadata: Metadata = {
+  metadataBase: new URL('https://engrahmadhsn.github.io/NSCT-Preparation-Platform/'),
+  title: {
+    default: 'NSCT 2027 Prep',
+    template: '%s · NSCT 2027 Prep',
+  },
+  description:
+    'Bring-your-own-key study app for the National Skill Competency Test (NSCT) 2027. Your API key and your progress never leave your browser.',
+  openGraph: {
+    title: 'NSCT 2027 Prep',
+    description:
+      '40-course NSCT prep: handouts, notes, source-grounded AI tutor, offline quizzes, spaced repetition and blueprint-timed mocks. Bring your own API key.',
+    type: 'website',
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#fafaf9' },
+    { media: '(prefers-color-scheme: dark)', color: '#0c0a09' },
+  ],
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <body className="min-h-dvh bg-background text-foreground antialiased">
+        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-card focus:px-3 focus:py-2 focus:text-sm">
+          Skip to main content
+        </a>
+        <ThemeApplier />
+        <AppHeader />
+        {children}
+      </body>
+    </html>
+  );
+}
