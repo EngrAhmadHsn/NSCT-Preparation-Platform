@@ -30,6 +30,10 @@ jobs:
           GITHUB_PAGES: "1"
         run: npm run build
       - uses: actions/configure-pages@v5
+        with:
+          # Creates the Pages site (workflow source) if it does not exist yet,
+          # so no manual Settings → Pages step is needed after the first push.
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
