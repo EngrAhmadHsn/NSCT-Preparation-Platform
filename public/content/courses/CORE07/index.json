@@ -1,0 +1,992 @@
+{
+  "courseId": "CORE07",
+  "nsctTitle": "Computer Networks",
+  "programme": "Computing Core",
+  "section": "I",
+  "appendix": "A",
+  "creditHours": "3(2-3)",
+  "prerequisites": "None",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Describe the key terminologies and technologies of computer networks"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Explain the services and functions provided by each layer in the Internet protocol stack."
+    },
+    {
+      "id": "CLO-3",
+      "text": "Identify various internetworking devices and protocols and their functions in a networking"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Analyze working and performance of key technologies, algorithms and protocols"
+    },
+    {
+      "id": "CLO-5",
+      "text": "Build Computer Network on various Topologies"
+    }
+  ],
+  "outline": "Introduction and protocols architecture, basic concepts of networking, network topologies, layered architecture, physical layer functionality, data link layer functionality, multiple access techniques, circuit switching and packet switching, LAN technologies, wireless networks, MAC addressing, networking devices, network layer protocols, IPv4 and IPv6, IP addressing, sub netting, CIDR, routing protocols, transport layer protocols, ports and sockets, connection establishment, flow and congestion control, application layer protocols, latest trends in computer networks.",
+  "outlineTopics": [
+    "Introduction and protocols architecture",
+    "basic concepts of networking",
+    "network topologies",
+    "layered architecture",
+    "physical layer functionality",
+    "data link layer functionality",
+    "multiple access techniques",
+    "circuit switching and packet switching",
+    "LAN technologies",
+    "wireless networks",
+    "MAC addressing",
+    "networking devices",
+    "network layer protocols",
+    "IPv4 and IPv6",
+    "IP addressing",
+    "sub netting",
+    "CIDR",
+    "routing protocols",
+    "transport layer protocols",
+    "ports and sockets",
+    "connection establishment",
+    "flow and congestion control",
+    "application layer protocols",
+    "latest trends in computer networks"
+  ],
+  "vuCode": "CS610",
+  "vuTitle": "Computer Networks",
+  "folder": "CS610_Computer_Networks",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/full_handout.pdf",
+    "bytes": 1718242,
+    "pages": 197
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lecture_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_01_Lecture_01.pdf",
+      "bytes": 213778,
+      "pages": 6,
+      "preview": "A network is defined as a system for connecting computers using a single"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Lecture_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_02_Lecture_02.pdf",
+      "bytes": 241522,
+      "pages": 5,
+      "preview": "Motivation and Tools"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Lecture_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_03_Lecture_03.pdf",
+      "bytes": 148233,
+      "pages": 2,
+      "preview": "Overview of Data Communication"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Lecture_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_04_Lecture_04.pdf",
+      "bytes": 204229,
+      "pages": 4,
+      "preview": "The previous chapters of data communication described how bits are transmitted"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Lecture_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_05_Lecture_05.pdf",
+      "bytes": 225560,
+      "pages": 6,
+      "preview": "Sometimes the special character (i-e soh and eot) may appear in data and as a part of data"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Lecture_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_06_Lecture_06.pdf",
+      "bytes": 193527,
+      "pages": 3,
+      "preview": "This operation shifts all bits to the left one position. For example in the figure"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Lecture_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_07_Lecture_07.pdf",
+      "bytes": 228773,
+      "pages": 5,
+      "preview": "The development of shared communication channels (LANs) started in 1960s and"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Lecture_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_08_Lecture_08.pdf",
+      "bytes": 230856,
+      "pages": 6,
+      "preview": "There is no central control management when computers transmit on Ethernet."
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Lecture_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_09_Lecture_09.pdf",
+      "bytes": 194351,
+      "pages": 3,
+      "preview": "We need to devise technique for delivering message through LAN medium to"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Lecture_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_10_Lecture_10.pdf",
+      "bytes": 205293,
+      "pages": 5,
+      "preview": "There are some problems with the broadcast. For every broadcast frame on the"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Lecture_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_11_Lecture_11.pdf",
+      "bytes": 199953,
+      "pages": 5,
+      "preview": "LAN data transmission speeds are typically fast relative to CPU speeds. LANs"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Lecture_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_12_Lecture_12.pdf",
+      "bytes": 239853,
+      "pages": 6,
+      "preview": "This is another standard of wiring scheme. It is commonly called 10Base-T,"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Lecture_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_13_Lecture_13.pdf",
+      "bytes": 192486,
+      "pages": 4,
+      "preview": "LAN technologies are designed to operate within the same building. However"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Lecture_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_14_Lecture_14.pdf",
+      "bytes": 176889,
+      "pages": 4,
+      "preview": "When a bridge first boots the address lists are empty (start up state). The bridge"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Lecture_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_15_Lecture_15.pdf",
+      "bytes": 215866,
+      "pages": 5,
+      "preview": "A switched LAN consists of a single electronic device that transfers frames among the"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Lecture_16.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_16_Lecture_16.pdf",
+      "bytes": 192156,
+      "pages": 5,
+      "preview": "Next hop to destination does not depend on source of packet. This phenomenon is"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Lecture_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_17_Lecture_17.pdf",
+      "bytes": 193754,
+      "pages": 5,
+      "preview": "There are basically two methods for building routing tables, which are as follows:"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Lecture_18.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_18_Lecture_18.pdf",
+      "bytes": 161653,
+      "pages": 3,
+      "preview": "LANs and WANs can both connect multiple computers, but they have different"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_Lecture_19.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_19_Lecture_19.pdf",
+      "bytes": 192527,
+      "pages": 5,
+      "preview": "An ATM network is built from interconnected ATM switches. The attachment"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Lecture_20.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_20_Lecture_20.pdf",
+      "bytes": 184998,
+      "pages": 4,
+      "preview": "ATM designers chose cells over packets because of the following reasons:"
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Lecture_21.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_21_Lecture_21.pdf",
+      "bytes": 194489,
+      "pages": 5,
+      "preview": "Virtual Private Network (VPN) combines the features of both private and public"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_Lecture_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_22_Lecture_22.pdf",
+      "bytes": 182476,
+      "pages": 3,
+      "preview": "There are two types of characteristics in case of network performance."
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_Lecture_23.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_23_Lecture_23.pdf",
+      "bytes": 216724,
+      "pages": 5,
+      "preview": "There is no single networking technology that is best for all needs. A large"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_Lecture_24.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_24_Lecture_24.pdf",
+      "bytes": 182647,
+      "pages": 3,
+      "preview": "To provide uniform addressing in Internet, protocol software defines an abstract"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_Lecture_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_25_Lecture_25.pdf",
+      "bytes": 190816,
+      "pages": 4,
+      "preview": "Whenever it handles a packet, IP software needs to separate the destination"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Lecture_26.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_26_Lecture_26.pdf",
+      "bytes": 204583,
+      "pages": 4,
+      "preview": "As the Internet grew, the original Classful addressing scheme became a limitation."
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_Lecture_27.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_27_Lecture_27.pdf",
+      "bytes": 198371,
+      "pages": 5,
+      "preview": "Protocol addresses are abstractions provided by software. Physical network"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Lecture_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_28_Lecture_28.pdf",
+      "bytes": 221072,
+      "pages": 5,
+      "preview": "It is shown in the figure below, in which T stands for Table lookup, C for Closed-"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_Lecture_29.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_29_Lecture_29.pdf",
+      "bytes": 205247,
+      "pages": 5,
+      "preview": "End-to-end delivery service is connection less. The main features of"
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Lecture_30.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_30_Lecture_30.pdf",
+      "bytes": 223980,
+      "pages": 6,
+      "preview": "It is shown in the figure below:"
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Lecture_31.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_31_Lecture_31.pdf",
+      "bytes": 214340,
+      "pages": 4,
+      "preview": "The current version of IP- Version 4 (IPV4) is 20 years old. IPV4 has shown"
+    },
+    {
+      "n": 32,
+      "lecture": 32,
+      "file": "chapters/Chapter_32_Lecture_32.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_32_Lecture_32.pdf",
+      "bytes": 195562,
+      "pages": 5,
+      "preview": "Fragmentation information is kept in separate extension header. Each fragment"
+    },
+    {
+      "n": 33,
+      "lecture": 33,
+      "file": "chapters/Chapter_33_Lecture_33.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_33_Lecture_33.pdf",
+      "bytes": 186948,
+      "pages": 3,
+      "preview": "ICMP message transport is acted upon by getting ICMP encapsulated in IP. This"
+    },
+    {
+      "n": 34,
+      "lecture": 34,
+      "file": "chapters/Chapter_34_Lecture_34.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_34_Lecture_34.pdf",
+      "bytes": 186157,
+      "pages": 4,
+      "preview": "• Provides computer-to-computer communication."
+    },
+    {
+      "n": 35,
+      "lecture": 35,
+      "file": "chapters/Chapter_35_Lecture_35.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_35_Lecture_35.pdf",
+      "bytes": 215308,
+      "pages": 4,
+      "preview": "It is shown in the figure below:"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_Lecture_36.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_36_Lecture_36.pdf",
+      "bytes": 290838,
+      "pages": 4,
+      "preview": "TCP: RELIABLE TRANSPORT SERVICE (Cont.)"
+    },
+    {
+      "n": 37,
+      "lecture": 37,
+      "file": "chapters/Chapter_37_Lecture_37.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_37_Lecture_37.pdf",
+      "bytes": 231003,
+      "pages": 4,
+      "preview": "The goal of congestion control is to avoid adding retransmissions to an already"
+    },
+    {
+      "n": 38,
+      "lecture": 38,
+      "file": "chapters/Chapter_38_Lecture_38.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_38_Lecture_38.pdf",
+      "bytes": 181570,
+      "pages": 3,
+      "preview": "There are also some variants of NAT due to some of its drawbacks."
+    },
+    {
+      "n": 39,
+      "lecture": 39,
+      "file": "chapters/Chapter_39_Lecture_39.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_39_Lecture_39.pdf",
+      "bytes": 172509,
+      "pages": 3,
+      "preview": "The forwarding and Routing are two different concepts and explained as follows:"
+    },
+    {
+      "n": 40,
+      "lecture": 40,
+      "file": "chapters/Chapter_40_Lecture_40.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_40_Lecture_40.pdf",
+      "bytes": 165017,
+      "pages": 3,
+      "preview": "As the route information protocol allows one router to exchange routing"
+    },
+    {
+      "n": 41,
+      "lecture": 41,
+      "file": "chapters/Chapter_41_Lecture_41.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_41_Lecture_41.pdf",
+      "bytes": 160808,
+      "pages": 3,
+      "preview": "Each ISP is an autonomous system that uses an Exterior Gateway Protocol to"
+    },
+    {
+      "n": 42,
+      "lecture": 42,
+      "file": "chapters/Chapter_42_Lecture_42.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_42_Lecture_42.pdf",
+      "bytes": 192128,
+      "pages": 4,
+      "preview": "The format of a RIP version 2 update messages is shown in the figure below. The"
+    },
+    {
+      "n": 43,
+      "lecture": 43,
+      "file": "chapters/Chapter_43_Lecture_43.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_43_Lecture_43.pdf",
+      "bytes": 175994,
+      "pages": 3,
+      "preview": "Internet multicast routing is difficult because internet multicast allows arbitrary"
+    },
+    {
+      "n": 44,
+      "lecture": 44,
+      "file": "chapters/Chapter_44_Lecture_44.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_44_Lecture_44.pdf",
+      "bytes": 182391,
+      "pages": 4,
+      "preview": "Several multicast protocols exist. Some of the proposed protocols are:"
+    },
+    {
+      "n": 45,
+      "lecture": 45,
+      "file": "chapters/Chapter_45_Lecture_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/chapters/Chapter_45_Lecture_45.pdf",
+      "bytes": 208196,
+      "pages": 10,
+      "preview": "(This lecture contains the summary of the topics that were covered during the course.)"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "latest_trends_in_computer_networks",
+      "kind": "missing_topics",
+      "title": "Latest Trends in Computer Networks",
+      "path": "/content/courses/CORE07/notes/missing_topics/latest_trends_in_computer_networks.md",
+      "sourceRef": "missing_topics/latest_trends_in_computer_networks.md",
+      "bytes": 4202,
+      "priority": "high"
+    },
+    {
+      "slug": "ports_and_sockets",
+      "kind": "missing_topics",
+      "title": "Ports and Sockets",
+      "path": "/content/courses/CORE07/notes/missing_topics/ports_and_sockets.md",
+      "sourceRef": "missing_topics/ports_and_sockets.md",
+      "bytes": 4360,
+      "priority": "high"
+    },
+    {
+      "slug": "subnetting",
+      "kind": "missing_topics",
+      "title": "Subnetting (IPv4 Subnet Addressing, VLSM and Aggregation)",
+      "path": "/content/courses/CORE07/notes/missing_topics/subnetting.md",
+      "sourceRef": "missing_topics/subnetting.md",
+      "bytes": 4102,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS610 Computer Networks — Official VU Lecture Playlists",
+      "path": "/content/courses/CORE07/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 194,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS610_Current_2022_Mid_Term_Paper_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_Current_2022_Mid_Term_Paper_by_VU_Stars.pdf",
+      "bytes": 1672316,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS610_Current_Paper_Subjective_Solved_By_Fatima_Ali.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_Current_Paper_Subjective_Solved_By_Fatima_Ali.pdf",
+      "bytes": 254085,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS610_MIDTERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_MIDTERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 528139,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS610_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 6843022,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS610_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_1.pdf",
+      "bytes": 6858626,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS610_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3679511,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS610_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_1.pdf",
+      "bytes": 3694113,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS610_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3482929,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS610_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3470749,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS610_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI_1.pdf",
+      "bytes": 3485279,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS610_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/quizzes-mcqs/CS610_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "bytes": 10152695,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS610_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/quizzes-mcqs/CS610_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughal.pdf",
+      "bytes": 939929,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS610_MID_Quiz_File_Spring_2022_Made_by_Zahid.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/quizzes-mcqs/CS610_MID_Quiz_File_Spring_2022_Made_by_Zahid.pdf",
+      "bytes": 489133,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS610_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/quizzes-mcqs/CS610_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 367832,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS610_Quiz_File_for_Mid_Term_SP_2023_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/quizzes-mcqs/CS610_Quiz_File_for_Mid_Term_SP_2023_by_VU_Stars.pdf",
+      "bytes": 2214682,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS610_Quiz_Solved_by_Smiling_Boy.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/quizzes-mcqs/CS610_Quiz_Solved_by_Smiling_Boy.pdf",
+      "bytes": 118206,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS610_Solved_Grand_Quiz_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/quizzes-mcqs/CS610_Solved_Grand_Quiz_2020.pdf",
+      "bytes": 160591,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS610_Solved_Quiz_2_By_Sonu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/quizzes-mcqs/CS610_Solved_Quiz_2_By_Sonu.pdf",
+      "bytes": 918953,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS610_Solved_Quiz_No_2_Reference_by_Maria_2.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/quizzes-mcqs/CS610_Solved_Quiz_No_2_Reference_by_Maria_2.docx",
+      "bytes": 2344056,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs610_quiz_2_solved_2018_nida_naz_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/quizzes-mcqs/cs610_quiz_2_solved_2018_nida_naz_1.pdf",
+      "bytes": 867910,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS610_MIDTER_MSOLVED_subjective_With_References_By_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/short-notes/CS610_MIDTER_MSOLVED_subjective_With_References_By_Moaaz.pdf",
+      "bytes": 233564,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS610_Mid_Term_Subjective_Waqar_by_VUNET.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/short-notes/CS610_Mid_Term_Subjective_Waqar_by_VUNET.pdf",
+      "bytes": 3546936,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS610_Midterm_Subjective_Papers_By_Waqar_Sidhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/short-notes/CS610_Midterm_Subjective_Papers_By_Waqar_Sidhu.pdf",
+      "bytes": 2156432,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS610_Midterm_Subjectives_by_Waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/short-notes/CS610_Midterm_Subjectives_by_Waqar_Siddhu.pdf",
+      "bytes": 2179270,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS610_Short_Notes_Mid_term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/short-notes/CS610_Short_Notes_Mid_term.pdf",
+      "bytes": 1898399,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS610_mid_Subjective_Education_Gator.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/short-notes/CS610_mid_Subjective_Education_Gator.pdf",
+      "bytes": 971731,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/Cs610_Midterm_Subjective_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/midterm/short-notes/Cs610_Midterm_Subjective_1.pdf",
+      "bytes": 1219440,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS610_FINALTERM_CURRENT_PAPER_FALL_2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/past-papers/CS610_FINALTERM_CURRENT_PAPER_FALL_2021.pdf",
+      "bytes": 502832,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS610_FINAL_TERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/past-papers/CS610_FINAL_TERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1724937,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS610_FINAL_TERM_FILE_11_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/past-papers/CS610_FINAL_TERM_FILE_11_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2830789,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS610_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/past-papers/CS610_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7106617,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS610_Finalterm_Paper_20_7_2011_Imrangee.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/past-papers/CS610_Finalterm_Paper_20_7_2011_Imrangee.doc",
+      "bytes": 23040,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS610_solved_paper.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/past-papers/CS610_solved_paper.pdf",
+      "bytes": 519306,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/Computer_Network_CS610_Fall_2012_Final_Term_Paper.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/past-papers/Computer_Network_CS610_Fall_2012_Final_Term_Paper.pdf",
+      "bytes": 339710,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/Computer_Network_CS610_Spring_2005_Final_Term_Paper.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/past-papers/Computer_Network_CS610_Spring_2005_Final_Term_Paper.pdf",
+      "bytes": 100643,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/Computer_Network_CS610_Spring_2006_Final_Term_Paper.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/past-papers/Computer_Network_CS610_Spring_2006_Final_Term_Paper.pdf",
+      "bytes": 179024,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/Computer_Network_CS610_Spring_2011_Final_Term_Paper.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/past-papers/Computer_Network_CS610_Spring_2011_Final_Term_Paper.doc",
+      "bytes": 27648,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS610_FinalTerm_MCQS_Solved_With_References_By_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/quizzes-mcqs/CS610_FinalTerm_MCQS_Solved_With_References_By_Moaaz.pdf",
+      "bytes": 247813,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS610_Final_Term_MCQs_by_waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/quizzes-mcqs/CS610_Final_Term_MCQs_by_waqar_Siddhu.pdf",
+      "bytes": 25791014,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS610_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/quizzes-mcqs/CS610_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "bytes": 2448894,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS610_Final_Term_Solved_MCQs_By_JUNAID_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/quizzes-mcqs/CS610_Final_Term_Solved_MCQs_By_JUNAID_2.pdf",
+      "bytes": 2243107,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS610_Quiz_4_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/quizzes-mcqs/CS610_Quiz_4_By_Vu_Topper_RM.pdf",
+      "bytes": 814758,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS610_Quiz_4_By_Vu_Topper_RM_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/quizzes-mcqs/CS610_Quiz_4_By_Vu_Topper_RM_2.pdf",
+      "bytes": 826078,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS610_Solved_Grand_Quiz_Spring_2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/quizzes-mcqs/CS610_Solved_Grand_Quiz_Spring_2021.pdf",
+      "bytes": 292413,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS610_Solved_MCQS_100_Correct.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/quizzes-mcqs/CS610_Solved_MCQS_100_Correct.doc",
+      "bytes": 301056,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS610_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/quizzes-mcqs/CS610_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "bytes": 6782938,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS610_Solved_MCQs_Final_Term_By_JUNAID_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/quizzes-mcqs/CS610_Solved_MCQs_Final_Term_By_JUNAID_2.pdf",
+      "bytes": 2735907,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS610_ALL_SUBJECTIVE_QUESTIONS_FRM_FINAL_TERM_FEBRUARY_2011.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/short-notes/CS610_ALL_SUBJECTIVE_QUESTIONS_FRM_FINAL_TERM_FEBRUARY_2011.doc",
+      "bytes": 20480,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS610_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/short-notes/CS610_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "bytes": 7960748,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS610_Final_Term_Subjective_by_waqar_Siddhu_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/short-notes/CS610_Final_Term_Subjective_by_waqar_Siddhu_1.pdf",
+      "bytes": 5770292,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS610_Final_term_Notes_by_Saeed_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/short-notes/CS610_Final_term_Notes_by_Saeed_VUAnswer_com.pdf",
+      "bytes": 1880986,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS610_Final_term_subjective_by_Arshad_n_Asif.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS610_Computer_Networks/supplements/final-term/short-notes/CS610_Final_term_subjective_by_Arshad_n_Asif.pdf",
+      "bytes": 932485,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 45,
+    "notes": 4,
+    "supplements": 52,
+    "mcqs": 530,
+    "mcqsWithAnswer": 358,
+    "chunks": 1070
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "courseId": "CY02",
+  "nsctTitle": "Secure Software Design And Development",
+  "programme": "BS Cyber Security",
+  "section": "II",
+  "appendix": "D",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Introduction to Cyber Security",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Comprehend software security standards, models, processes and best practices that need to be incorporated throughout the software development lifecycle."
+    },
+    {
+      "id": "CLO-2",
+      "text": "Identify insecure programming patterns and the ability to replace them with secure alternatives."
+    },
+    {
+      "id": "CLO-3",
+      "text": "Know tools for software security analysis and testing, and the ability to use them in practice and understand their capabilities and limitations."
+    }
+  ],
+  "outline": "Secure software concepts; System issues; System properties; Software Project Time Management; Software Project Costing; Software Quality Assurance; Security Concepts in the SDLC; Risk management; Security standards (e.g., coding standards, NIST standards, Federal Information Processing Standards); Best practices (e.g., OWASP development guide, OWASP code review guide, OWASP testing guide); Security methodologies (e.g., Socratic Methodology, Operationally Critical Threat, Asset, and Vulnerability Evaluation, STRIDE and DREAD, Open Source Security Testing Methodology Manual); Security frameworks (e.g., Zachman Framework, Control Objectives for Information and Related Technology, Sherwood Applied Business Security Architecture (SABSA)); Regulations-Privacy and Compliance; Security Models (e.g., BLP Confidentiality Model, Clark and Wilson Model (Access Triple Model)); Trusted Computing; Secure Software Requirements (Sources for Security Requirements, Types of Security Requirements); Secure Software Design (Design consideration, Information Technology Security Principles and Secure Design, Designing Secure Design Principles); Design Processes; Secure Software Implementation/Coding; Software Development Methodologies; Common Software Vulnerabilities and Controls; Defensive Coding Practices Concepts and Techniques; Code Vulnerabilities and Avoiding Polymorphic Malware Attacks: Buffer overflow, Format string bug, Code vulnerabilities SQL Injection, Cross-site Scripting, Cross-site Request Forgery, Session management, Replication of vulnerabilities and exploitation; Secure Software Testing; Security Testing Methodologies; Software Security Testing; Software Acceptance; Legal Protection Mechanisms; Software Deployment- Operations- Maintenance and Disposal.",
+  "outlineTopics": [
+    "Secure software concepts",
+    "System issues",
+    "System properties",
+    "Software Project Time Management",
+    "Software Project Costing",
+    "Software Quality Assurance",
+    "Security Concepts in the SDLC",
+    "Risk management",
+    "Security standards (e.g",
+    "coding standards",
+    "NIST standards",
+    "Federal Information Processing Standards)",
+    "Best practices (e.g",
+    "OWASP development guide",
+    "OWASP code review guide",
+    "OWASP testing guide)",
+    "Security methodologies (e.g",
+    "Socratic Methodology",
+    "Operationally Critical Threat",
+    "Asset",
+    "and Vulnerability Evaluation",
+    "STRIDE and DREAD",
+    "Open Source Security Testing Methodology Manual)",
+    "Security frameworks (e.g",
+    "Zachman Framework",
+    "Control Objectives for Information and Related Technology",
+    "Sherwood Applied Business Security Architecture (SABSA))",
+    "Regulations-Privacy and Compliance",
+    "Security Models (e.g",
+    "BLP Confidentiality Model",
+    "Clark and Wilson Model (Access Triple Model))",
+    "Trusted Computing",
+    "Secure Software Requirements (Sources for Security Requirements",
+    "Types of Security Requirements)",
+    "Secure Software Design (Design consideration",
+    "Information Technology Security Principles and Secure Design",
+    "Designing Secure Design Principles)",
+    "Design Processes",
+    "Secure Software Implementation/Coding",
+    "Software Development Methodologies",
+    "Common Software Vulnerabilities and Controls",
+    "Defensive Coding Practices Concepts and Techniques",
+    "Code Vulnerabilities and Avoiding Polymorphic Malware Attacks: Buffer overflow",
+    "Format string bug",
+    "Code vulnerabilities SQL Injection",
+    "Cross-site Scripting",
+    "Cross-site Request Forgery",
+    "Session management",
+    "Replication of vulnerabilities and exploitation",
+    "Secure Software Testing",
+    "Security Testing Methodologies",
+    "Software Security Testing",
+    "Software Acceptance",
+    "Legal Protection Mechanisms",
+    "Software Deployment- Operations- Maintenance and Disposal"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "CY02_Secure_Software_Design_And_Development",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "common_vulnerabilities_and_defensive_controls",
+      "kind": "missing_topics",
+      "title": "Common Vulnerabilities and Defensive Controls",
+      "path": "/content/courses/CY02/notes/missing_topics/common_vulnerabilities_and_defensive_controls.md",
+      "sourceRef": "missing_topics/common_vulnerabilities_and_defensive_controls.md",
+      "bytes": 3867,
+      "priority": "high"
+    },
+    {
+      "slug": "legal_protection_and_software_assurance",
+      "kind": "missing_topics",
+      "title": "Legal Protection and Software Assurance",
+      "path": "/content/courses/CY02/notes/missing_topics/legal_protection_and_software_assurance.md",
+      "sourceRef": "missing_topics/legal_protection_and_software_assurance.md",
+      "bytes": 3740,
+      "priority": "high"
+    },
+    {
+      "slug": "secure_design_principles_and_processes",
+      "kind": "missing_topics",
+      "title": "Secure Software Design Principles and Processes",
+      "path": "/content/courses/CY02/notes/missing_topics/secure_design_principles_and_processes.md",
+      "sourceRef": "missing_topics/secure_design_principles_and_processes.md",
+      "bytes": 4553,
+      "priority": "high"
+    },
+    {
+      "slug": "secure_implementation_and_coding",
+      "kind": "missing_topics",
+      "title": "Secure Software Implementation, Coding, and Development Methodologies",
+      "path": "/content/courses/CY02/notes/missing_topics/secure_implementation_and_coding.md",
+      "sourceRef": "missing_topics/secure_implementation_and_coding.md",
+      "bytes": 4280,
+      "priority": "high"
+    },
+    {
+      "slug": "secure_software_and_system_properties",
+      "kind": "missing_topics",
+      "title": "Secure Software and System Properties",
+      "path": "/content/courses/CY02/notes/missing_topics/secure_software_and_system_properties.md",
+      "sourceRef": "missing_topics/secure_software_and_system_properties.md",
+      "bytes": 4036,
+      "priority": "high"
+    },
+    {
+      "slug": "secure_software_requirements",
+      "kind": "missing_topics",
+      "title": "Secure Software Requirements",
+      "path": "/content/courses/CY02/notes/missing_topics/secure_software_requirements.md",
+      "sourceRef": "missing_topics/secure_software_requirements.md",
+      "bytes": 5068,
+      "priority": "high"
+    },
+    {
+      "slug": "secure_software_testing_and_acceptance",
+      "kind": "missing_topics",
+      "title": "Secure Software Testing and Acceptance",
+      "path": "/content/courses/CY02/notes/missing_topics/secure_software_testing_and_acceptance.md",
+      "sourceRef": "missing_topics/secure_software_testing_and_acceptance.md",
+      "bytes": 3688,
+      "priority": "high"
+    },
+    {
+      "slug": "security_frameworks_and_compliance",
+      "kind": "missing_topics",
+      "title": "Security Frameworks and Compliance",
+      "path": "/content/courses/CY02/notes/missing_topics/security_frameworks_and_compliance.md",
+      "sourceRef": "missing_topics/security_frameworks_and_compliance.md",
+      "bytes": 4935,
+      "priority": "high"
+    },
+    {
+      "slug": "security_in_sdlc_and_risk_management",
+      "kind": "missing_topics",
+      "title": "Security in the SDLC and Risk Management",
+      "path": "/content/courses/CY02/notes/missing_topics/security_in_sdlc_and_risk_management.md",
+      "sourceRef": "missing_topics/security_in_sdlc_and_risk_management.md",
+      "bytes": 4529,
+      "priority": "high"
+    },
+    {
+      "slug": "security_methodologies",
+      "kind": "missing_topics",
+      "title": "Security Methodologies",
+      "path": "/content/courses/CY02/notes/missing_topics/security_methodologies.md",
+      "sourceRef": "missing_topics/security_methodologies.md",
+      "bytes": 4757,
+      "priority": "high"
+    },
+    {
+      "slug": "security_models",
+      "kind": "missing_topics",
+      "title": "Security Models: BLP, Clark–Wilson, and Trusted Computing",
+      "path": "/content/courses/CY02/notes/missing_topics/security_models.md",
+      "sourceRef": "missing_topics/security_models.md",
+      "bytes": 4882,
+      "priority": "high"
+    },
+    {
+      "slug": "security_standards_and_best_practices",
+      "kind": "missing_topics",
+      "title": "Security Standards and Best Practices",
+      "path": "/content/courses/CY02/notes/missing_topics/security_standards_and_best_practices.md",
+      "sourceRef": "missing_topics/security_standards_and_best_practices.md",
+      "bytes": 4871,
+      "priority": "high"
+    },
+    {
+      "slug": "software_deployment_operations_maintenance_disposal",
+      "kind": "missing_topics",
+      "title": "Secure Deployment, Operations, Maintenance and Disposal",
+      "path": "/content/courses/CY02/notes/missing_topics/software_deployment_operations_maintenance_disposal.md",
+      "sourceRef": "missing_topics/software_deployment_operations_maintenance_disposal.md",
+      "bytes": 3657,
+      "priority": "high"
+    },
+    {
+      "slug": "software_project_management_and_quality_assurance",
+      "kind": "missing_topics",
+      "title": "Software Project Management and Quality Assurance",
+      "path": "/content/courses/CY02/notes/missing_topics/software_project_management_and_quality_assurance.md",
+      "sourceRef": "missing_topics/software_project_management_and_quality_assurance.md",
+      "bytes": 4687,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CY02 Secure Software Design And Development — Official VU Lecture Playlists",
+      "path": "/content/courses/CY02/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 181,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 15,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 121
+  }
+}

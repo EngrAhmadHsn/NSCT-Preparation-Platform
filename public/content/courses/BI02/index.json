@@ -1,0 +1,626 @@
+{
+  "courseId": "BI02",
+  "nsctTitle": "Intro To Bioinformatics & Computational Biology",
+  "programme": "BS Bioinformatics",
+  "section": "II",
+  "appendix": "G",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Describe the scope, databases and resources of bioinformatics"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Perform sequence alignment and database searches"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Explain algorithms used for sequence analysis and phylogenetics"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Develop simple scripts to process biological data"
+    }
+  ],
+  "outline": "Introduction to bioinformatics and biological databases (GenBank, UniProt, PDB), sequence formats, pairwise alignment (dynamic programming), BLAST and database searching, multiple sequence alignment, phylogenetic analysis, gene and motif finding, introduction to protein structure prediction, introduction to microarray and sequencing data analysis, scripting for biological data (e.g., Python/BioPython).",
+  "outlineTopics": [
+    "Introduction to bioinformatics and biological databases (GenBank",
+    "UniProt",
+    "PDB)",
+    "sequence formats",
+    "pairwise alignment (dynamic programming)",
+    "BLAST and database searching",
+    "multiple sequence alignment",
+    "phylogenetic analysis",
+    "gene and motif finding",
+    "introduction to protein structure prediction",
+    "introduction to microarray and sequencing data analysis",
+    "scripting for biological data (e.g",
+    "Python/BioPython)"
+  ],
+  "vuCode": "BIF101",
+  "vuTitle": "Introduction to Bioinformatics",
+  "folder": "BIF101_Intro_To_Bioinformatics_Computational_Biology",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/full_handout.pdf",
+    "bytes": 13202375,
+    "pages": 241
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Unit_of_Life.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_01_Unit_of_Life.pdf",
+      "bytes": 567571,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Composition_of_matter.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_02_Composition_of_matter.pdf",
+      "bytes": 567019,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Molecules_of_life.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_03_Molecules_of_life.pdf",
+      "bytes": 570540,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Journey_into_the_cell.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_04_Journey_into_the_cell.pdf",
+      "bytes": 573872,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_The_Nucleus.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_05_The_Nucleus.pdf",
+      "bytes": 681016,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Introduction_to_Molecular_Biology.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_06_Introduction_to_Molecular_Biology.pdf",
+      "bytes": 594132,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Achievements_of_molecular_biology.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_07_Achievements_of_molecular_biology.pdf",
+      "bytes": 655055,
+      "pages": 3,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Nucleoside_and_Nucleotide.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_08_Nucleoside_and_Nucleotide.pdf",
+      "bytes": 891009,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Types_of_Deoxyribonucleotides.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_09_Types_of_Deoxyribonucleotides.pdf",
+      "bytes": 907881,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Structure_of_DNA.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_10_Structure_of_DNA.pdf",
+      "bytes": 595766,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_What_is_genetics.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_11_What_is_genetics.pdf",
+      "bytes": 650985,
+      "pages": 3,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Genetic_terminologies.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_12_Genetic_terminologies.pdf",
+      "bytes": 584049,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Prokaryotic_genome.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_13_Prokaryotic_genome.pdf",
+      "bytes": 1033478,
+      "pages": 3,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_DNA_Sequencing.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_14_DNA_Sequencing.pdf",
+      "bytes": 718121,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Genetic_information_is_converted_into_proteins.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_15_Genetic_information_is_converted_into_proteins.pdf",
+      "bytes": 983222,
+      "pages": 4,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Background_of_Bioinformatics.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_16_Background_of_Bioinformatics.pdf",
+      "bytes": 565077,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Introduction_to_bioinformatics.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_17_Introduction_to_bioinformatics.pdf",
+      "bytes": 563023,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_NEED_OF_BIOINFORMATICS_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_18_NEED_OF_BIOINFORMATICS_I.pdf",
+      "bytes": 583110,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_NEED_FOR_BIOINFORMATICS_II.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_19_NEED_FOR_BIOINFORMATICS_II.pdf",
+      "bytes": 566326,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Applications_of_Bioinformatics_II.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_20_Applications_of_Bioinformatics_II.pdf",
+      "bytes": 562272,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Frontiers_in_Bioinformatics_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_21_Frontiers_in_Bioinformatics_I.pdf",
+      "bytes": 562719,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_FRONTIERS_IN_BIOINFORMATICS_II.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_22_FRONTIERS_IN_BIOINFORMATICS_II.pdf",
+      "bytes": 564358,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_The_Central_Dogma.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_23_The_Central_Dogma.pdf",
+      "bytes": 694552,
+      "pages": 4,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_NUCLEOTIDES.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_24_NUCLEOTIDES.pdf",
+      "bytes": 806693,
+      "pages": 3,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_Genetic_Code.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_25_Genetic_Code.pdf",
+      "bytes": 581537,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Transcription.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_26_Transcription.pdf",
+      "bytes": 733072,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_TRANSCRIPTION.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_27_TRANSCRIPTION.pdf",
+      "bytes": 1448664,
+      "pages": 13,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Structure_Of_Peptide_Bond.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_28_Structure_Of_Peptide_Bond.pdf",
+      "bytes": 1786295,
+      "pages": 23,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_COMPARING_SEQUENCES.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_29_COMPARING_SEQUENCES.pdf",
+      "bytes": 2713326,
+      "pages": 33,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Data_Management.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_30_Data_Management.pdf",
+      "bytes": 772966,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Nucleotide_sequence_data_base.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_31_Nucleotide_sequence_data_base.pdf",
+      "bytes": 981404,
+      "pages": 3,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 32,
+      "lecture": 32,
+      "file": "chapters/Chapter_32_Protein_Databases.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_32_Protein_Databases.pdf",
+      "bytes": 761561,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 33,
+      "lecture": 33,
+      "file": "chapters/Chapter_33_Genome_and_organisms_specific_data.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_33_Genome_and_organisms_specific_data.pdf",
+      "bytes": 950667,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 34,
+      "lecture": 34,
+      "file": "chapters/Chapter_34_Gene_expression_data_bases.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_34_Gene_expression_data_bases.pdf",
+      "bytes": 1810176,
+      "pages": 4,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 35,
+      "lecture": 35,
+      "file": "chapters/Chapter_35_Medical_database.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_35_Medical_database.pdf",
+      "bytes": 748946,
+      "pages": 2,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_Sequence_Submission.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/chapters/Chapter_36_Sequence_Submission.pdf",
+      "bytes": 5953592,
+      "pages": 97,
+      "preview": "Introduction to Bioinformatics (BIF101)"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "BIF101 Introduction to Bioinformatics — Official VU Lecture Playlists",
+      "path": "/content/courses/BI02/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 240,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/BIF101_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/past-papers/BIF101_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2466022,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/BIF101_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/past-papers/BIF101_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2207318,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/BIF_101_SOLVED_PAPER_BY_SULMAN_ALI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/past-papers/BIF_101_SOLVED_PAPER_BY_SULMAN_ALI.pdf",
+      "bytes": 524983,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIF101_Quiz_1_2023_By_Zohaib.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/quizzes-mcqs/BIF101_Quiz_1_2023_By_Zohaib.pdf",
+      "bytes": 3396497,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIF101_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/quizzes-mcqs/BIF101_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 346730,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIF101_important_total_MCQS_FILE_for_mid_term_OF_BIF_101.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/quizzes-mcqs/BIF101_important_total_MCQS_FILE_for_mid_term_OF_BIF_101.docx",
+      "bytes": 24001,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIF_101_Midterm_M_C_Q_By_Amaan_Khan_1_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/quizzes-mcqs/BIF_101_Midterm_M_C_Q_By_Amaan_Khan_1_1.pdf",
+      "bytes": 224052,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIF_101_Quiz_1_Spring_2021_By_Amaan_Khan.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/quizzes-mcqs/BIF_101_Quiz_1_Spring_2021_By_Amaan_Khan.pdf",
+      "bytes": 403258,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIF_101_Quiz_2_4_Dec_2023_Sufyan_JUTT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/quizzes-mcqs/BIF_101_Quiz_2_4_Dec_2023_Sufyan_JUTT.pdf",
+      "bytes": 1025413,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/Bif101_Mcqs_quiz_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/quizzes-mcqs/Bif101_Mcqs_quiz_1.pdf",
+      "bytes": 11109796,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/Bif101_Quiz_2_Fall_2022_Searchable_By_Muhammad_Zaman_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/quizzes-mcqs/Bif101_Quiz_2_Fall_2022_Searchable_By_Muhammad_Zaman_1.pdf",
+      "bytes": 1824653,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/bif101_grand_quiz_file.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/quizzes-mcqs/bif101_grand_quiz_file.pdf",
+      "bytes": 6871404,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/bif101_grand_quiz_file_spring.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/quizzes-mcqs/bif101_grand_quiz_file_spring.pdf",
+      "bytes": 3272694,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/BIF101_MIDTERM_NOTES_1_TO_75_LECTURES.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/short-notes/BIF101_MIDTERM_NOTES_1_TO_75_LECTURES.pdf",
+      "bytes": 11946085,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/BIF_101_Mid_term_short_notes_By_Amina_Zee.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/short-notes/BIF_101_Mid_term_short_notes_By_Amina_Zee.pdf",
+      "bytes": 462081,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/Bif_101_short_notes_FROM_TOPICS_99_TO_150.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/midterm/short-notes/Bif_101_short_notes_FROM_TOPICS_99_TO_150.pdf",
+      "bytes": 720954,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/BIF101_Final_MCQs_MEGA_File_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/final-term/quizzes-mcqs/BIF101_Final_MCQs_MEGA_File_VUAnswer_com.pdf",
+      "bytes": 1150469,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/BIF101_Final_Term_MCQs_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/final-term/quizzes-mcqs/BIF101_Final_Term_MCQs_VUAnswer_com.pdf",
+      "bytes": 1110640,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/BIF101_MCQs_7.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/final-term/quizzes-mcqs/BIF101_MCQs_7.pdf",
+      "bytes": 304190,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/BIF101_MCQs_8.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/final-term/quizzes-mcqs/BIF101_MCQs_8.pdf",
+      "bytes": 112826,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/BIF_101_TOTAL_MCQS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/final-term/quizzes-mcqs/BIF_101_TOTAL_MCQS.pdf",
+      "bytes": 630598,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/BIF_101_final_term_Mcqs_By_Amina_Zee.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/final-term/quizzes-mcqs/BIF_101_final_term_Mcqs_By_Amina_Zee.pdf",
+      "bytes": 809146,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Bif101_Quiz_2023_By_Pin2_pdf.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/final-term/quizzes-mcqs/Bif101_Quiz_2023_By_Pin2_pdf.pdf",
+      "bytes": 349470,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Bif_101_Quiz_4_2023_Solution_by_Pin2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/final-term/quizzes-mcqs/Bif_101_Quiz_4_2023_Solution_by_Pin2.pdf",
+      "bytes": 123449,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/bif101_imp_question_mcqs_long.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIF101_Intro_To_Bioinformatics_Computational_Biology/supplements/final-term/quizzes-mcqs/bif101_imp_question_mcqs_long.pdf",
+      "bytes": 722878,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 36,
+    "notes": 1,
+    "supplements": 25,
+    "mcqs": 4,
+    "mcqsWithAnswer": 0,
+    "chunks": 767
+  }
+}

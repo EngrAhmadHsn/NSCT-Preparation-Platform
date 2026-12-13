@@ -1,0 +1,111 @@
+{
+  "courseId": "BI01",
+  "nsctTitle": "Evolutionary Biology",
+  "programme": "BS Bioinformatics",
+  "section": "II",
+  "appendix": "G",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain the mechanisms of evolution"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Interpret phylogenetic trees and evolutionary relationships"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Apply population genetics concepts to simple problems"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Use computational tools for basic evolutionary analysis"
+    }
+  ],
+  "outline": "Origin of life and history of evolutionary thought, natural selection, genetic drift, gene flow and mutation, population genetics and Hardy-Weinberg equilibrium, speciation, molecular evolution and molecular clocks, phylogenetics and tree construction, comparative genomics and human evolution, computational tools for evolutionary analysis.",
+  "outlineTopics": [
+    "Origin of life and history of evolutionary thought",
+    "natural selection",
+    "genetic drift",
+    "gene flow and mutation",
+    "population genetics and Hardy-Weinberg equilibrium",
+    "speciation",
+    "molecular evolution and molecular clocks",
+    "phylogenetics and tree construction",
+    "comparative genomics and human evolution",
+    "computational tools for evolutionary analysis"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "BI01_Evolutionary_Biology",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "comparative_genomics_human_evolution_and_tools",
+      "kind": "missing_topics",
+      "title": "Comparative Genomics, Human Evolution, and Tools",
+      "path": "/content/courses/BI01/notes/missing_topics/comparative_genomics_human_evolution_and_tools.md",
+      "sourceRef": "missing_topics/comparative_genomics_human_evolution_and_tools.md",
+      "bytes": 4708,
+      "priority": "high"
+    },
+    {
+      "slug": "mechanisms_of_evolution_and_population_genetics",
+      "kind": "missing_topics",
+      "title": "Mechanisms of Evolution and Population Genetics",
+      "path": "/content/courses/BI01/notes/missing_topics/mechanisms_of_evolution_and_population_genetics.md",
+      "sourceRef": "missing_topics/mechanisms_of_evolution_and_population_genetics.md",
+      "bytes": 3631,
+      "priority": "high"
+    },
+    {
+      "slug": "molecular_evolution_and_phylogenetics",
+      "kind": "missing_topics",
+      "title": "Molecular Evolution and Phylogenetics",
+      "path": "/content/courses/BI01/notes/missing_topics/molecular_evolution_and_phylogenetics.md",
+      "sourceRef": "missing_topics/molecular_evolution_and_phylogenetics.md",
+      "bytes": 4056,
+      "priority": "high"
+    },
+    {
+      "slug": "origins_and_history_of_evolutionary_thought",
+      "kind": "missing_topics",
+      "title": "Origins and History of Evolutionary Thought",
+      "path": "/content/courses/BI01/notes/missing_topics/origins_and_history_of_evolutionary_thought.md",
+      "sourceRef": "missing_topics/origins_and_history_of_evolutionary_thought.md",
+      "bytes": 3911,
+      "priority": "high"
+    },
+    {
+      "slug": "speciation_and_adaptation",
+      "kind": "missing_topics",
+      "title": "Speciation and Adaptation",
+      "path": "/content/courses/BI01/notes/missing_topics/speciation_and_adaptation.md",
+      "sourceRef": "missing_topics/speciation_and_adaptation.md",
+      "bytes": 4149,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "BI01 Evolutionary Biology — Official VU Lecture Playlists",
+      "path": "/content/courses/BI01/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 163,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 6,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 41
+  }
+}

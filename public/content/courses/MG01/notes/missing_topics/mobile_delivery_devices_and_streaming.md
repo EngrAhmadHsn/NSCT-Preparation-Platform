@@ -1,0 +1,27 @@
+# Mobile Delivery, Devices, Streaming, and QoS
+
+**Core definition and problem solved.** Mobile multimedia delivery sends audio/video/animation to devices whose bandwidth, battery, screen, and compute vary continuously. The problem is matching a high-bitrate, delay-sensitive stream to a lossy, time-varying wireless channel and resource-constrained handset. **Streaming** plays media while it downloads rather than after a full file transfer; **progressive download** uses ordinary HTTP but cannot adapt bitrate. Delivery must jointly manage throughput, latency, jitter, loss, startup delay, energy, and rendering limits ([MDN delivery](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Audio_and_video_delivery)).
+
+**Mechanics.**
+
+*Transport and adaptation.* RTP/RTCP carries real-time media and reception reports over UDP for conversational sessions ([RFC 3550](https://www.rfc-editor.org/rfc/rfc3550)); WebRTC adds peer-to-peer capture, NAT traversal, and congestion-controlled media to browsers and apps ([MDN WebRTC](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API)). Most on-demand mobile delivery instead uses **HTTP adaptive streaming**: the source is encoded at several bitrates/resolutions, segmented into 2–10 s chunks, and described by a manifest. HLS uses M3U8 playlists, originally Apple's protocol and standardized as RFC 8216 ([RFC 8216](https://www.rfc-editor.org/rfc/rfc8216)); MPEG-DASH uses an MPD manifest. A client measures download throughput and buffer occupancy, then chooses the next segment representation. Media Source Extensions append these segments into a playback buffer in browsers ([MDN MSE](https://developer.mozilla.org/en-US/docs/Web/API/Media_Source_Extensions_API)). The core invariant: long-run average media bitrate must not exceed available goodput, or the buffer drains and playback stalls. An adaptive ladder might be 240p@400 kbit/s, 480p@1 Mbit/s, 720p@2.5 Mbit/s.
+
+*Device constraints.* Mobile SoCs provide hardware codecs and GPUs, but thermal throttling reduces sustained performance; RAM limits decode buffers; radios dominate energy use. Display size reduces the useful resolution, while high-DPI screens still demand sharp UI. Android's supported-format matrix shows why codec/container support, rather than raw bitrate alone, determines a delivery profile; apps should query actual platform capabilities ([Android formats](https://developer.android.com/media/platform/supported-formats)). Android media guidance likewise emphasizes lifecycle-aware playback and background/resource handling ([Android Media](https://developer.android.com/media); [Power](https://developer.android.com/topic/performance/power)). On iOS, `AVPlayer` manages asset playback and buffering ([Apple AVPlayer](https://developer.apple.com/documentation/avfoundation/avplayer)).
+
+**QoS.** Application-level QoS metrics include startup time, rebuffer ratio, stall count, bitrate switches, frame drops, and audio/video sync error. Network-level metrics include throughput, one-way delay, jitter (variation in packet arrival), and packet loss. A common bound is the playback deadline: frame *i* with decode timestamp `DTS_i` must be decoded and rendered by its presentation time, so late packets are useless. For conversational media, mouth-to-ear delay should stay below roughly 150 ms one-way for natural interaction; on-demand streaming can trade 2–10 s startup buffering for jitter absorption. HTTP delivery over TCP avoids some loss but adds head-of-line blocking, motivating QUIC/HTTP/3 where available. Network Information APIs can expose coarse connection type/downlink, but runtime throughput measurement remains necessary ([Network Information API](https://wicg.github.io/netinfo/)).
+
+**Worked example.** A 6-second segment at 2.5 Mbit/s contains 15 Mbit ≈ 1.875 MB. If measured goodput is 3.0 Mbit/s, the download takes 5 s, leaving 1 s of buffer growth per segment. If goodput falls to 1.5 Mbit/s, the same segment takes 10 s and playback stalls unless a lower representation is selected. Switching down to 1 Mbit/s gives a 6 Mbit segment, a 4 s download at 1.5 Mbit/s, restoring buffer growth but reducing quality.
+
+**Common pitfalls.** Fixed-bitrate streaming over cellular; treating signal strength as throughput; ignoring segment-download overhead and buffer-based oscillation; playing audio when the app is backgrounded without the correct audio-session/lifecycle handling; using hardware decode with unsupported codec profiles; optimizing only average bitrate while rebuffering and energy use rise; and assuming RTSP/RTP is cacheable like HTTP adaptive streaming.
+
+## Sources
+- [MDN — Audio and video delivery](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Audio_and_video_delivery)
+- [RFC 3550 — RTP](https://www.rfc-editor.org/rfc/rfc3550)
+- [RFC 8216 — HTTP Live Streaming](https://www.rfc-editor.org/rfc/rfc8216)
+- [MDN — Media Source Extensions](https://developer.mozilla.org/en-US/docs/Web/API/Media_Source_Extensions_API)
+- [WICG — Network Information API](https://wicg.github.io/netinfo/)
+- [Android — Supported media formats](https://developer.android.com/media/platform/supported-formats)
+- [Android — Media](https://developer.android.com/media)
+- [Android — Power and performance](https://developer.android.com/topic/performance/power)
+- [Apple — AVPlayer](https://developer.apple.com/documentation/avfoundation/avplayer)
+- [MDN — WebRTC API](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API)

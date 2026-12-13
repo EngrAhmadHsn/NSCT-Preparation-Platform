@@ -1,0 +1,1033 @@
+{
+  "courseId": "CORE03",
+  "nsctTitle": "Database Systems",
+  "programme": "Computing Core",
+  "section": "I",
+  "appendix": "A",
+  "creditHours": "4(3-3)",
+  "prerequisites": "None",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain fundamental database concepts."
+    },
+    {
+      "id": "CLO-2",
+      "text": "Design conceptual, logical and physical database schemas using different data models."
+    },
+    {
+      "id": "CLO-3",
+      "text": "Identify functional dependencies and resolve database anomalies by normalizing database tables."
+    },
+    {
+      "id": "CLO-4",
+      "text": "Use Structured Query Language (SQL) for database definition and manipulation in any DBMS"
+    }
+  ],
+  "outline": "Basic database concepts, Database approach vs. file based system, database architecture, three level schema architecture, data independence, relational data model, attributes, schemas, tuples, domains, relation instances, keys of relations, integrity constraints, relational algebra, selection, projection, Cartesian product, types of joins, normalization, functional dependencies, normal forms, entity relationship model, entity sets, attributes, relationship, entity-relationship diagrams, Structured Query Language (SQL), Joins and sub-queries in SQL, Grouping and aggregation in SQL, concurrency control, database backup and recovery, indexes, NoSQL systems.",
+  "outlineTopics": [
+    "Basic database concepts",
+    "Database approach vs. file based system",
+    "database architecture",
+    "three level schema architecture",
+    "data independence",
+    "relational data model",
+    "attributes",
+    "schemas",
+    "tuples",
+    "domains",
+    "relation instances",
+    "keys of relations",
+    "integrity constraints",
+    "relational algebra",
+    "selection",
+    "projection",
+    "Cartesian product",
+    "types of joins",
+    "normalization",
+    "functional dependencies",
+    "normal forms",
+    "entity relationship model",
+    "entity sets",
+    "attributes",
+    "relationship",
+    "entity-relationship diagrams",
+    "Structured Query Language (SQL)",
+    "Joins and sub-queries in SQL",
+    "Grouping and aggregation in SQL",
+    "concurrency control",
+    "database backup and recovery",
+    "indexes",
+    "NoSQL systems"
+  ],
+  "vuCode": "CS403",
+  "vuTitle": "Database Management System",
+  "folder": "CS403_Database_Systems",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/full_handout.pdf",
+    "bytes": 4706285,
+    "pages": 360
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lecture_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_01_Lecture_01.pdf",
+      "bytes": 1170815,
+      "pages": 9,
+      "preview": "“Database Systems Principles, Design and Implementation” Chapter 1."
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Lecture_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_02_Lecture_02.pdf",
+      "bytes": 1388664,
+      "pages": 15,
+      "preview": "“Database Systems Principles, Design and Implementation”"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Lecture_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_03_Lecture_03.pdf",
+      "bytes": 1198972,
+      "pages": 10,
+      "preview": "“Database Systems Principles, Design and Implementation” Section: 4.1.1,"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Lecture_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_04_Lecture_04.pdf",
+      "bytes": 1274046,
+      "pages": 11,
+      "preview": "“Database Systems Principles, Design and 4.1.3,"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Lecture_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_05_Lecture_05.pdf",
+      "bytes": 1211767,
+      "pages": 14,
+      "preview": "Lecture No. 05 2.3.2, 2.4"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Lecture_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_06_Lecture_06.pdf",
+      "bytes": 1095287,
+      "pages": 8,
+      "preview": "Lecture No. 06 Section 2.4"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Lecture_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_07_Lecture_07.pdf",
+      "bytes": 1111829,
+      "pages": 11,
+      "preview": "“Database Systems Principles, Design and Implementation” Section: 5.2 5.3"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Lecture_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_08_Lecture_08.pdf",
+      "bytes": 1105458,
+      "pages": 6,
+      "preview": "Lecture No. 08 Section 5.4"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Lecture_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_09_Lecture_09.pdf",
+      "bytes": 1227435,
+      "pages": 7,
+      "preview": "“Database Systems Principles, Design and Implementation”"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Lecture_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_10_Lecture_10.pdf",
+      "bytes": 1118071,
+      "pages": 10,
+      "preview": "“Database Systems Principles, Design and Implementation” Page: 155 – 160"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Lecture_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_11_Lecture_11.pdf",
+      "bytes": 1101922,
+      "pages": 11,
+      "preview": "“Database Systems Principles, Design and Implementation”"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Lecture_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_12_Lecture_12.pdf",
+      "bytes": 1199262,
+      "pages": 9,
+      "preview": "“Database Systems Principles, Design and Implementation”"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Lecture_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_13_Lecture_13.pdf",
+      "bytes": 1122967,
+      "pages": 7,
+      "preview": "o E – R Diagram of Examination System"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Lecture_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_14_Lecture_14.pdf",
+      "bytes": 1105770,
+      "pages": 9,
+      "preview": "“Database Systems Principles, Design and Implementation” Section 6.1 – 6.3.3"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Lecture_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_15_Lecture_15.pdf",
+      "bytes": 1158716,
+      "pages": 9,
+      "preview": "o Database and Math Relations"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Lecture_16.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_16_Lecture_16.pdf",
+      "bytes": 1182780,
+      "pages": 9,
+      "preview": "“Database Systems Principles, Design and Implementation” Page 209"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Lecture_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_17_Lecture_17.pdf",
+      "bytes": 1184840,
+      "pages": 10,
+      "preview": "“Database Systems Principles, Design and Implementation” Chapter 6"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Lecture_18.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_18_Lecture_18.pdf",
+      "bytes": 1154402,
+      "pages": 8,
+      "preview": "“Database Systems Principles, Design and Implementation” Section 6.6.1 – 6.6.3"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_Lecture_19.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_19_Lecture_19.pdf",
+      "bytes": 1108137,
+      "pages": 6,
+      "preview": "“Database Systems Principles, Design and Implementation” Section 7.1 – 7.7"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Lecture_20.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_20_Lecture_20.pdf",
+      "bytes": 1182534,
+      "pages": 8,
+      "preview": "“Database Systems Principles, Design and Implementation” Section 7.7 – 7.10"
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Lecture_21.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_21_Lecture_21.pdf",
+      "bytes": 1155047,
+      "pages": 8,
+      "preview": "“Database Systems Principles, Design and Implementation” Page 238"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_Lecture_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_22_Lecture_22.pdf",
+      "bytes": 1118474,
+      "pages": 5,
+      "preview": "o Data Volume and Usage Analysis"
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_Lecture_23.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_23_Lecture_23.pdf",
+      "bytes": 1061748,
+      "pages": 5,
+      "preview": "“Database Systems Principles, Design and Implementation” written by Catherine Ricardo,"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_Lecture_24.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_24_Lecture_24.pdf",
+      "bytes": 1140839,
+      "pages": 6,
+      "preview": "“Database Systems Principles, Design and Implementation” written by Catherine Ricardo,"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_Lecture_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_25_Lecture_25.pdf",
+      "bytes": 1110858,
+      "pages": 6,
+      "preview": "“Database Management Systems”, 2nd edition, Raghu Ramakrishnan, Johannes Gehrke,"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Lecture_26.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_26_Lecture_26.pdf",
+      "bytes": 1132144,
+      "pages": 6,
+      "preview": "“Database Management Systems”, 2nd edition, Raghu Ramakrishnan, Johannes Gehrke,"
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_Lecture_27.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_27_Lecture_27.pdf",
+      "bytes": 1145480,
+      "pages": 5,
+      "preview": "“Database Management Systems”, 2nd edition, Raghu Ramakrishnan, Johannes Gehrke,"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Lecture_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_28_Lecture_28.pdf",
+      "bytes": 1098798,
+      "pages": 6,
+      "preview": "“Database Management Systems”, 2nd edition, Raghu Ramakrishnan, Johannes Gehrke,"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_Lecture_29.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_29_Lecture_29.pdf",
+      "bytes": 1071707,
+      "pages": 6,
+      "preview": "“Database Management Systems”, 2nd edition, Raghu Ramakrishnan, Johannes Gehrke,"
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Lecture_30.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_30_Lecture_30.pdf",
+      "bytes": 1151320,
+      "pages": 7,
+      "preview": "“Database Management Systems”, 2nd edition, Raghu Ramakrishnan, Johannes Gehrke,"
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Lecture_31.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_31_Lecture_31.pdf",
+      "bytes": 1693512,
+      "pages": 13,
+      "preview": "Raghu Ramakrishnan, Johannes Gehkre, ‘Database Chapter 17"
+    },
+    {
+      "n": 32,
+      "lecture": 32,
+      "file": "chapters/Chapter_32_Lecture_32.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_32_Lecture_32.pdf",
+      "bytes": 1162056,
+      "pages": 9,
+      "preview": "“Database Management Systems”, 2nd edition, Raghu Ramakrishnan, Johannes Gehrke,"
+    },
+    {
+      "n": 33,
+      "lecture": 33,
+      "file": "chapters/Chapter_33_Lecture_33.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_33_Lecture_33.pdf",
+      "bytes": 1382810,
+      "pages": 10,
+      "preview": "Programming Microsoft Access"
+    },
+    {
+      "n": 34,
+      "lecture": 34,
+      "file": "chapters/Chapter_34_Lecture_34.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_34_Lecture_34.pdf",
+      "bytes": 1187107,
+      "pages": 6,
+      "preview": "“Database Management Systems”, 2nd edition, Raghu Ramakrishnan, Johannes"
+    },
+    {
+      "n": 35,
+      "lecture": 35,
+      "file": "chapters/Chapter_35_Lecture_35.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_35_Lecture_35.pdf",
+      "bytes": 1120501,
+      "pages": 6,
+      "preview": "“Database Systems Principles, Design and Implementation” written by Catherine Ricardo,"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_Lecture_36.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_36_Lecture_36.pdf",
+      "bytes": 1160859,
+      "pages": 6,
+      "preview": "“Database Management Systems”, 2nd edition, Raghu Ramakrishnan, Johannes"
+    },
+    {
+      "n": 37,
+      "lecture": 37,
+      "file": "chapters/Chapter_37_Lecture_37.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_37_Lecture_37.pdf",
+      "bytes": 1153279,
+      "pages": 6,
+      "preview": "“Database Systems Principles, Design and Implementation” written by Catherine Ricardo,"
+    },
+    {
+      "n": 38,
+      "lecture": 38,
+      "file": "chapters/Chapter_38_Lecture_38.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_38_Lecture_38.pdf",
+      "bytes": 1138879,
+      "pages": 6,
+      "preview": "“Database Systems Principles, Design and Implementation” written by Catherine Ricardo,"
+    },
+    {
+      "n": 39,
+      "lecture": 40,
+      "file": "chapters/Chapter_39_and_40.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_39_and_40.pdf",
+      "bytes": 1120624,
+      "pages": 9,
+      "preview": "Lecture No. 39 and 40"
+    },
+    {
+      "n": 40,
+      "lecture": 41,
+      "file": "chapters/Chapter_40_Lecture_41.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_40_Lecture_41.pdf",
+      "bytes": 1131596,
+      "pages": 6,
+      "preview": "“Database Systems Principles, Design and Implementation” written by Catherine Ricardo,"
+    },
+    {
+      "n": 41,
+      "lecture": 42,
+      "file": "chapters/Chapter_41_Lecture_42.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_41_Lecture_42.pdf",
+      "bytes": 1119061,
+      "pages": 10,
+      "preview": "“Database Systems Principles, Design and Implementation” written by Catherine Ricardo,"
+    },
+    {
+      "n": 42,
+      "lecture": 43,
+      "file": "chapters/Chapter_42_Lecture_43.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_42_Lecture_43.pdf",
+      "bytes": 1108153,
+      "pages": 9,
+      "preview": "“Database Systems Principles, Design and Implementation” Chapter 12"
+    },
+    {
+      "n": 43,
+      "lecture": 44,
+      "file": "chapters/Chapter_43_Lecture_44.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_43_Lecture_44.pdf",
+      "bytes": 1130683,
+      "pages": 9,
+      "preview": "“Database Systems Principles, Design and Implementation” Chapter 12"
+    },
+    {
+      "n": 44,
+      "lecture": 45,
+      "file": "chapters/Chapter_44_Lecture_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/chapters/Chapter_44_Lecture_45.pdf",
+      "bytes": 1124223,
+      "pages": 8,
+      "preview": "“Database Systems Principles, Design and Implementation” written by Catherine Ricardo,"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "NoSQL_systems",
+      "kind": "missing_topics",
+      "title": "NoSQL Systems",
+      "path": "/content/courses/CORE03/notes/missing_topics/NoSQL_systems.md",
+      "sourceRef": "missing_topics/NoSQL_systems.md",
+      "bytes": 5389,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS403 Database Management System — Official VU Lecture Playlists",
+      "path": "/content/courses/CORE03/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 228,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS403_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/past-papers/CS403_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 5775171,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS403_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/past-papers/CS403_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 5790231,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS403_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/past-papers/CS403_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4915107,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS403_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/past-papers/CS403_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4930006,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS403_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/past-papers/CS403_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4224583,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS403_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/past-papers/CS403_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4239178,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS403_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/past-papers/CS403_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1044884,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/Cs_403_midterm_solved_current_paper_fall_2021_by_adil_alvi.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/past-papers/Cs_403_midterm_solved_current_paper_fall_2021_by_adil_alvi.pdf",
+      "bytes": 368692,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/Cs_403_solved_current_paper_by_adil_alvi.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/past-papers/Cs_403_solved_current_paper_by_adil_alvi.pdf",
+      "bytes": 239011,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/Cs_all_subject_midterm_solved_past_paper.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/past-papers/Cs_all_subject_midterm_solved_past_paper.pdf",
+      "bytes": 246939,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS403_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/quizzes-mcqs/CS403_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL_1.pdf",
+      "bytes": 7346581,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS403_Grand_Quiz_2020_sOLVED.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/quizzes-mcqs/CS403_Grand_Quiz_2020_sOLVED.pdf",
+      "bytes": 1965720,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS403_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/quizzes-mcqs/CS403_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughal.pdf",
+      "bytes": 940372,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS403_Mid_Term_Quiz_No_1_2_100_Correct_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/quizzes-mcqs/CS403_Mid_Term_Quiz_No_1_2_100_Correct_By_LGWT.pdf",
+      "bytes": 1594762,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS403_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/quizzes-mcqs/CS403_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 2497409,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS403_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/quizzes-mcqs/CS403_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 584657,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS403_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/quizzes-mcqs/CS403_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 2724577,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS403_Quiz_solved_by_riz_mughal_quiz_master.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/quizzes-mcqs/CS403_Quiz_solved_by_riz_mughal_quiz_master.pdf",
+      "bytes": 2079221,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS403_SOLVED_GQ2021_BY_SONU_ILYAS_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/quizzes-mcqs/CS403_SOLVED_GQ2021_BY_SONU_ILYAS_MUGHAL.pdf",
+      "bytes": 2036886,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs403_solved_quiz_no_2_reference_by_sarfraz_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/quizzes-mcqs/cs403_solved_quiz_no_2_reference_by_sarfraz_1.pdf",
+      "bytes": 1699507,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS403_Current_Midterm_Solved_Subjective_Papers_by_Sarim.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/short-notes/CS403_Current_Midterm_Solved_Subjective_Papers_by_Sarim.pdf",
+      "bytes": 5045522,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS403_IMP_Short_Notes_For_Midterm_Exam.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/short-notes/CS403_IMP_Short_Notes_For_Midterm_Exam.pdf",
+      "bytes": 1391031,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS403_MIDTERM_SOLVED_subjective_with_references_by_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/short-notes/CS403_MIDTERM_SOLVED_subjective_with_references_by_Moaaz.pdf",
+      "bytes": 293763,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS403_Midterm_NOTES_BY_SONU.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/short-notes/CS403_Midterm_NOTES_BY_SONU.pdf",
+      "bytes": 95202,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS403_Short_Notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/short-notes/CS403_Short_Notes.pdf",
+      "bytes": 42806,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS403_Short_Notes_VUAnswer_com_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/short-notes/CS403_Short_Notes_VUAnswer_com_1.pdf",
+      "bytes": 51534,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS403_Short_Notes_www_vustudents_net.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/short-notes/CS403_Short_Notes_www_vustudents_net.pdf",
+      "bytes": 56251,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS403_Subjective_and_Objective_Paper_for_midterm.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/short-notes/CS403_Subjective_and_Objective_Paper_for_midterm.pdf",
+      "bytes": 1627793,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS403_notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/short-notes/CS403_notes.pdf",
+      "bytes": 1031312,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/cs403_midterm_solved_subjective_with_references_by_moaaz_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/midterm/short-notes/cs403_midterm_solved_subjective_with_references_by_moaaz_2.pdf",
+      "bytes": 334681,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS403_CURRENT_FINAL_TERM_PAPER_FALL_2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/past-papers/CS403_CURRENT_FINAL_TERM_PAPER_FALL_2021.pdf",
+      "bytes": 838718,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS403_Current_Final_Term_Papers_2018_To_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/past-papers/CS403_Current_Final_Term_Papers_2018_To_2020.pdf",
+      "bytes": 149807,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS403_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/past-papers/CS403_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1162102,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS403_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/past-papers/CS403_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI_1.pdf",
+      "bytes": 13289143,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS403_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/past-papers/CS403_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7942867,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS403_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/past-papers/CS403_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1028102,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS403_Final_Term_Papers_By_Waqar_File_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/past-papers/CS403_Final_Term_Papers_By_Waqar_File_1.pdf",
+      "bytes": 5999654,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS403_Final_Term_Papers_By_Waqar_File_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/past-papers/CS403_Final_Term_Papers_By_Waqar_File_2.pdf",
+      "bytes": 6094124,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS403_Final_Term_Papers_By_Waqar_File_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/past-papers/CS403_Final_Term_Papers_By_Waqar_File_3.pdf",
+      "bytes": 6348097,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS403_Final_Term_Papers_By_Waqar_File_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/past-papers/CS403_Final_Term_Papers_By_Waqar_File_4.pdf",
+      "bytes": 5868441,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS403_2_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/quizzes-mcqs/CS403_2_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 668858,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS403_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/quizzes-mcqs/CS403_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 2293545,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS403_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/quizzes-mcqs/CS403_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 1500900,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS403_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/quizzes-mcqs/CS403_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "bytes": 1420816,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS403_Final_Term_Solved_MCQs_By_JUNAID_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/quizzes-mcqs/CS403_Final_Term_Solved_MCQs_By_JUNAID_2.pdf",
+      "bytes": 1398076,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS403_SOLVED_MCQs_FINAL_TERM_Dwnld_From_vusolutionpoint_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/quizzes-mcqs/CS403_SOLVED_MCQs_FINAL_TERM_Dwnld_From_vusolutionpoint_com.pdf",
+      "bytes": 1591074,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Cs403_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/quizzes-mcqs/Cs403_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 669557,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Quiz_CS403_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/quizzes-mcqs/Quiz_CS403_3.pdf",
+      "bytes": 846131,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Quiz_CS403_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/quizzes-mcqs/Quiz_CS403_4.pdf",
+      "bytes": 846266,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/cs403_final_term_mcqs_solved_with_references_by_moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/quizzes-mcqs/cs403_final_term_mcqs_solved_with_references_by_moaaz.pdf",
+      "bytes": 450488,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS403_Database_Management_Systems_Final_term_Subjective_Paper_July_2013.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/short-notes/CS403_Database_Management_Systems_Final_term_Subjective_Paper_July_2013.pdf",
+      "bytes": 10330,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS403_FINALTERM_SOLVED_SUBJECTIVE_WITH_REFERENCES_BY_MOAAZ.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/short-notes/CS403_FINALTERM_SOLVED_SUBJECTIVE_WITH_REFERENCES_BY_MOAAZ.pdf",
+      "bytes": 354750,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS403_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/short-notes/CS403_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "bytes": 1553677,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS403_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/short-notes/CS403_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "bytes": 1188573,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS403_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/short-notes/CS403_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1.pdf",
+      "bytes": 1246450,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS403_ShortNotes_FinalTerm_By_Vu_Topper_RM_1_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/short-notes/CS403_ShortNotes_FinalTerm_By_Vu_Topper_RM_1_1.pdf",
+      "bytes": 528557,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS403_final_term_notes_by_Awais_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/short-notes/CS403_final_term_notes_by_Awais_1.pdf",
+      "bytes": 7317163,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS403_final_term_short_notes_23_to_45_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/short-notes/CS403_final_term_short_notes_23_to_45_1.pdf",
+      "bytes": 1601352,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/trashed_1663287605_CS403_short_notes_by_Usman_for_final_Viva.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS403_Database_Systems/supplements/final-term/short-notes/trashed_1663287605_CS403_short_notes_by_Usman_for_final_Viva.pdf",
+      "bytes": 103384,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 44,
+    "notes": 2,
+    "supplements": 59,
+    "mcqs": 587,
+    "mcqsWithAnswer": 198,
+    "chunks": 1836
+  }
+}

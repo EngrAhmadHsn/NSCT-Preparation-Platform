@@ -1,0 +1,130 @@
+{
+  "courseId": "AI01",
+  "nsctTitle": "Machine Learning",
+  "programme": "BS Artificial Intelligence",
+  "section": "II",
+  "appendix": "B",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Artificial Intelligence",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Describe basic machine learning concepts, theories and applications."
+    },
+    {
+      "id": "CLO-2",
+      "text": "Apply supervised learning techniques to solve classification problems of moderate complexity."
+    },
+    {
+      "id": "CLO-3",
+      "text": "Apply unsupervised learning techniques to solve clustering problems of moderate complexity"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Apply reinforcement learning algorithms to environments with complex dynamics."
+    },
+    {
+      "id": "CLO-5",
+      "text": "Develop a reasonable size project using suitable machine learning technique"
+    }
+  ],
+  "outline": "Introduction to machine learning; concept learning: General-to-specific ordering of hypotheses, Version spaces Algorithm, Candidate elimination algorithm; Supervised Learning: decision trees, Naive Bayes, Artificial Neural Networks, Support Vector Machines, Overfitting, noisy data, and pruning, Measuring Classifier Accuracy; Linear and Logistic regression; Unsupervised Learning: Hierarchical Agglomerative Clustering, k-means partitional clustering; Self-Organizing Maps (SOM), k-Nearest-neighbor algorithm; Semi-supervised learning with EM using labeled and unlabeled data; Reinforcement Learning: Hidden Markov models, Monte Carlo inference, Exploration vs. Exploitation Trade-off, Markov Decision Processes; Ensemble Learning: Using committees of multiple hypotheses, Bagging, boosting.",
+  "outlineTopics": [
+    "Introduction to machine learning",
+    "concept learning: General-to-specific ordering of hypotheses",
+    "Version spaces Algorithm",
+    "Candidate elimination algorithm",
+    "Supervised Learning: decision trees",
+    "Naive Bayes",
+    "Artificial Neural Networks",
+    "Support Vector Machines",
+    "Overfitting",
+    "noisy data",
+    "and pruning",
+    "Measuring Classifier Accuracy",
+    "Linear and Logistic regression",
+    "Unsupervised Learning: Hierarchical Agglomerative Clustering",
+    "k-means partitional clustering",
+    "Self-Organizing Maps (SOM)",
+    "k-Nearest-neighbor algorithm",
+    "Semi-supervised learning with EM using labeled and unlabeled data",
+    "Reinforcement Learning: Hidden Markov models",
+    "Monte Carlo inference",
+    "Exploration vs. Exploitation Trade-off",
+    "Markov Decision Processes",
+    "Ensemble Learning: Using committees of multiple hypotheses",
+    "Bagging",
+    "boosting"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "AI01_Machine_Learning",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "concept_learning_and_version_spaces",
+      "kind": "missing_topics",
+      "title": "Concept Learning and Version Spaces",
+      "path": "/content/courses/AI01/notes/missing_topics/concept_learning_and_version_spaces.md",
+      "sourceRef": "missing_topics/concept_learning_and_version_spaces.md",
+      "bytes": 3683,
+      "priority": "high"
+    },
+    {
+      "slug": "reinforcement_and_ensemble_learning",
+      "kind": "missing_topics",
+      "title": "Reinforcement and Ensemble Learning",
+      "path": "/content/courses/AI01/notes/missing_topics/reinforcement_and_ensemble_learning.md",
+      "sourceRef": "missing_topics/reinforcement_and_ensemble_learning.md",
+      "bytes": 4961,
+      "priority": "high"
+    },
+    {
+      "slug": "semi_supervised_learning_with_em",
+      "kind": "missing_topics",
+      "title": "Semi-Supervised Learning with EM Using Labeled and Unlabeled Data",
+      "path": "/content/courses/AI01/notes/missing_topics/semi_supervised_learning_with_em.md",
+      "sourceRef": "missing_topics/semi_supervised_learning_with_em.md",
+      "bytes": 3641,
+      "priority": "high"
+    },
+    {
+      "slug": "supervised_learning_models",
+      "kind": "missing_topics",
+      "title": "Supervised Learning Models",
+      "path": "/content/courses/AI01/notes/missing_topics/supervised_learning_models.md",
+      "sourceRef": "missing_topics/supervised_learning_models.md",
+      "bytes": 4776,
+      "priority": "high"
+    },
+    {
+      "slug": "unsupervised_and_instance_based_learning",
+      "kind": "missing_topics",
+      "title": "Unsupervised and Instance-Based Learning",
+      "path": "/content/courses/AI01/notes/missing_topics/unsupervised_and_instance_based_learning.md",
+      "sourceRef": "missing_topics/unsupervised_and_instance_based_learning.md",
+      "bytes": 4524,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "AI01 Machine Learning — Official VU Lecture Playlists",
+      "path": "/content/courses/AI01/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 159,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 6,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 44
+  }
+}

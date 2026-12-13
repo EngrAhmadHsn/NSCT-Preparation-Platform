@@ -1,0 +1,2516 @@
+{
+  "courseId": "CORE05",
+  "nsctTitle": "Information Security",
+  "programme": "Computing Core",
+  "section": "I",
+  "appendix": "A",
+  "creditHours": "3(2-3)",
+  "prerequisites": "None",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain key concepts of information security such as design principles, cryptography, risk management, and ethics"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Discuss legal, ethical, and professional issues in information security"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Apply various security and risk management tools for achieving information security and privacy"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Identify appropriate techniques to tackle and solve problems in the discipline of information security"
+    }
+  ],
+  "outline": "Information security foundations, security design principles; security mechanisms, symmetric and asymmetric cryptography, encryption, hash functions, digital signatures, key management, authentication and access control; software security, vulnerabilities and protections, malware, database security; network security, firewalls, intrusion detection; security policies, policy formation and enforcement, risk assessment, cybercrime, law and ethics in information security, privacy and anonymity of data.",
+  "outlineTopics": [
+    "Information security foundations",
+    "security design principles",
+    "security mechanisms",
+    "symmetric and asymmetric cryptography",
+    "encryption",
+    "hash functions",
+    "digital signatures",
+    "key management",
+    "authentication and access control",
+    "software security",
+    "vulnerabilities and protections",
+    "malware",
+    "database security",
+    "network security",
+    "firewalls",
+    "intrusion detection",
+    "security policies",
+    "policy formation and enforcement",
+    "risk assessment",
+    "cybercrime",
+    "law and ethics in information security",
+    "privacy and anonymity of data"
+  ],
+  "vuCode": "CS205",
+  "vuTitle": "Information Security",
+  "folder": "CS205_Information_Security",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/full_handout.pdf",
+    "bytes": 18350668,
+    "pages": 639
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_What_is_Information_Security.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_01_What_is_Information_Security.pdf",
+      "bytes": 245333,
+      "pages": 2,
+      "preview": "Topic No 1: What is Information Security?"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Why_Is_Information_Security_Needed.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_02_Why_Is_Information_Security_Needed.pdf",
+      "bytes": 346680,
+      "pages": 2,
+      "preview": "Topic No 02: Why Is Information Security Needed?"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Who_Is_Information_Security_For.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_03_Who_Is_Information_Security_For.pdf",
+      "bytes": 364071,
+      "pages": 3,
+      "preview": "– IT is an enabler for business and govt"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_How_Is_Information_Security_Implemented.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_04_How_Is_Information_Security_Implemented.pdf",
+      "bytes": 251104,
+      "pages": 2,
+      "preview": "Topic No 04: How Is Information Security Implemented?"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Who_Are_The_Players_In_Information_Security.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_05_Who_Are_The_Players_In_Information_Security.pdf",
+      "bytes": 243379,
+      "pages": 2,
+      "preview": "– Role-based access control and periodic reviews"
+    },
+    {
+      "n": 6,
+      "lecture": 4,
+      "file": "chapters/Chapter_06_Infosec_Transformation_Framework_4_Layers.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_06_Infosec_Transformation_Framework_4_Layers.pdf",
+      "bytes": 269375,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_What_Is_Information_Security_Hardening.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_07_What_Is_Information_Security_Hardening.pdf",
+      "bytes": 243620,
+      "pages": 2,
+      "preview": "− Implement controls"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_What_Is_Information_Security_Governance.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_08_What_Is_Information_Security_Governance.pdf",
+      "bytes": 294307,
+      "pages": 2,
+      "preview": "• Security in the “trenches:”"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Difference_Between_Policy_SOP_Guideline.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_09_Difference_Between_Policy_SOP_Guideline.pdf",
+      "bytes": 277450,
+      "pages": 2,
+      "preview": "• IT Governance Institute Definition:"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_What_Is_An_Information_Security_Program.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_10_What_Is_An_Information_Security_Program.pdf",
+      "bytes": 316533,
+      "pages": 3,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Role_of_People_Process_and_Tech_In_InfoSec.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_11_Role_of_People_Process_and_Tech_In_InfoSec.pdf",
+      "bytes": 315118,
+      "pages": 2,
+      "preview": "Topic No 11: Role of People, Process, and Tech In InfoSec"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Topic_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_12_Topic_12.pdf",
+      "bytes": 268983,
+      "pages": 2,
+      "preview": "Topic No 12: Role Of An Information Security Manager"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_What_Is_Information_Security_Awareness.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_13_What_Is_Information_Security_Awareness.pdf",
+      "bytes": 292896,
+      "pages": 2,
+      "preview": "Topic No 13: What Is Information Security Awareness?"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Leading_Security_Standards_Frameworks.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_14_Leading_Security_Standards_Frameworks.pdf",
+      "bytes": 625579,
+      "pages": 4,
+      "preview": "Topic No 14: Leading Security Standards & Frameworks"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_What_Is_Information_Security_Risk.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_15_What_Is_Information_Security_Risk.pdf",
+      "bytes": 279946,
+      "pages": 2,
+      "preview": "Topic No 15: What Is Information Security Risk?"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Information_Security_Lifecycle.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_16_Information_Security_Lifecycle.pdf",
+      "bytes": 288500,
+      "pages": 3,
+      "preview": "^ Exhibit 2.3—Continuous Risk Management Steps VU"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Management_Commitment.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_17_Management_Commitment.pdf",
+      "bytes": 249688,
+      "pages": 2,
+      "preview": "Topic No 17: Management Commitment"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Cyber_Security_Breaches.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_18_Cyber_Security_Breaches.pdf",
+      "bytes": 575920,
+      "pages": 5,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_Challenges_Of_InfoSec_Implementation.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_19_Challenges_Of_InfoSec_Implementation.pdf",
+      "bytes": 280522,
+      "pages": 2,
+      "preview": "Topic No 20: Challenges Of InfoSec Implementation"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Role_Of_A_Regulator.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_20_Role_Of_A_Regulator.pdf",
+      "bytes": 248716,
+      "pages": 2,
+      "preview": "Topic No 21: Role Of A Regulator"
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Status_Of_InfoSec_in_Pakistan.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_21_Status_Of_InfoSec_in_Pakistan.pdf",
+      "bytes": 297745,
+      "pages": 2,
+      "preview": "– National cyber security master plan"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_Solution_For_InfoSec_Improvement_PK.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_22_Solution_For_InfoSec_Improvement_PK.pdf",
+      "bytes": 321827,
+      "pages": 3,
+      "preview": "– Lack of awareness and management commitment"
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_Major_Components_Enterprise_IT_Network.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_23_Major_Components_Enterprise_IT_Network.pdf",
+      "bytes": 294067,
+      "pages": 2,
+      "preview": "• Distribution switch"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_OSI_Security_Architecture.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_24_OSI_Security_Architecture.pdf",
+      "bytes": 363731,
+      "pages": 3,
+      "preview": "– Security zone with placemenFtinofanpucbialilsMhedanwaegbemseervnetr, web & email security GWs, app security VU"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_New_IT_Frontiers_Cloud_Mobile_Social_IOT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_25_New_IT_Frontiers_Cloud_Mobile_Social_IOT.pdf",
+      "bytes": 423869,
+      "pages": 3,
+      "preview": "Model for Network Security VU"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Virtualization_Environment_Security.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_26_Virtualization_Environment_Security.pdf",
+      "bytes": 279764,
+      "pages": 2,
+      "preview": "Wearables Attack Surfaces VU"
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_Case_Study_Enterprise_Network_Small_Org.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_27_Case_Study_Enterprise_Network_Small_Org.pdf",
+      "bytes": 253843,
+      "pages": 3,
+      "preview": "– Controls: Policies, procedures and governance of VM lifecycle management"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Case_Study_Enterprise_Medium_Org.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_28_Case_Study_Enterprise_Medium_Org.pdf",
+      "bytes": 248236,
+      "pages": 3,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_Case_Study_Enterprise_Large_Org.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_29_Case_Study_Enterprise_Large_Org.pdf",
+      "bytes": 249014,
+      "pages": 2,
+      "preview": "Topic No 31: Case Study – Enterprise (Large Org)"
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Structure_Of_An_IT_Team.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_30_Structure_Of_An_IT_Team.pdf",
+      "bytes": 508183,
+      "pages": 4,
+      "preview": "– Weak vulnerability management"
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Objectives_Performance_KPIs_Priorities_Of_IT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_31_Objectives_Performance_KPIs_Priorities_Of_IT.pdf",
+      "bytes": 251228,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 32,
+      "lecture": 32,
+      "file": "chapters/Chapter_32_IT_Team_Interaction_With_Other_Stakeholders.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_32_IT_Team_Interaction_With_Other_Stakeholders.pdf",
+      "bytes": 244444,
+      "pages": 2,
+      "preview": "Topic No 34: IT Team Interaction With Other Stakeholders"
+    },
+    {
+      "n": 33,
+      "lecture": 1,
+      "file": "chapters/Chapter_33_Security_Overlay_Of_Enterprise_Part_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_33_Security_Overlay_Of_Enterprise_Part_1.pdf",
+      "bytes": 511437,
+      "pages": 3,
+      "preview": "Topic No 35: Security Overlay Of Enterprise (Part 1)"
+    },
+    {
+      "n": 34,
+      "lecture": 2,
+      "file": "chapters/Chapter_34_Security_Overlay_Of_Enterprise_Part_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_34_Security_Overlay_Of_Enterprise_Part_2.pdf",
+      "bytes": 749015,
+      "pages": 5,
+      "preview": "Topic No 36: Security Overlay Of Enterprise (Part 2)"
+    },
+    {
+      "n": 35,
+      "lecture": 3,
+      "file": "chapters/Chapter_35_Security_Overlay_Of_Enterprise_Part_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_35_Security_Overlay_Of_Enterprise_Part_3.pdf",
+      "bytes": 300357,
+      "pages": 2,
+      "preview": "Topic No 37: Security Overlay Of Enterprise (Part 3)"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_High_Availability_HA.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_36_High_Availability_HA.pdf",
+      "bytes": 486835,
+      "pages": 3,
+      "preview": "Even More Advanced Security:"
+    },
+    {
+      "n": 37,
+      "lecture": 37,
+      "file": "chapters/Chapter_37_High_Availability_Design.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_37_High_Availability_Design.pdf",
+      "bytes": 567241,
+      "pages": 4,
+      "preview": "Topic No 39: High Availability Design"
+    },
+    {
+      "n": 38,
+      "lecture": 38,
+      "file": "chapters/Chapter_38_Site_Redundancy.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_38_Site_Redundancy.pdf",
+      "bytes": 265678,
+      "pages": 2,
+      "preview": "Topic No 40: Site Redundancy"
+    },
+    {
+      "n": 39,
+      "lecture": 39,
+      "file": "chapters/Chapter_39_High_Availability_Redundancy_Case_Study.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_39_High_Availability_Redundancy_Case_Study.pdf",
+      "bytes": 245689,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 40,
+      "lecture": 40,
+      "file": "chapters/Chapter_40_Backup_Strategies.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_40_Backup_Strategies.pdf",
+      "bytes": 248394,
+      "pages": 3,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 41,
+      "lecture": 41,
+      "file": "chapters/Chapter_41_Security_Tools_Used_In_An_Enterprise.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_41_Security_Tools_Used_In_An_Enterprise.pdf",
+      "bytes": 347383,
+      "pages": 3,
+      "preview": "Topic no 43: Security Tools Used In An Enterprise"
+    },
+    {
+      "n": 42,
+      "lecture": 1,
+      "file": "chapters/Chapter_42_Security_Tools_Typical_Enterprise_Part_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_42_Security_Tools_Typical_Enterprise_Part_1.pdf",
+      "bytes": 491272,
+      "pages": 5,
+      "preview": "Topic no 44: Security Tools – Typical Enterprise (Part 1)"
+    },
+    {
+      "n": 43,
+      "lecture": 2,
+      "file": "chapters/Chapter_43_Security_Tools_Typical_Enterprise_Part_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_43_Security_Tools_Typical_Enterprise_Part_2.pdf",
+      "bytes": 445328,
+      "pages": 4,
+      "preview": "Topic no 45: Security Tools – Typical Enterprise (Part 2)"
+    },
+    {
+      "n": 44,
+      "lecture": 44,
+      "file": "chapters/Chapter_44_What_Does_Box_Security_Mean.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_44_What_Does_Box_Security_Mean.pdf",
+      "bytes": 243620,
+      "pages": 2,
+      "preview": "Topic no 46: What Does “Box Security” Mean?"
+    },
+    {
+      "n": 45,
+      "lecture": 45,
+      "file": "chapters/Chapter_45_Best_Approach_IT_Enterprise_Security.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_45_Best_Approach_IT_Enterprise_Security.pdf",
+      "bytes": 289806,
+      "pages": 2,
+      "preview": "FinancrieaqluMireamneangtesmtuednyt"
+    },
+    {
+      "n": 46,
+      "lecture": 46,
+      "file": "chapters/Chapter_46_What_Is_Disaster_Recovery_DR.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_46_What_Is_Disaster_Recovery_DR.pdf",
+      "bytes": 271388,
+      "pages": 2,
+      "preview": "Topic no 48: What Is Disaster Recovery (DR)?"
+    },
+    {
+      "n": 47,
+      "lecture": 47,
+      "file": "chapters/Chapter_47_What_is_Business_Continuity_BC.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_47_What_is_Business_Continuity_BC.pdf",
+      "bytes": 289805,
+      "pages": 2,
+      "preview": "• DR plan checklist:"
+    },
+    {
+      "n": 48,
+      "lecture": 1,
+      "file": "chapters/Chapter_48_DR_In_Enterprise_Architecture_Part_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_48_DR_In_Enterprise_Architecture_Part_1.pdf",
+      "bytes": 243740,
+      "pages": 2,
+      "preview": "• What is a BC plan?"
+    },
+    {
+      "n": 49,
+      "lecture": 2,
+      "file": "chapters/Chapter_49_DR_In_Enterprise_Architecture_Part_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_49_DR_In_Enterprise_Architecture_Part_2.pdf",
+      "bytes": 398866,
+      "pages": 4,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 50,
+      "lecture": 50,
+      "file": "chapters/Chapter_50_How_To_Determine_Security_Posture.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_50_How_To_Determine_Security_Posture.pdf",
+      "bytes": 243720,
+      "pages": 2,
+      "preview": "• Risk owner: manages risks associated with the IT asset. Authorized to make decisions associated with"
+    },
+    {
+      "n": 51,
+      "lecture": 51,
+      "file": "chapters/Chapter_51_Driving_Successful_Security_Transformation.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_51_Driving_Successful_Security_Transformation.pdf",
+      "bytes": 349913,
+      "pages": 3,
+      "preview": "Topic no 54: Driving Successful Security Transformation"
+    },
+    {
+      "n": 52,
+      "lecture": 52,
+      "file": "chapters/Chapter_52_Security_Hardening_Strategy.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_52_Security_Hardening_Strategy.pdf",
+      "bytes": 317969,
+      "pages": 2,
+      "preview": "Topic no 56: Security Hardening Strategy"
+    },
+    {
+      "n": 53,
+      "lecture": 53,
+      "file": "chapters/Chapter_53_Pre_requisites_For_Security_Hardening.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_53_Pre_requisites_For_Security_Hardening.pdf",
+      "bytes": 305242,
+      "pages": 2,
+      "preview": "Financial Management"
+    },
+    {
+      "n": 54,
+      "lecture": 54,
+      "file": "chapters/Chapter_54_Who_Will_Conduct_The_Security_Hardening.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_54_Who_Will_Conduct_The_Security_Hardening.pdf",
+      "bytes": 280685,
+      "pages": 3,
+      "preview": "− Bring a focus on delivering results"
+    },
+    {
+      "n": 55,
+      "lecture": 8,
+      "file": "chapters/Chapter_55_8_Step_Methodology_Security_Hardening_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_55_8_Step_Methodology_Security_Hardening_1.pdf",
+      "bytes": 439893,
+      "pages": 3,
+      "preview": "• Business stakeholders:"
+    },
+    {
+      "n": 56,
+      "lecture": 8,
+      "file": "chapters/Chapter_56_8_Step_Methodology_Security_Hardening_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_56_8_Step_Methodology_Security_Hardening_2.pdf",
+      "bytes": 243749,
+      "pages": 2,
+      "preview": "Topic no 60: 8 Step Methodology – Security Hardening (2)"
+    },
+    {
+      "n": 57,
+      "lecture": 65,
+      "file": "chapters/Chapter_57_65_A_Look_At_CIS_Security_Benchmarks_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_57_65_A_Look_At_CIS_Security_Benchmarks_1.pdf",
+      "bytes": 680479,
+      "pages": 6,
+      "preview": "– Send checklist back to InfoSec team"
+    },
+    {
+      "n": 58,
+      "lecture": 1,
+      "file": "chapters/Chapter_58_A_Look_At_DISA_STIGs_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_58_A_Look_At_DISA_STIGs_1.pdf",
+      "bytes": 858191,
+      "pages": 5,
+      "preview": "− Impact Financial Management VU Table of Contents"
+    },
+    {
+      "n": 59,
+      "lecture": 2,
+      "file": "chapters/Chapter_59_A_Look_At_DISA_STIGs_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_59_A_Look_At_DISA_STIGs_2.pdf",
+      "bytes": 546671,
+      "pages": 4,
+      "preview": "i ' DISA STIG ViewFeirn: 2a.5n.4cial Management VU*"
+    },
+    {
+      "n": 60,
+      "lecture": 3,
+      "file": "chapters/Chapter_60_A_Look_At_DISA_STIGs_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_60_A_Look_At_DISA_STIGs_3.pdf",
+      "bytes": 544706,
+      "pages": 3,
+      "preview": "General Information Financial Management VU"
+    },
+    {
+      "n": 61,
+      "lecture": 4,
+      "file": "chapters/Chapter_61_A_Look_At_DISA_STIGs_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_61_A_Look_At_DISA_STIGs_4.pdf",
+      "bytes": 343520,
+      "pages": 2,
+      "preview": "Topic no 69: A Look At DISA STIGs (4)"
+    },
+    {
+      "n": 62,
+      "lecture": 62,
+      "file": "chapters/Chapter_62_Comparison_of_CIS_Vs_DISA.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_62_Comparison_of_CIS_Vs_DISA.pdf",
+      "bytes": 320682,
+      "pages": 2,
+      "preview": "– If console access is not configured to timeout at 10 minutes or less, this is a finding."
+    },
+    {
+      "n": 63,
+      "lecture": 2012,
+      "file": "chapters/Chapter_63_Security_Hardening_Windows_Server_2012R2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_63_Security_Hardening_Windows_Server_2012R2.pdf",
+      "bytes": 364410,
+      "pages": 3,
+      "preview": "• How to select CIS/DISA:"
+    },
+    {
+      "n": 64,
+      "lecture": 64,
+      "file": "chapters/Chapter_64_Case_Study_Security_Hardening_Linux.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_64_Case_Study_Security_Hardening_Linux.pdf",
+      "bytes": 284854,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 65,
+      "lecture": 65,
+      "file": "chapters/Chapter_65_Security_Hardening_Case_Study_Solaris.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_65_Security_Hardening_Case_Study_Solaris.pdf",
+      "bytes": 319933,
+      "pages": 2,
+      "preview": "− Protocols such as telnet, VNC, RDP, or others that do not actively support strong encryption"
+    },
+    {
+      "n": 66,
+      "lecture": 66,
+      "file": "chapters/Chapter_66_Case_Study_Security_Hardening_Apache.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_66_Case_Study_Security_Hardening_Apache.pdf",
+      "bytes": 286781,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 67,
+      "lecture": 67,
+      "file": "chapters/Chapter_67_Security_Hardening_Case_Study_Oracle.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_67_Security_Hardening_Case_Study_Oracle.pdf",
+      "bytes": 337991,
+      "pages": 2,
+      "preview": "− Remediation: Create the following entry in your logging.properties file. This field is specified in"
+    },
+    {
+      "n": 68,
+      "lecture": 68,
+      "file": "chapters/Chapter_68_Case_Study_Security_Hardening_MS_SQL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_68_Case_Study_Security_Hardening_MS_SQL.pdf",
+      "bytes": 294385,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 69,
+      "lecture": 69,
+      "file": "chapters/Chapter_69_Security_Hardening_Case_Study_Oracle.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_69_Security_Hardening_Case_Study_Oracle.pdf",
+      "bytes": 329397,
+      "pages": 3,
+      "preview": "• Profile applicability:"
+    },
+    {
+      "n": 70,
+      "lecture": 8,
+      "file": "chapters/Chapter_70_Case_Study_Security_Hardening_Windows_8.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_70_Case_Study_Security_Hardening_Windows_8.pdf",
+      "bytes": 291564,
+      "pages": 2,
+      "preview": "Topic no 78: Case Study Security Hardening – Windows 8"
+    },
+    {
+      "n": 71,
+      "lecture": 10,
+      "file": "chapters/Chapter_71_Case_Study_Security_Hardening_Win_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_71_Case_Study_Security_Hardening_Win_10.pdf",
+      "bytes": 306227,
+      "pages": 2,
+      "preview": "Topic no 79: Case Study Security Hardening – Win 10"
+    },
+    {
+      "n": 72,
+      "lecture": 72,
+      "file": "chapters/Chapter_72_Case_Study_Security_Hardening_MS_Exchange.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_72_Case_Study_Security_Hardening_MS_Exchange.pdf",
+      "bytes": 287038,
+      "pages": 2,
+      "preview": "NIST SP 800-53A :: CM-6.1 (iv) Financial Management VU"
+    },
+    {
+      "n": 73,
+      "lecture": 73,
+      "file": "chapters/Chapter_73_Security_Hardening_Case_Study_AD.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_73_Security_Hardening_Case_Study_AD.pdf",
+      "bytes": 301559,
+      "pages": 2,
+      "preview": "Topic No 81: Security Hardening – Case Study – AD"
+    },
+    {
+      "n": 74,
+      "lecture": 74,
+      "file": "chapters/Chapter_74_Case_Study_Security_Hardening_IE_Browser.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_74_Case_Study_Security_Hardening_IE_Browser.pdf",
+      "bytes": 295802,
+      "pages": 2,
+      "preview": "– Create the necessary documentation that identifies the members of the Domain Admins group."
+    },
+    {
+      "n": 75,
+      "lecture": 75,
+      "file": "chapters/Chapter_75_Security_Hardening_Case_Study_Chrome.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_75_Security_Hardening_Case_Study_Chrome.pdf",
+      "bytes": 378028,
+      "pages": 3,
+      "preview": " Configure this setting in a manner that is consistent with security and operational requirements of your"
+    },
+    {
+      "n": 76,
+      "lecture": 76,
+      "file": "chapters/Chapter_76_Case_Study_Security_Hardening_Firefox.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_76_Case_Study_Security_Hardening_Firefox.pdf",
+      "bytes": 290279,
+      "pages": 2,
+      "preview": "individual) falsely denying having performed organization-defined actions to be covered by"
+    },
+    {
+      "n": 77,
+      "lecture": 77,
+      "file": "chapters/Chapter_77_Security_Hardening_Case_Study_FW.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_77_Security_Hardening_Case_Study_FW.pdf",
+      "bytes": 296385,
+      "pages": 2,
+      "preview": "Topic No 85: Security Hardening – Case Study – FW"
+    },
+    {
+      "n": 78,
+      "lecture": 78,
+      "file": "chapters/Chapter_78_Security_Hardening_Case_Study_Switch.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_78_Security_Hardening_Case_Study_Switch.pdf",
+      "bytes": 349281,
+      "pages": 2,
+      "preview": "Topic No 86: Security Hardening – Case Study – Switch"
+    },
+    {
+      "n": 79,
+      "lecture": 15,
+      "file": "chapters/Chapter_79_Case_Study_Security_Hardening_Cisco_IOS_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_79_Case_Study_Security_Hardening_Cisco_IOS_15.pdf",
+      "bytes": 304296,
+      "pages": 2,
+      "preview": "• Fix Text: Financial Management VU"
+    },
+    {
+      "n": 80,
+      "lecture": 80,
+      "file": "chapters/Chapter_80_Security_Hardening_Case_Study_WLAN.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_80_Security_Hardening_Case_Study_WLAN.pdf",
+      "bytes": 365259,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 81,
+      "lecture": 3,
+      "file": "chapters/Chapter_81_Security_Hardening_Case_Study_L3_Switch.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_81_Security_Hardening_Case_Study_L3_Switch.pdf",
+      "bytes": 352127,
+      "pages": 2,
+      "preview": " Check Content: Financial Management VU"
+    },
+    {
+      "n": 82,
+      "lecture": 82,
+      "file": "chapters/Chapter_82_Case_Study_Security_Hardening_VMware.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_82_Case_Study_Security_Hardening_VMware.pdf",
+      "bytes": 302358,
+      "pages": 3,
+      "preview": "– Hence, it is imperative that L2TP sessions are authenticated prior to transporting traffic"
+    },
+    {
+      "n": 83,
+      "lecture": 92,
+      "file": "chapters/Chapter_83_92_Software_Security_Fundamentals_SAMM_SAMM_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_83_92_Software_Security_Fundamentals_SAMM_SAMM_2.pdf",
+      "bytes": 472310,
+      "pages": 3,
+      "preview": "Topic no 91 & 92 : Software Security Fundamentals-SAMM & SAMM-2"
+    },
+    {
+      "n": 84,
+      "lecture": 93,
+      "file": "chapters/Chapter_84_Topic_93.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_84_Topic_93.pdf",
+      "bytes": 454935,
+      "pages": 3,
+      "preview": "• Policy & Compliance:"
+    },
+    {
+      "n": 85,
+      "lecture": 85,
+      "file": "chapters/Chapter_85_SECURITY_HARDENING_SOFTWARE_APPLICATIONS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_85_SECURITY_HARDENING_SOFTWARE_APPLICATIONS.pdf",
+      "bytes": 515739,
+      "pages": 4,
+      "preview": "– By enhancing the software design process with reusable services and components, the overall"
+    },
+    {
+      "n": 86,
+      "lecture": 86,
+      "file": "chapters/Chapter_86_CASE_STUDY_ASP_NET_SECURITY_HARDENING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_86_CASE_STUDY_ASP_NET_SECURITY_HARDENING.pdf",
+      "bytes": 251968,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 87,
+      "lecture": 87,
+      "file": "chapters/Chapter_87_CASE_STUDY_PHP_SECURITY_HARDENING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_87_CASE_STUDY_PHP_SECURITY_HARDENING.pdf",
+      "bytes": 250870,
+      "pages": 2,
+      "preview": "− HTTPS & some general configuration"
+    },
+    {
+      "n": 88,
+      "lecture": 88,
+      "file": "chapters/Chapter_88_CASE_STUDY_ASP_NET_MVC_SECURITY_HARDENING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_88_CASE_STUDY_ASP_NET_MVC_SECURITY_HARDENING.pdf",
+      "bytes": 277993,
+      "pages": 2,
+      "preview": "Always keep the installed PHP version updated. You can use versionscan to check for possible"
+    },
+    {
+      "n": 89,
+      "lecture": 89,
+      "file": "chapters/Chapter_89_Security_Hardening_Case_Study_SharePoint.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_89_Security_Hardening_Case_Study_SharePoint.pdf",
+      "bytes": 362742,
+      "pages": 3,
+      "preview": "− DO: Use a strong encryption routine such as AES-512 where personally identifiable data needs to be"
+    },
+    {
+      "n": 90,
+      "lecture": 90,
+      "file": "chapters/Chapter_90_CASE_STUDY_C_APPLICATIONS_SECURITY_HARDENING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_90_CASE_STUDY_C_APPLICATIONS_SECURITY_HARDENING.pdf",
+      "bytes": 392046,
+      "pages": 3,
+      "preview": "Topic no 99: CASE STUDY – C APPLICATIONS SECURITY HARDENING"
+    },
+    {
+      "n": 91,
+      "lecture": 91,
+      "file": "chapters/Chapter_91_CASE_STUDY_C_APPLICATIONS_SECURITY_HARDENING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_91_CASE_STUDY_C_APPLICATIONS_SECURITY_HARDENING.pdf",
+      "bytes": 381970,
+      "pages": 3,
+      "preview": "Topic no 100: CASE STUDY – C++ APPLICATIONS SECURITY HARDENING"
+    },
+    {
+      "n": 92,
+      "lecture": 92,
+      "file": "chapters/Chapter_92_CASE_STUDY_JAVA_APPLICATIONS_SECURITY_HARDENING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_92_CASE_STUDY_JAVA_APPLICATIONS_SECURITY_HARDENING.pdf",
+      "bytes": 441235,
+      "pages": 3,
+      "preview": "• Compliant Code Example:"
+    },
+    {
+      "n": 93,
+      "lecture": 93,
+      "file": "chapters/Chapter_93_CASE_STUDY_PERL_APPLICATIONS_SECURITY_HARDENING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_93_CASE_STUDY_PERL_APPLICATIONS_SECURITY_HARDENING.pdf",
+      "bytes": 480791,
+      "pages": 3,
+      "preview": "• Compliant Solution:"
+    },
+    {
+      "n": 94,
+      "lecture": 94,
+      "file": "chapters/Chapter_94_Case_Study_Security_Hardening_Android.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_94_Case_Study_Security_Hardening_Android.pdf",
+      "bytes": 292203,
+      "pages": 2,
+      "preview": " This compliant code example avoids the use of printf(), since print() provides sufficient"
+    },
+    {
+      "n": 95,
+      "lecture": 10,
+      "file": "chapters/Chapter_95_Case_Study_Security_Hardening_Apple_IOS_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_95_Case_Study_Security_Hardening_Apple_IOS_10.pdf",
+      "bytes": 293241,
+      "pages": 2,
+      "preview": "12. Tap Android Device Manager."
+    },
+    {
+      "n": 96,
+      "lecture": 96,
+      "file": "chapters/Chapter_96_CASE_STUDY_ASTERISK_VOIP_SECURITY_HARDENING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_96_CASE_STUDY_ASTERISK_VOIP_SECURITY_HARDENING.pdf",
+      "bytes": 250340,
+      "pages": 2,
+      "preview": "4. In the right windowpane, verify that under the tab"
+    },
+    {
+      "n": 97,
+      "lecture": 2,
+      "file": "chapters/Chapter_97_CASE_STUDY_ASTERISK_VOIP_SECURITY_HARDENING_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_97_CASE_STUDY_ASTERISK_VOIP_SECURITY_HARDENING_2.pdf",
+      "bytes": 332385,
+      "pages": 3,
+      "preview": "• Use VPNs for remote access and limit to specific IP addresses"
+    },
+    {
+      "n": 98,
+      "lecture": 98,
+      "file": "chapters/Chapter_98_Version_Control_Best_Practices.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_98_Version_Control_Best_Practices.pdf",
+      "bytes": 178845,
+      "pages": 2,
+      "preview": "3. An auditable change history F(ei.nga.,nwchiaalt Mchaanngaegde,mwehnent , and by whom) VU"
+    },
+    {
+      "n": 99,
+      "lecture": 99,
+      "file": "chapters/Chapter_99_SECURITY_HARDENING_SECURE_SOFTWARE.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_99_SECURITY_HARDENING_SECURE_SOFTWARE.pdf",
+      "bytes": 167489,
+      "pages": 2,
+      "preview": "dependent files to the system."
+    },
+    {
+      "n": 100,
+      "lecture": 112,
+      "file": "chapters/Chapter_100_112_QUALYS_DEMO_SECURITY_HARDENING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_100_112_QUALYS_DEMO_SECURITY_HARDENING.pdf",
+      "bytes": 682238,
+      "pages": 11,
+      "preview": "• Step 2: Apply the failed controls using AD (for Windows) or manually for other systems & devices VU"
+    },
+    {
+      "n": 101,
+      "lecture": 101,
+      "file": "chapters/Chapter_101_SECURITY_HARDENING_LIFECYCLE.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_101_SECURITY_HARDENING_LIFECYCLE.pdf",
+      "bytes": 201162,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 102,
+      "lecture": 102,
+      "file": "chapters/Chapter_102_Hardening_When_CIS_DISA_STIG_Not_Available.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_102_Hardening_When_CIS_DISA_STIG_Not_Available.pdf",
+      "bytes": 182794,
+      "pages": 3,
+      "preview": "Pursue the 8 step hardening methodology"
+    },
+    {
+      "n": 103,
+      "lecture": 103,
+      "file": "chapters/Chapter_103_QUALYS_POLICY_LIBRARIES.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_103_QUALYS_POLICY_LIBRARIES.pdf",
+      "bytes": 419521,
+      "pages": 5,
+      "preview": "Topic no 115: QUALYS POLICY LIBRARIES VU"
+    },
+    {
+      "n": 104,
+      "lecture": 104,
+      "file": "chapters/Chapter_104_Security_Hardening_For_Outsourced_IT_Assets.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_104_Security_Hardening_For_Outsourced_IT_Assets.pdf",
+      "bytes": 141090,
+      "pages": 3,
+      "preview": "Topic no 116: Security Hardening For Outsourced IT Assets VU"
+    },
+    {
+      "n": 105,
+      "lecture": 105,
+      "file": "chapters/Chapter_105_What_is_Vulnerability_Management.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_105_What_is_Vulnerability_Management.pdf",
+      "bytes": 150912,
+      "pages": 4,
+      "preview": "Topic no 117: What is Vulnerability Management? VU"
+    },
+    {
+      "n": 106,
+      "lecture": 106,
+      "file": "chapters/Chapter_106_Why_Is_Software_Insecure.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_106_Why_Is_Software_Insecure.pdf",
+      "bytes": 208488,
+      "pages": 3,
+      "preview": "Topic no 119: Why Is Software Insecure? VU"
+    },
+    {
+      "n": 107,
+      "lecture": 107,
+      "file": "chapters/Chapter_107_What_Is_CVE_Vulnerability_Database.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_107_What_Is_CVE_Vulnerability_Database.pdf",
+      "bytes": 344295,
+      "pages": 4,
+      "preview": "− Malware exploits flaws in a system in order to do its work. In addition, the"
+    },
+    {
+      "n": 108,
+      "lecture": 108,
+      "file": "chapters/Chapter_108_What_Is_An_Exploit.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_108_What_Is_An_Exploit.pdf",
+      "bytes": 205976,
+      "pages": 3,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 109,
+      "lecture": 2,
+      "file": "chapters/Chapter_109_Effective_Vulnerability_Management_Stage_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_109_Effective_Vulnerability_Management_Stage_2.pdf",
+      "bytes": 174579,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 110,
+      "lecture": 1,
+      "file": "chapters/Chapter_110_Security_Breach_Case_Study_1_Home_Dept_2014.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_110_Security_Breach_Case_Study_1_Home_Dept_2014.pdf",
+      "bytes": 179864,
+      "pages": 3,
+      "preview": "• Stage 2 (Patching) will seal all the entry points for an attacker to gain access or to penetrate a system"
+    },
+    {
+      "n": 111,
+      "lecture": 111,
+      "file": "chapters/Chapter_111_Best_Practices_For_Applying_Security_Patches.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_111_Best_Practices_For_Applying_Security_Patches.pdf",
+      "bytes": 184442,
+      "pages": 3,
+      "preview": "− Opening the email launched the download of malicious files to the user's computer and"
+    },
+    {
+      "n": 112,
+      "lecture": 112,
+      "file": "chapters/Chapter_112_Who_Conducts_Vulnerability_Management.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_112_Who_Conducts_Vulnerability_Management.pdf",
+      "bytes": 201271,
+      "pages": 3,
+      "preview": "2. Read all related documentation:"
+    },
+    {
+      "n": 113,
+      "lecture": 113,
+      "file": "chapters/Chapter_113_Nessus_Features.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_113_Nessus_Features.pdf",
+      "bytes": 208762,
+      "pages": 3,
+      "preview": "Topic no 128: Nessus Features VU"
+    },
+    {
+      "n": 114,
+      "lecture": 114,
+      "file": "chapters/Chapter_114_Qualys_Features.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_114_Qualys_Features.pdf",
+      "bytes": 387730,
+      "pages": 3,
+      "preview": "Topic no 129: Qualys Features VU"
+    },
+    {
+      "n": 115,
+      "lecture": 1,
+      "file": "chapters/Chapter_115_Nessus_Demo_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_115_Nessus_Demo_1.pdf",
+      "bytes": 316486,
+      "pages": 6,
+      "preview": "– Annual subscription service model VU"
+    },
+    {
+      "n": 116,
+      "lecture": 2,
+      "file": "chapters/Chapter_116_Nessus_Demo_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_116_Nessus_Demo_2.pdf",
+      "bytes": 371011,
+      "pages": 6,
+      "preview": "Topic no 131: Nessus Demo – 2 VU"
+    },
+    {
+      "n": 117,
+      "lecture": 117,
+      "file": "chapters/Chapter_117_How_Do_VM_Scanners_Work.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_117_How_Do_VM_Scanners_Work.pdf",
+      "bytes": 159263,
+      "pages": 3,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 118,
+      "lecture": 118,
+      "file": "chapters/Chapter_118_Open_Source_Vulnerability_Scanners.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_118_Open_Source_Vulnerability_Scanners.pdf",
+      "bytes": 291698,
+      "pages": 3,
+      "preview": "− Once the TCP port scanFnininagnchiaalsMbaeneangepmerefnotrmed, the scanner tries to identify VU"
+    },
+    {
+      "n": 119,
+      "lecture": 119,
+      "file": "chapters/Chapter_119_Suggested_Frequency_For_VM_Scanning.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_119_Suggested_Frequency_For_VM_Scanning.pdf",
+      "bytes": 138674,
+      "pages": 2,
+      "preview": "APP Topic no 140: Suggested Frequency For VM Scanning VU"
+    },
+    {
+      "n": 120,
+      "lecture": 120,
+      "file": "chapters/Chapter_120_VM_Challenges_Pitfalls.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_120_VM_Challenges_Pitfalls.pdf",
+      "bytes": 138618,
+      "pages": 2,
+      "preview": "– Lack of discipline and management support"
+    },
+    {
+      "n": 121,
+      "lecture": 121,
+      "file": "chapters/Chapter_121_IT_Asset_Management_Challenges.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_121_IT_Asset_Management_Challenges.pdf",
+      "bytes": 140182,
+      "pages": 2,
+      "preview": "• Internal expertise on VM tool VU"
+    },
+    {
+      "n": 122,
+      "lecture": 122,
+      "file": "chapters/Chapter_122_ASSET_MANAGEMENT_TOOLS_FOR_SECURITY_FUNCTIONS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_122_ASSET_MANAGEMENT_TOOLS_FOR_SECURITY_FUNCTIONS.pdf",
+      "bytes": 273438,
+      "pages": 3,
+      "preview": "– New assets added & old assets removed VU"
+    },
+    {
+      "n": 123,
+      "lecture": 123,
+      "file": "chapters/Chapter_123_WHAT_IS_SECURITY_ENGINEERING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_123_WHAT_IS_SECURITY_ENGINEERING.pdf",
+      "bytes": 271320,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 124,
+      "lecture": 124,
+      "file": "chapters/Chapter_124_WHAT_IS_THE_OBJECTIVE_OF_SECURITY_ENGINEERING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_124_WHAT_IS_THE_OBJECTIVE_OF_SECURITY_ENGINEERING.pdf",
+      "bytes": 338068,
+      "pages": 2,
+      "preview": "• Web servers, email gatewaysF,iwneabncgiaatel wMaayns agement VU"
+    },
+    {
+      "n": 125,
+      "lecture": 125,
+      "file": "chapters/Chapter_125_WHOSE_RESPONSIBILITY_IS_SECURITY_ENGINEERING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_125_WHOSE_RESPONSIBILITY_IS_SECURITY_ENGINEERING.pdf",
+      "bytes": 275736,
+      "pages": 2,
+      "preview": "• Edge FW, data center FW Financial Management VU"
+    },
+    {
+      "n": 126,
+      "lecture": 20,
+      "file": "chapters/Chapter_126_CIS_20_CRITICAL_SECURITY_CONTROLS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_126_CIS_20_CRITICAL_SECURITY_CONTROLS.pdf",
+      "bytes": 456109,
+      "pages": 3,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 127,
+      "lecture": 1,
+      "file": "chapters/Chapter_127_CSC1_Inventory_Of_Authorized_Unauthorized_Devices.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_127_CSC1_Inventory_Of_Authorized_Unauthorized_Devices.pdf",
+      "bytes": 292368,
+      "pages": 3,
+      "preview": "• CSC 10: Data Recovery Capability Financial Management VU"
+    },
+    {
+      "n": 128,
+      "lecture": 2,
+      "file": "chapters/Chapter_128_CSC2_Inventory_Of_Authorized_Unauthorized_Software.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_128_CSC2_Inventory_Of_Authorized_Unauthorized_Software.pdf",
+      "bytes": 291475,
+      "pages": 2,
+      "preview": "1.6: Use client certificates to validate and auFtihneannticciaatel Msysatnemagsepmrieonr tto connecting to the private network. VU"
+    },
+    {
+      "n": 129,
+      "lecture": 3,
+      "file": "chapters/Chapter_129_CSC3_II_Secure_Configurations_For_HW_SW.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_129_CSC3_II_Secure_Configurations_For_HW_SW.pdf",
+      "bytes": 355493,
+      "pages": 3,
+      "preview": ": Store the master images on securely conFfiinguarnecdiaslerMvearns,avgaelmideantetd with integrity checking tools capable of VU"
+    },
+    {
+      "n": 130,
+      "lecture": 156,
+      "file": "chapters/Chapter_130_156_CSC5_I_Controlled_Use_of_Administrative_Privileges.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_130_156_CSC5_I_Controlled_Use_of_Administrative_Privileges.pdf",
+      "bytes": 290343,
+      "pages": 2,
+      "preview": ": Establish a process to risk-rate vulFneinraabnilcitiiaelsMbaasnedagoenmtheenetxploitability and potential impact of the VU"
+    },
+    {
+      "n": 131,
+      "lecture": 158,
+      "file": "chapters/Chapter_131_158_CSC6_I_MAINTENANCE_MONITORING_ANALYSIS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_131_158_CSC6_I_MAINTENANCE_MONITORING_ANALYSIS.pdf",
+      "bytes": 242491,
+      "pages": 2,
+      "preview": "the administrator should transition tFoinaadnmciianliMstraantiavgeempernivtileges using tools such as Sudo on VU"
+    },
+    {
+      "n": 132,
+      "lecture": 160,
+      "file": "chapters/Chapter_132_160_CSC7_I_EMAIL_AND_WEB_BROWSER.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_132_160_CSC7_I_EMAIL_AND_WEB_BROWSER.pdf",
+      "bytes": 242111,
+      "pages": 2,
+      "preview": "Topic No 159 & 160: CSFiCna7n-cIia:l MEaMnaAgeImLenAt ND WEB BROWSER VU"
+    },
+    {
+      "n": 133,
+      "lecture": 162,
+      "file": "chapters/Chapter_133_162_CSC8_I_MALWARE_DEFENSES.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_133_162_CSC8_I_MALWARE_DEFENSES.pdf",
+      "bytes": 241662,
+      "pages": 2,
+      "preview": "Topic No 161 & 16F2i:nCanSciCal8M-Ia:nMageAmLenWt ARE DEFENSES VU"
+    },
+    {
+      "n": 134,
+      "lecture": 9,
+      "file": "chapters/Chapter_134_CIS_CONTROL_9_LIMITATION_CONTROL_OF.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_134_CIS_CONTROL_9_LIMITATION_CONTROL_OF.pdf",
+      "bytes": 350806,
+      "pages": 3,
+      "preview": "Topic No 163: CIS CONTFRinaOnLcia9l :MLanIaMgeImTeAntTION & CONTROL OF VU"
+    },
+    {
+      "n": 135,
+      "lecture": 10,
+      "file": "chapters/Chapter_135_CIS_CONTROL_10_DATA_RECOVERY_CAPABILITIES.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_135_CIS_CONTROL_10_DATA_RECOVERY_CAPABILITIES.pdf",
+      "bytes": 261021,
+      "pages": 2,
+      "preview": "Topic No 164: CIS CONTRFOinLan1c0ia:l DMAanTagAemReEntCOVERY CAPABILITIES VU"
+    },
+    {
+      "n": 136,
+      "lecture": 166,
+      "file": "chapters/Chapter_136_166_CIS_CONTROL_11_SECURE_CONFIG_FOR.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_136_166_CIS_CONTROL_11_SECURE_CONFIG_FOR.pdf",
+      "bytes": 369608,
+      "pages": 3,
+      "preview": "Procedures & Tools: Financial Management VU"
+    },
+    {
+      "n": 137,
+      "lecture": 168,
+      "file": "chapters/Chapter_137_168_169_CIS_CONTROL_12_BOUNDARY_DEFENSE_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_137_168_169_CIS_CONTROL_12_BOUNDARY_DEFENSE_I.pdf",
+      "bytes": 365050,
+      "pages": 3,
+      "preview": "Topic No 167, 168 & 169:FCinIaSnCciOalNMTaRnaOgLem1e2n:tBOUNDARY DEFENSE – I VU"
+    },
+    {
+      "n": 138,
+      "lecture": 171,
+      "file": "chapters/Chapter_138_171_172_CIS_CONTROL_13_DATA_PROTECTION_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_138_171_172_CIS_CONTROL_13_DATA_PROTECTION_I.pdf",
+      "bytes": 338695,
+      "pages": 3,
+      "preview": "Topic No 170, 171 & 172:FCinIaSnCciaOl NMTaRnaOgeLm1e3n:t DATA PROTECTION-I VU"
+    },
+    {
+      "n": 139,
+      "lecture": 174,
+      "file": "chapters/Chapter_139_174_CIS_CONTROL_14_CONTROLLED_ACCESS_NEED_TO_KNOW_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_139_174_CIS_CONTROL_14_CONTROLLED_ACCESS_NEED_TO_KNOW_I.pdf",
+      "bytes": 337842,
+      "pages": 3,
+      "preview": "Topic No 173 & 174: CIS CONTROFiLna1n4c:iaCl MONanTaRgeOmLenLtED ACCESS-NEED TO KNOW-I VU"
+    },
+    {
+      "n": 140,
+      "lecture": 176,
+      "file": "chapters/Chapter_140_176_177_CIS_CONTROL_15_WIRELESS_ACCESS_CONTROL_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_140_176_177_CIS_CONTROL_15_WIRELESS_ACCESS_CONTROL_I.pdf",
+      "bytes": 273621,
+      "pages": 2,
+      "preview": "Topic No 175,176 & 177: CIS CFOinNanTcRiaOl MLa1n5a:gWemIeRnEt LESS ACCESS CONTROL-I VU"
+    },
+    {
+      "n": 141,
+      "lecture": 179,
+      "file": "chapters/Chapter_141_179_180_CIS_CONTROL_16_ACCOUNT_MONITORING.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_141_179_180_CIS_CONTROL_16_ACCOUNT_MONITORING.pdf",
+      "bytes": 342760,
+      "pages": 4,
+      "preview": ": Disable Peer-to-peer WirelessFNineatnwcoiarlkMCaanpaagebmileitniet s on Wireless Clients VU"
+    },
+    {
+      "n": 142,
+      "lecture": 182,
+      "file": "chapters/Chapter_142_182_CIS_CONTROL_17_SECURITY_AWARENESS_TRAINING_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_142_182_CIS_CONTROL_17_SECURITY_AWARENESS_TRAINING_I.pdf",
+      "bytes": 263733,
+      "pages": 2,
+      "preview": "Topic No 181, 182: CIS CONTRFOinLan1c7ia: lSMEaCnUagReImTeYntAWARENESS & TRAINING-I VU"
+    },
+    {
+      "n": 143,
+      "lecture": 184,
+      "file": "chapters/Chapter_143_184_185_CIS_CONTROL_18_APPLICATION_SOFTWARE_SECURITY_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_143_184_185_CIS_CONTROL_18_APPLICATION_SOFTWARE_SECURITY_I.pdf",
+      "bytes": 327430,
+      "pages": 3,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 144,
+      "lecture": 187,
+      "file": "chapters/Chapter_144_187_CIS_CONTROL_19_INCIDENT_RESPONSE_MANAGEMENT_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_144_187_CIS_CONTROL_19_INCIDENT_RESPONSE_MANAGEMENT_I.pdf",
+      "bytes": 323554,
+      "pages": 3,
+      "preview": "• For applications that are not wFebin-abnasceiadl,Mspaencaigfiecmaepnptlication firewalls should be deployed VU"
+    },
+    {
+      "n": 145,
+      "lecture": 189,
+      "file": "chapters/Chapter_145_189_CIS_CONTROL_20_PEN_TESTS_RED_TEAM_EXERCISES_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_145_189_CIS_CONTROL_20_PEN_TESTS_RED_TEAM_EXERCISES_I.pdf",
+      "bytes": 267211,
+      "pages": 2,
+      "preview": "Topic No 188, 189: CIS CONTRFOinLan2c0ia:lPMEaNnaTgEemSeTnSt & RED TEAM EXERCISES-I VU"
+    },
+    {
+      "n": 146,
+      "lecture": 146,
+      "file": "chapters/Chapter_146_What_Is_IT_Governance.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_146_What_Is_IT_Governance.pdf",
+      "bytes": 290218,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 147,
+      "lecture": 147,
+      "file": "chapters/Chapter_147_What_Is_Information_Security_Governance.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_147_What_Is_Information_Security_Governance.pdf",
+      "bytes": 415132,
+      "pages": 3,
+      "preview": "– COBIT (Control ObjectiFviensafnocriaIlnMfoarmnaagteiomne&nt Related Technology) VU"
+    },
+    {
+      "n": 148,
+      "lecture": 4,
+      "file": "chapters/Chapter_148_Why_Is_InfoSec_Governance_At_Stage_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_148_Why_Is_InfoSec_Governance_At_Stage_4.pdf",
+      "bytes": 305404,
+      "pages": 2,
+      "preview": "Topic No 192: WFhiynaIsncIinafloMSeacnaGgeomveernnt ance At Stage 4? VU"
+    },
+    {
+      "n": 149,
+      "lecture": 4,
+      "file": "chapters/Chapter_149_Can_InfoSec_Governance_Be_Before_Stage_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_149_Can_InfoSec_Governance_Be_Before_Stage_4.pdf",
+      "bytes": 288917,
+      "pages": 2,
+      "preview": "– that is why security transFfionramnactiaiolnMiasnraegqeumireendt VU"
+    },
+    {
+      "n": 150,
+      "lecture": 150,
+      "file": "chapters/Chapter_150_Pakistans_InfoSecurity_Posture_Challenges.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_150_Pakistans_InfoSecurity_Posture_Challenges.pdf",
+      "bytes": 525630,
+      "pages": 3,
+      "preview": "• However: Financial Management VU"
+    },
+    {
+      "n": 151,
+      "lecture": 151,
+      "file": "chapters/Chapter_151_InfoSec_Governance_Building_Blocks.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_151_InfoSec_Governance_Building_Blocks.pdf",
+      "bytes": 300419,
+      "pages": 2,
+      "preview": "Topic No 195: IFnifnoaSnecciaGl MovaenrangaenmceentBuilding Blocks VU"
+    },
+    {
+      "n": 152,
+      "lecture": 152,
+      "file": "chapters/Chapter_152_Whose_Responsibility_Is_InfoSec_Governance.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_152_Whose_Responsibility_Is_InfoSec_Governance.pdf",
+      "bytes": 536042,
+      "pages": 4,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 153,
+      "lecture": 153,
+      "file": "chapters/Chapter_153_How_Is_InfoSec_Governance_Implemented.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_153_How_Is_InfoSec_Governance_Implemented.pdf",
+      "bytes": 610270,
+      "pages": 4,
+      "preview": "Topic No 197: HowFiInsaInncfiaolSMecanGaogveemrennatnce Implemented? VU"
+    },
+    {
+      "n": 154,
+      "lecture": 154,
+      "file": "chapters/Chapter_154_How_To_Build_Effective_InfoSec_Governance.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_154_How_To_Build_Effective_InfoSec_Governance.pdf",
+      "bytes": 259095,
+      "pages": 2,
+      "preview": "Topic No 198: How FTionaBnuciialdl MEaffneacgteivmeenInt foSec Governance? VU"
+    },
+    {
+      "n": 155,
+      "lecture": 155,
+      "file": "chapters/Chapter_155_InfoSec_Dept_Structure_Large_Sized_Org.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_155_InfoSec_Dept_Structure_Large_Sized_Org.pdf",
+      "bytes": 363852,
+      "pages": 3,
+      "preview": "– What hierarchies, team sFtriuncatnucrieasl,Mreapnoargtienmgelnint es, and resources will come together VU"
+    },
+    {
+      "n": 156,
+      "lecture": 156,
+      "file": "chapters/Chapter_156_InfoSec_Dept_Structure_Mid_Sized_Org.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_156_InfoSec_Dept_Structure_Mid_Sized_Org.pdf",
+      "bytes": 283422,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 157,
+      "lecture": 157,
+      "file": "chapters/Chapter_157_InfoSec_Dept_Structure_Small_Org.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_157_InfoSec_Dept_Structure_Small_Org.pdf",
+      "bytes": 280787,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 158,
+      "lecture": 158,
+      "file": "chapters/Chapter_158_Role_Of_CISO_In_Driving_Infosec_Program.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_158_Role_Of_CISO_In_Driving_Infosec_Program.pdf",
+      "bytes": 338355,
+      "pages": 3,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 159,
+      "lecture": 159,
+      "file": "chapters/Chapter_159_Key_Inhibitors_For_Security_Program_Failure.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_159_Key_Inhibitors_For_Security_Program_Failure.pdf",
+      "bytes": 359081,
+      "pages": 3,
+      "preview": "– Policies & SOPs Financial Management VU"
+    },
+    {
+      "n": 160,
+      "lecture": 160,
+      "file": "chapters/Chapter_160_InfoSec_Strategy_For_Smaller_Organizations.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_160_InfoSec_Strategy_For_Smaller_Organizations.pdf",
+      "bytes": 259344,
+      "pages": 2,
+      "preview": "Topic No 204: InfoSFeincaSntcriaalteMgaynFaogermSemntaller Organizations VU"
+    },
+    {
+      "n": 161,
+      "lecture": 161,
+      "file": "chapters/Chapter_161_Common_Challenges_Security_Documentation.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_161_Common_Challenges_Security_Documentation.pdf",
+      "bytes": 263960,
+      "pages": 2,
+      "preview": "– Resources not disciplineFdinfoarnccoianlsMistaennatgdeemlievnetry VU"
+    },
+    {
+      "n": 162,
+      "lecture": 162,
+      "file": "chapters/Chapter_162_Security_Documentation_Policies.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_162_Security_Documentation_Policies.pdf",
+      "bytes": 513416,
+      "pages": 5,
+      "preview": "• Defective & voluminous docuFmineanntcaiatiloMn:anagement VU"
+    },
+    {
+      "n": 163,
+      "lecture": 163,
+      "file": "chapters/Chapter_163_Security_Documentation_Standards.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_163_Security_Documentation_Standards.pdf",
+      "bytes": 244362,
+      "pages": 2,
+      "preview": "Topic No 207: SeFcinuarnictiyalDMoacnuagmemenenttation: Standards VU"
+    },
+    {
+      "n": 164,
+      "lecture": 164,
+      "file": "chapters/Chapter_164_Security_Documentation_Procedures.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_164_Security_Documentation_Procedures.pdf",
+      "bytes": 285603,
+      "pages": 2,
+      "preview": "Topic No 208: SeFciunraintcyiaDl Mocanuamgeemnetnattion: Procedures VU"
+    },
+    {
+      "n": 165,
+      "lecture": 165,
+      "file": "chapters/Chapter_165_How_to_Develop_Effective_Security_Policies.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_165_How_to_Develop_Effective_Security_Policies.pdf",
+      "bytes": 250249,
+      "pages": 2,
+      "preview": "Topic No 210: HowFtionaDnceivaleMloapnaEgfefmeecnttive Security Policies VU"
+    },
+    {
+      "n": 166,
+      "lecture": 166,
+      "file": "chapters/Chapter_166_ISMS_Leading_InfoSec_Governance_Framework.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_166_ISMS_Leading_InfoSec_Governance_Framework.pdf",
+      "bytes": 419087,
+      "pages": 3,
+      "preview": "For example, an organization may Fwinaanntctioal eMnasunraegetmhaetnta user signs up to their Information VU"
+    },
+    {
+      "n": 167,
+      "lecture": 4,
+      "file": "chapters/Chapter_167_Clauses_4_6_Of_ISO27001_2013_ISMS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_167_Clauses_4_6_Of_ISO27001_2013_ISMS.pdf",
+      "bytes": 247380,
+      "pages": 2,
+      "preview": "Topic No 2F1in2a:nCcliaaluMseasn4a-g6emOefnItSO27001:2013 (ISMS) VU"
+    },
+    {
+      "n": 168,
+      "lecture": 7,
+      "file": "chapters/Chapter_168_Clauses_7_10_Of_ISO27001_2013_ISMS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_168_Clauses_7_10_Of_ISO27001_2013_ISMS.pdf",
+      "bytes": 251705,
+      "pages": 2,
+      "preview": "Topic No 213: ClFaiunsaensci7a-l1M0 aOnfaIgSemOe2n7t001:2013 (ISMS) VU"
+    },
+    {
+      "n": 169,
+      "lecture": 27001,
+      "file": "chapters/Chapter_169_ISO27001_2013_Controls_Appendix_Part_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_169_ISO27001_2013_Controls_Appendix_Part_1.pdf",
+      "bytes": 564692,
+      "pages": 3,
+      "preview": "– Planned intervals Financial Management VU"
+    },
+    {
+      "n": 170,
+      "lecture": 27001,
+      "file": "chapters/Chapter_170_ISO27001_2013_Controls_Appendix_Part_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_170_ISO27001_2013_Controls_Appendix_Part_2.pdf",
+      "bytes": 527010,
+      "pages": 4,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 171,
+      "lecture": 27001,
+      "file": "chapters/Chapter_171_ISO27001_2013_Controls_Appendix_Part_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_171_ISO27001_2013_Controls_Appendix_Part_3.pdf",
+      "bytes": 352293,
+      "pages": 3,
+      "preview": "Topic No 216: ISO2F7i0na0n1c:i2al0M13anCagoenmternotls Appendix; Part 3 VU"
+    },
+    {
+      "n": 172,
+      "lecture": 27001,
+      "file": "chapters/Chapter_172_ISO27001_2013_Controls_Appendix_Part_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_172_ISO27001_2013_Controls_Appendix_Part_4.pdf",
+      "bytes": 400831,
+      "pages": 3,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 173,
+      "lecture": 27001,
+      "file": "chapters/Chapter_173_ISO27001_2013_Controls_Appendix_Part_5.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_173_ISO27001_2013_Controls_Appendix_Part_5.pdf",
+      "bytes": 360915,
+      "pages": 3,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 174,
+      "lecture": 220,
+      "file": "chapters/Chapter_174_220_ISO27001_2013_Controls_Appendix_Part_6_7.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_174_220_ISO27001_2013_Controls_Appendix_Part_6_7.pdf",
+      "bytes": 396238,
+      "pages": 5,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 175,
+      "lecture": 27001,
+      "file": "chapters/Chapter_175_ISO27001_2013_Controls_Appendix_Part_8.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_175_ISO27001_2013_Controls_Appendix_Part_8.pdf",
+      "bytes": 347209,
+      "pages": 3,
+      "preview": "INFORFMinAanTcIiaOlNManageSmYeSntTEMS AUDIT VU"
+    },
+    {
+      "n": 176,
+      "lecture": 27001,
+      "file": "chapters/Chapter_176_ISO27001_2013_Controls_Appendix_Part_9.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_176_ISO27001_2013_Controls_Appendix_Part_9.pdf",
+      "bytes": 303113,
+      "pages": 3,
+      "preview": "Financial Manatgreamnsefnetr of information through the use VU"
+    },
+    {
+      "n": 177,
+      "lecture": 27001,
+      "file": "chapters/Chapter_177_ISO27001_2013_Controls_Appendix_Part_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_177_ISO27001_2013_Controls_Appendix_Part_10.pdf",
+      "bytes": 341725,
+      "pages": 3,
+      "preview": "Financial Mnanecaegsesmaeryntchanges and all changes shall VU"
+    },
+    {
+      "n": 178,
+      "lecture": 27001,
+      "file": "chapters/Chapter_178_ISO27001_2013_Controls_Appendix_Part_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_178_ISO27001_2013_Controls_Appendix_Part_11.pdf",
+      "bytes": 304819,
+      "pages": 3,
+      "preview": "Topic No 224: ISO2F7in0a0n1c:i2a0l 1M3aCnaognetmroelnstAppendix; Part 11 VU"
+    },
+    {
+      "n": 179,
+      "lecture": 27001,
+      "file": "chapters/Chapter_179_ISO27001_2013_Controls_Appendix_Part_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_179_ISO27001_2013_Controls_Appendix_Part_12.pdf",
+      "bytes": 242630,
+      "pages": 2,
+      "preview": "Topic No 225: ISO27F0in0a1n:c2ia0l1M3aCnaognemtreonlts Appendix; Part 12 VU"
+    },
+    {
+      "n": 180,
+      "lecture": 27001,
+      "file": "chapters/Chapter_180_ISO27001_2013_Controls_Appendix_Part_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_180_ISO27001_2013_Controls_Appendix_Part_13.pdf",
+      "bytes": 358297,
+      "pages": 4,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 181,
+      "lecture": 27002,
+      "file": "chapters/Chapter_181_How_to_Use_ISO27002_2013.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_181_How_to_Use_ISO27002_2013.pdf",
+      "bytes": 468192,
+      "pages": 3,
+      "preview": "Topic No 22F7i:naHnociwal MtoaUnasgeemISenOt 27002:2013 VU"
+    },
+    {
+      "n": 182,
+      "lecture": 3,
+      "file": "chapters/Chapter_182_PCI_DSS_V3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_182_PCI_DSS_V3.pdf",
+      "bytes": 373081,
+      "pages": 3,
+      "preview": "TopiFcinNanoc2ia2l 8M:aPnaCgIemDeSntS V3 VU"
+    },
+    {
+      "n": 183,
+      "lecture": 183,
+      "file": "chapters/Chapter_183_SANS_CIS_CRITICAL_SECURITY_CONTROLS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_183_SANS_CIS_CRITICAL_SECURITY_CONTROLS.pdf",
+      "bytes": 480712,
+      "pages": 4,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 184,
+      "lecture": 184,
+      "file": "chapters/Chapter_184_NIST_FRAMEWORK.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_184_NIST_FRAMEWORK.pdf",
+      "bytes": 497563,
+      "pages": 3,
+      "preview": "Topic NoF2i3na0n:cNialISMTanFagRemAeMntEWORK VU"
+    },
+    {
+      "n": 185,
+      "lecture": 185,
+      "file": "chapters/Chapter_185_COBIT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_185_COBIT.pdf",
+      "bytes": 361913,
+      "pages": 3,
+      "preview": "FTinoapncicialNMoa2n3ag1e:mCenOt BIT VU"
+    },
+    {
+      "n": 186,
+      "lecture": 186,
+      "file": "chapters/Chapter_186_CMMI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_186_CMMI.pdf",
+      "bytes": 576502,
+      "pages": 3,
+      "preview": "FTinoanpciicalNMoan2a3g2e:mCenMt MI VU"
+    },
+    {
+      "n": 187,
+      "lecture": 31000,
+      "file": "chapters/Chapter_187_ISO31000_2018_RISK_MANAGEMENT_AN_INTRO.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_187_ISO31000_2018_RISK_MANAGEMENT_AN_INTRO.pdf",
+      "bytes": 476497,
+      "pages": 3,
+      "preview": "Topic No 233: ISO31000:2F0i1na8n–ciaRl MISaKnaMgemAeNntAGEMENT – AN INTRO VU"
+    },
+    {
+      "n": 188,
+      "lecture": 31000,
+      "file": "chapters/Chapter_188_ISO31000_2018_RISK_MANAGEMENT_8_PRINCIPLES.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_188_ISO31000_2018_RISK_MANAGEMENT_8_PRINCIPLES.pdf",
+      "bytes": 278490,
+      "pages": 2,
+      "preview": "ISO31000 purpose: Financial Management VU"
+    },
+    {
+      "n": 189,
+      "lecture": 31000,
+      "file": "chapters/Chapter_189_ISO31000_2018_RISK_MANAGEMENT_FRAMEWORK.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_189_ISO31000_2018_RISK_MANAGEMENT_FRAMEWORK.pdf",
+      "bytes": 394843,
+      "pages": 3,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 190,
+      "lecture": 31000,
+      "file": "chapters/Chapter_190_ISO31000_2018_RISK_MANAGEMENT_PROCESS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_190_ISO31000_2018_RISK_MANAGEMENT_PROCESS.pdf",
+      "bytes": 316791,
+      "pages": 2,
+      "preview": "Topic No 236: ISO31000:2F0in1a8nc–iaRl MISaKnagMemAenNtAGEMENT – PROCESS VU"
+    },
+    {
+      "n": 191,
+      "lecture": 31000,
+      "file": "chapters/Chapter_191_ISO31000_2018_RISK_MANAGEMENT_HOW_TO.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_191_ISO31000_2018_RISK_MANAGEMENT_HOW_TO.pdf",
+      "bytes": 275046,
+      "pages": 2,
+      "preview": "how they can be evaluated in relaFtiionnantociathleMeastnaabgliesmheedntrisk criteria (risk appetite) to determine VU"
+    },
+    {
+      "n": 192,
+      "lecture": 239,
+      "file": "chapters/Chapter_192_239_INCIDENT_MANAGEMENT_I_II.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_192_239_INCIDENT_MANAGEMENT_I_II.pdf",
+      "bytes": 400893,
+      "pages": 4,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 193,
+      "lecture": 193,
+      "file": "chapters/Chapter_193_CHANGE_MANAGEMENT_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_193_CHANGE_MANAGEMENT_I.pdf",
+      "bytes": 339508,
+      "pages": 2,
+      "preview": "Topic No 240:FiCnaHncAiaNl MGaEnaMgemAeNntAGEMENT-I VU"
+    },
+    {
+      "n": 194,
+      "lecture": 194,
+      "file": "chapters/Chapter_194_CHANGE_MANAGEMENT_II.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_194_CHANGE_MANAGEMENT_II.pdf",
+      "bytes": 284738,
+      "pages": 2,
+      "preview": "Normal Changes Financial Management VU"
+    },
+    {
+      "n": 195,
+      "lecture": 195,
+      "file": "chapters/Chapter_195_CHANGE_MANAGEMENT_III.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_195_CHANGE_MANAGEMENT_III.pdf",
+      "bytes": 311293,
+      "pages": 3,
+      "preview": "IT Change Management ProcFeindaunrceisal Management VU"
+    },
+    {
+      "n": 196,
+      "lecture": 1,
+      "file": "chapters/Chapter_196_PROJECT_MANAGEMENT_FOR_INFOSEC_PART_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_196_PROJECT_MANAGEMENT_FOR_INFOSEC_PART_1.pdf",
+      "bytes": 251127,
+      "pages": 2,
+      "preview": "Topic No 243: PROJECT FMinAanNciAalGMEanMagEemNeTntFOR INFOSEC: PART 1 VU"
+    },
+    {
+      "n": 197,
+      "lecture": 2,
+      "file": "chapters/Chapter_197_PROJECT_MANAGEMENT_FOR_INFOSEC_PART_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_197_PROJECT_MANAGEMENT_FOR_INFOSEC_PART_2.pdf",
+      "bytes": 370746,
+      "pages": 3,
+      "preview": "• Without bold, well-organized,Fdiinsacnipcliainl eMd,anaangdemcoemntmitted project management, the VU"
+    },
+    {
+      "n": 198,
+      "lecture": 3,
+      "file": "chapters/Chapter_198_PROJECT_MANAGEMENT_FOR_INFOSEC_PART_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_198_PROJECT_MANAGEMENT_FOR_INFOSEC_PART_3.pdf",
+      "bytes": 359544,
+      "pages": 3,
+      "preview": "Topic No 245: PROJECTFiMnanAciNalAMGanEaMgemEeNntT FOR INFOSEC: PART 3 VU"
+    },
+    {
+      "n": 199,
+      "lecture": 4,
+      "file": "chapters/Chapter_199_PROJECT_MANAGEMENT_FOR_INFOSEC_PART_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_199_PROJECT_MANAGEMENT_FOR_INFOSEC_PART_4.pdf",
+      "bytes": 254685,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 200,
+      "lecture": 1,
+      "file": "chapters/Chapter_200_Capacity_Management_Part_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_200_Capacity_Management_Part_1.pdf",
+      "bytes": 311861,
+      "pages": 2,
+      "preview": "Topic No 247F:inCanacpiaalcMitaynaMgeamneangt ement – Part 1 VU"
+    },
+    {
+      "n": 201,
+      "lecture": 2,
+      "file": "chapters/Chapter_201_Capacity_Management_Part_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_201_Capacity_Management_Part_2.pdf",
+      "bytes": 311212,
+      "pages": 2,
+      "preview": "Topic No 248F:inCanacpiaalcMitaynaMgeamneangt ement – Part 2 VU"
+    },
+    {
+      "n": 202,
+      "lecture": 202,
+      "file": "chapters/Chapter_202_RISK_MANAGEMENT_INTERNAL_AUDIT_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_202_RISK_MANAGEMENT_INTERNAL_AUDIT_I.pdf",
+      "bytes": 277892,
+      "pages": 2,
+      "preview": "Topic No 249: RISK MFiAnaNncAiaGl MEaMnaEgeNmTen&t INTERNAL AUDIT-I VU"
+    },
+    {
+      "n": 203,
+      "lecture": 203,
+      "file": "chapters/Chapter_203_RISK_MANAGEMENT_INTERNAL_AUDIT_I.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_203_RISK_MANAGEMENT_INTERNAL_AUDIT_I.pdf",
+      "bytes": 292477,
+      "pages": 2,
+      "preview": "management is doing in its haFnidnlainngciaolfMcyabneargermiskenstby determining the extent that risks VU"
+    },
+    {
+      "n": 204,
+      "lecture": 204,
+      "file": "chapters/Chapter_204_MANAGEMENT_REVIEW.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_204_MANAGEMENT_REVIEW.pdf",
+      "bytes": 288062,
+      "pages": 2,
+      "preview": "Topic No 2F5i1n:anMciAalNMAanGagEemMeEntNT REVIEW VU"
+    },
+    {
+      "n": 205,
+      "lecture": 205,
+      "file": "chapters/Chapter_205_Human_Resource_Security.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_205_Human_Resource_Security.pdf",
+      "bytes": 347248,
+      "pages": 3,
+      "preview": "• Typically an ISMS BoarFdinmanicgiahltMianncalguedmeenthe Chief Information Security VU"
+    },
+    {
+      "n": 206,
+      "lecture": 5,
+      "file": "chapters/Chapter_206_SBP_CIRC_5_TECHNOLOGY_GOVERNANCE.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_206_SBP_CIRC_5_TECHNOLOGY_GOVERNANCE.pdf",
+      "bytes": 285111,
+      "pages": 2,
+      "preview": "Topic No 253: SBP CIRFiCna.n#cia5l,MTaEnCagHemNenOtLOGY GOVERNANCE VU"
+    },
+    {
+      "n": 207,
+      "lecture": 207,
+      "file": "chapters/Chapter_207_CYBER_SECURITY_MATURITY_MATRIX_OVERVIEW.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_207_CYBER_SECURITY_MATURITY_MATRIX_OVERVIEW.pdf",
+      "bytes": 395480,
+      "pages": 4,
+      "preview": "• FI(s) shall adopt an integratedFrinisakncmialaMnaagneamgeemnetnatpproach to identify, measure, VU"
+    },
+    {
+      "n": 208,
+      "lecture": 1,
+      "file": "chapters/Chapter_208_CSMM_LAYER_1_FOUNDATION.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_208_CSMM_LAYER_1_FOUNDATION.pdf",
+      "bytes": 345473,
+      "pages": 3,
+      "preview": "Topic No 255: CFSinManMcial-MLaAnaYgEemRen1t - FOUNDATION VU"
+    },
+    {
+      "n": 209,
+      "lecture": 3,
+      "file": "chapters/Chapter_209_CSMM_LAYER_3_HARDENED.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_209_CSMM_LAYER_3_HARDENED.pdf",
+      "bytes": 282428,
+      "pages": 2,
+      "preview": "Topic No 257:FCinSanMciMal M-aLnAagYemEeRnt 3: HARDENED VU"
+    },
+    {
+      "n": 210,
+      "lecture": 4,
+      "file": "chapters/Chapter_210_CSMM_LAYER_4_PROTECTED.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_210_CSMM_LAYER_4_PROTECTED.pdf",
+      "bytes": 282742,
+      "pages": 2,
+      "preview": "Topic No 258: FCinSaMncMial M- LanAagYemEeRnt4: PROTECTED VU"
+    },
+    {
+      "n": 211,
+      "lecture": 5,
+      "file": "chapters/Chapter_211_CSMM_LAYER_5_MONITORED.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_211_CSMM_LAYER_5_MONITORED.pdf",
+      "bytes": 282101,
+      "pages": 2,
+      "preview": "Topic No 259: CFiSnaMncMial M- LanAaYgeEmRent5: MONITORED VU"
+    },
+    {
+      "n": 212,
+      "lecture": 6,
+      "file": "chapters/Chapter_212_CSMM_LAYER_6_SECURED.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_212_CSMM_LAYER_6_SECURED.pdf",
+      "bytes": 282974,
+      "pages": 2,
+      "preview": "Topic No 260F:inCaSncMialMMa-nLagAemYeEnRt 6: SECURED VU"
+    },
+    {
+      "n": 213,
+      "lecture": 213,
+      "file": "chapters/Chapter_213_InfoSecurity_Lifecycle_Security_Validation.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_213_InfoSecurity_Lifecycle_Security_Validation.pdf",
+      "bytes": 445163,
+      "pages": 4,
+      "preview": "Topic No 261: InfoSFiencaunrciiatlyMLainfaegceymcelnet– Security Validation VU"
+    },
+    {
+      "n": 214,
+      "lecture": 214,
+      "file": "chapters/Chapter_214_What_is_Security_Validation.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_214_What_is_Security_Validation.pdf",
+      "bytes": 274755,
+      "pages": 2,
+      "preview": "Topic No 26F2in:aWncihaal Mt iasnSageecmuernitty Validation? VU"
+    },
+    {
+      "n": 215,
+      "lecture": 215,
+      "file": "chapters/Chapter_215_How_is_Security_Validation_Performed.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_215_How_is_Security_Validation_Performed.pdf",
+      "bytes": 413347,
+      "pages": 4,
+      "preview": "– Some of the controls mFianyanhcaiavleMbaeneangedmeseingtnated as “not-applicable” or “not VU"
+    },
+    {
+      "n": 216,
+      "lecture": 216,
+      "file": "chapters/Chapter_216_What_Is_Security_Testing.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_216_What_Is_Security_Testing.pdf",
+      "bytes": 312008,
+      "pages": 3,
+      "preview": "Topic No 2F6in4a:ncWialhMatanIasgSemeceuntrity Testing? VU"
+    },
+    {
+      "n": 217,
+      "lecture": 266,
+      "file": "chapters/Chapter_217_266_What_Is_Security_Accreditation.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_217_266_What_Is_Security_Accreditation.pdf",
+      "bytes": 366167,
+      "pages": 4,
+      "preview": "Topic No 265 & 2Fi6n6a:ncWialhMaatnIasgSemecenutrity Accreditation? VU"
+    },
+    {
+      "n": 218,
+      "lecture": 218,
+      "file": "chapters/Chapter_218_Embedding_InfoSec_Lifecycle_into_SDLC.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_218_Embedding_InfoSec_Lifecycle_into_SDLC.pdf",
+      "bytes": 397903,
+      "pages": 3,
+      "preview": "Topic No 267: EmFbineadndciianl gMIanafogeSmeecnLt ifecycle into SDLC VU"
+    },
+    {
+      "n": 219,
+      "lecture": 1,
+      "file": "chapters/Chapter_219_Software_Security_Testing_Validation1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_219_Software_Security_Testing_Validation1.pdf",
+      "bytes": 450629,
+      "pages": 3,
+      "preview": "Topic No 268: SofFtwinanrceiaSl eMcaunraigteymTenetsting & Validation–1 VU"
+    },
+    {
+      "n": 220,
+      "lecture": 2,
+      "file": "chapters/Chapter_220_Software_Security_Testing_Validation2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_220_Software_Security_Testing_Validation2.pdf",
+      "bytes": 570883,
+      "pages": 4,
+      "preview": "– These testing activities Fboinlsatnecriathl Me aasnsaugreamnceentcase for software by checking it in VU"
+    },
+    {
+      "n": 221,
+      "lecture": 221,
+      "file": "chapters/Chapter_221_Embedding_InfoSec_Into_Project_Management.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_221_Embedding_InfoSec_Into_Project_Management.pdf",
+      "bytes": 355572,
+      "pages": 3,
+      "preview": "Topic No 270: EmbeFdindainncgiaIl nMfaonSaegcemInentto Project Management VU"
+    },
+    {
+      "n": 222,
+      "lecture": 222,
+      "file": "chapters/Chapter_222_How_To_Conduct_Internal_Security_Assessment.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_222_How_To_Conduct_Internal_Security_Assessment.pdf",
+      "bytes": 252000,
+      "pages": 2,
+      "preview": "Topic No 271: How TFoinaCnocinaldMucant aIgnetmeernntal Security Assessment VU"
+    },
+    {
+      "n": 223,
+      "lecture": 223,
+      "file": "chapters/Chapter_223_Different_Types_Of_Security_Assessments.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_223_Different_Types_Of_Security_Assessments.pdf",
+      "bytes": 348861,
+      "pages": 3,
+      "preview": "– Build plan Financial Management VU"
+    },
+    {
+      "n": 224,
+      "lecture": 2,
+      "file": "chapters/Chapter_224_Types_Of_Security_Assessments_Part_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_224_Types_Of_Security_Assessments_Part_2.pdf",
+      "bytes": 348486,
+      "pages": 3,
+      "preview": "Topic No 273: TFyipnaenscOialfMSaencaugreimtyenAt ssessments-Part 2 VU"
+    },
+    {
+      "n": 225,
+      "lecture": 3,
+      "file": "chapters/Chapter_225_Types_Of_Security_Assessments_Part_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_225_Types_Of_Security_Assessments_Part_3.pdf",
+      "bytes": 291971,
+      "pages": 2,
+      "preview": "Topic No 274: TFyipnaenscOialfMSaencaugreimtyenAt ssessments-Part 3 VU"
+    },
+    {
+      "n": 226,
+      "lecture": 4,
+      "file": "chapters/Chapter_226_Types_Of_Security_Assessments_Part_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_226_Types_Of_Security_Assessments_Part_4.pdf",
+      "bytes": 335834,
+      "pages": 3,
+      "preview": "Topic No 275: TFyipnaenscOialfMSaencaugreimtyenAt ssessments-Part 4 VU"
+    },
+    {
+      "n": 227,
+      "lecture": 3,
+      "file": "chapters/Chapter_227_STAGES_OF_3RD_PARTY_PENETRATION_TEST.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_227_STAGES_OF_3RD_PARTY_PENETRATION_TEST.pdf",
+      "bytes": 289587,
+      "pages": 2,
+      "preview": "Financial Management VU"
+    },
+    {
+      "n": 228,
+      "lecture": 228,
+      "file": "chapters/Chapter_228_Security_Transformation_Failure.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_228_Security_Transformation_Failure.pdf",
+      "bytes": 382261,
+      "pages": 3,
+      "preview": "- Perform false positive and false negFaitnivaencviearliMficaantiaognem(ee.ngt. by correlating vulnerabilities with VU"
+    },
+    {
+      "n": 229,
+      "lecture": 229,
+      "file": "chapters/Chapter_229_Benefits_Of_The_Security_Transformation.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_229_Benefits_Of_The_Security_Transformation.pdf",
+      "bytes": 248932,
+      "pages": 2,
+      "preview": "– The Information SecurityFinTarnacnisafloMrmaantaiogenmreenqtuires a tremendous amount of hard VU"
+    },
+    {
+      "n": 230,
+      "lecture": 230,
+      "file": "chapters/Chapter_230_Security_Transformation_Timeline.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_230_Security_Transformation_Timeline.pdf",
+      "bytes": 317928,
+      "pages": 3,
+      "preview": "– Incident management Financial Management VU"
+    },
+    {
+      "n": 231,
+      "lecture": 231,
+      "file": "chapters/Chapter_231_Security_Transformation_Responsibility.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_231_Security_Transformation_Responsibility.pdf",
+      "bytes": 250461,
+      "pages": 2,
+      "preview": "Topic No 280: SFeicnuanrciitayl MTranaangsefmoernmt ation Responsibility VU"
+    },
+    {
+      "n": 232,
+      "lecture": 232,
+      "file": "chapters/Chapter_232_Actions_To_Raise_Management_Support.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_232_Actions_To_Raise_Management_Support.pdf",
+      "bytes": 313149,
+      "pages": 3,
+      "preview": "Topic No 281: AFcintaioncniaslTMoanRaageimseenMt anagement Support VU"
+    },
+    {
+      "n": 233,
+      "lecture": 233,
+      "file": "chapters/Chapter_233_Key_Questions_To_Assess_Security_Posture.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_233_Key_Questions_To_Assess_Security_Posture.pdf",
+      "bytes": 371501,
+      "pages": 3,
+      "preview": "Topic No 282: KeFyinQanucieasl tMioannsagTemoeAntssess Security Posture VU"
+    },
+    {
+      "n": 234,
+      "lecture": 234,
+      "file": "chapters/Chapter_234_Key_Leadership_Qualities_Of_InfoSec_Head.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/chapters/Chapter_234_Key_Leadership_Qualities_Of_InfoSec_Head.pdf",
+      "bytes": 287505,
+      "pages": 2,
+      "preview": "Topic No 283: KeFyinLanecaiadleMrsahniapgeQmeunatlities Of InfoSec Head VU"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "symmetric_and_asymmetric_cryptography",
+      "kind": "missing_topics",
+      "title": "Symmetric and Asymmetric Cryptography",
+      "path": "/content/courses/CORE05/notes/missing_topics/symmetric_and_asymmetric_cryptography.md",
+      "sourceRef": "missing_topics/symmetric_and_asymmetric_cryptography.md",
+      "bytes": 4761,
+      "priority": "high"
+    },
+    {
+      "slug": "tls_version_and_aes_key_size_guidance",
+      "kind": "updated_content",
+      "title": "Web TLS Version Policy and AES Key-Size Guidance",
+      "path": "/content/courses/CORE05/notes/updated_content/tls_version_and_aes_key_size_guidance.md",
+      "sourceRef": "updated_content/tls_version_and_aes_key_size_guidance.md",
+      "bytes": 3101,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS205 Information Security — Official VU Lecture Playlists",
+      "path": "/content/courses/CORE05/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 218,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS205_Current_Midterm_2022_Papers.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/past-papers/CS205_Current_Midterm_2022_Papers.pdf",
+      "bytes": 325193,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS205_MIDTERM_CURRENT_PAPER_OBJECTIVE_2023_SOLVED_BY_PRINCE_ALVI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/past-papers/CS205_MIDTERM_CURRENT_PAPER_OBJECTIVE_2023_SOLVED_BY_PRINCE_ALVI.pdf",
+      "bytes": 9189119,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS205_MIDTERM_PAPERS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/past-papers/CS205_MIDTERM_PAPERS.pdf",
+      "bytes": 254659,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS205_MIDTERM_PAPERS_1.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/past-papers/CS205_MIDTERM_PAPERS_1.docx",
+      "bytes": 10895,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS205_Mid_Term_Past_Papers_By_Student_Downloaded_from_vurank.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/past-papers/CS205_Mid_Term_Past_Papers_By_Student_Downloaded_from_vurank.pdf",
+      "bytes": 105169,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS_205_Mid_by_M_Qasim_fall_2024.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/past-papers/CS_205_Mid_by_M_Qasim_fall_2024.pdf",
+      "bytes": 2130246,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/Cs205_Abrivation_M_QASIM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/past-papers/Cs205_Abrivation_M_QASIM.pdf",
+      "bytes": 348423,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/Cs205_M_Qasim_past_paper_imp_topic_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/past-papers/Cs205_M_Qasim_past_paper_imp_topic_1.pdf",
+      "bytes": 4001733,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS205_Grand_Quiz_1_2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/quizzes-mcqs/CS205_Grand_Quiz_1_2021.pdf",
+      "bytes": 264015,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS205_Grand_Quiz_2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/quizzes-mcqs/CS205_Grand_Quiz_2021.pdf",
+      "bytes": 874465,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS205_Grand_Quiz_2_2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/quizzes-mcqs/CS205_Grand_Quiz_2_2021.pdf",
+      "bytes": 1234532,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS205_Mid_Term_Quiz_No_1_2_100_Correct_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/quizzes-mcqs/CS205_Mid_Term_Quiz_No_1_2_100_Correct_By_LGWT.pdf",
+      "bytes": 1595580,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS205_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/quizzes-mcqs/CS205_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 809253,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS205_Quiz_1_Mid_Term_Solved_by_VU_Malik2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/quizzes-mcqs/CS205_Quiz_1_Mid_Term_Solved_by_VU_Malik2021.pdf",
+      "bytes": 423096,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS205_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/quizzes-mcqs/CS205_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 551765,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS205_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/quizzes-mcqs/CS205_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 807346,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS205_Spring_2026_MCQs_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/quizzes-mcqs/CS205_Spring_2026_MCQs_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "bytes": 668608,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS205_quiz_1_2_Spring_2023_Important_MCQs_By_Learning4Help_Waqas_Qureshi.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/quizzes-mcqs/CS205_quiz_1_2_Spring_2023_Important_MCQs_By_Learning4Help_Waqas_Qureshi.pdf",
+      "bytes": 2343457,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS205_Mid_Term_Subjective_File_by_Tanveer_Online_Academy.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/short-notes/CS205_Mid_Term_Subjective_File_by_Tanveer_Online_Academy.docx",
+      "bytes": 398293,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS205_Mid_short_notes_By_M_Qasim_Ali.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/short-notes/CS205_Mid_short_notes_By_M_Qasim_Ali.pdf",
+      "bytes": 1192782,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS205_Subjective_MidTerm_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/short-notes/CS205_Subjective_MidTerm_By_Vu_Topper_RM.pdf",
+      "bytes": 518450,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS_205_MID_2024_By_Qasim_ali_objective_subjective.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/midterm/short-notes/CS_205_MID_2024_By_Qasim_ali_objective_subjective.pdf",
+      "bytes": 1842272,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS205_FINAL_TERM_2024_BY_MOIN_AKHTAR.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/past-papers/CS205_FINAL_TERM_2024_BY_MOIN_AKHTAR.pdf",
+      "bytes": 568707,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS205_Final_Term_Paper_sample.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/past-papers/CS205_Final_Term_Paper_sample.docx",
+      "bytes": 19199,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS205_a_Final_Term_Past_Papers_File_by_Tanveer_Online_Academy_Subjective.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/past-papers/CS205_a_Final_Term_Past_Papers_File_by_Tanveer_Online_Academy_Subjective.pdf",
+      "bytes": 870281,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS205_final_2023_M_Qasim_Ali_Pinai.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/past-papers/CS205_final_2023_M_Qasim_Ali_Pinai.pdf",
+      "bytes": 1738140,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS_205_M_Qasim_1st_updated_final_complet_file.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/past-papers/CS_205_M_Qasim_1st_updated_final_complet_file.pdf",
+      "bytes": 2833707,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS_205_M_Qasim_Curent_final_term_updated_2024_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/past-papers/CS_205_M_Qasim_Curent_final_term_updated_2024_1.pdf",
+      "bytes": 820388,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS_205_M_Qasim_final_complet_file_fall_2024.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/past-papers/CS_205_M_Qasim_final_complet_file_fall_2024.pdf",
+      "bytes": 2306107,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS205_QUIZ_SOLVED_BY_SONU_ILYAS_MUGHAL_1_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/quizzes-mcqs/CS205_QUIZ_SOLVED_BY_SONU_ILYAS_MUGHAL_1_1.pdf",
+      "bytes": 1877736,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS205_Quiz_4_File_by_Tanveer_Online_Academy.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/quizzes-mcqs/CS205_Quiz_4_File_by_Tanveer_Online_Academy.pdf",
+      "bytes": 528693,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Quiz_CS205_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/quizzes-mcqs/Quiz_CS205_3.pdf",
+      "bytes": 846126,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Quiz_CS205_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/quizzes-mcqs/Quiz_CS205_4.pdf",
+      "bytes": 846506,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/cs205_quiz_3_finals.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS205_Information_Security/supplements/final-term/quizzes-mcqs/cs205_quiz_3_finals.pdf",
+      "bytes": 6607537,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 234,
+    "notes": 3,
+    "supplements": 34,
+    "mcqs": 69,
+    "mcqsWithAnswer": 8,
+    "chunks": 3191
+  }
+}

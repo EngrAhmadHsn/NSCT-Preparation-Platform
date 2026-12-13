@@ -1,0 +1,1013 @@
+{
+  "courseId": "IT01",
+  "nsctTitle": "Web Technologies",
+  "programme": "BS Information Technology",
+  "section": "II",
+  "appendix": "J",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain web architecture and protocols"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Develop interactive web pages using HTML, CSS and JavaScript"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Build server-side web applications connected to a database"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Apply basic web security and deployment practices"
+    }
+  ],
+  "outline": "Internet and web architecture, HTTP, HTML5 and CSS3, responsive design, JavaScript and DOM, client-side frameworks, server-side programming (e.g., Node.js or PHP), RESTful services and APIs, database connectivity, sessions and authentication, web security basics, web hosting and deployment.",
+  "outlineTopics": [
+    "Internet and web architecture",
+    "HTTP",
+    "HTML5 and CSS3",
+    "responsive design",
+    "JavaScript and DOM",
+    "client-side frameworks",
+    "server-side programming (e.g",
+    "Node.js or PHP)",
+    "RESTful services and APIs",
+    "database connectivity",
+    "sessions and authentication",
+    "web security basics",
+    "web hosting and deployment"
+  ],
+  "vuCode": "CS506",
+  "vuTitle": "Web Design and Development",
+  "folder": "CS506_Web_Technologies",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/full_handout.pdf",
+    "bytes": 6414777,
+    "pages": 527
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Java_Features.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_01_Java_Features.pdf",
+      "bytes": 155996,
+      "pages": 5,
+      "preview": "Lecture 1: Java Features"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Java_Virtual_Machine_Runtime_Environment.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_02_Java_Virtual_Machine_Runtime_Environment.pdf",
+      "bytes": 667044,
+      "pages": 12,
+      "preview": "Lecture 2: Java Virtual Machine & Runtime Environment"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Learning_Basics.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_03_Learning_Basics.pdf",
+      "bytes": 456180,
+      "pages": 10,
+      "preview": "Lecture 3: Learning Basics"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Object_Oriented_Programming.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_04_Object_Oriented_Programming.pdf",
+      "bytes": 515496,
+      "pages": 11,
+      "preview": "Lecture 4: Object Oriented Programming"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Inheritance.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_05_Inheritance.pdf",
+      "bytes": 479639,
+      "pages": 8,
+      "preview": "Lecture 5: Inheritance"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Collections.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_06_Collections.pdf",
+      "bytes": 371142,
+      "pages": 10,
+      "preview": "Lecture 6: Collections"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Intro_to_Exceptions.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_07_Intro_to_Exceptions.pdf",
+      "bytes": 1244989,
+      "pages": 15,
+      "preview": "Lecture 7: Intro to Exceptions"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Streams.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_08_Streams.pdf",
+      "bytes": 228186,
+      "pages": 15,
+      "preview": "I/O libraries often use the abstraction of a stream, which represents any data source or sink as an"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Abstract_Classes_and_Interfaces.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_09_Abstract_Classes_and_Interfaces.pdf",
+      "bytes": 460508,
+      "pages": 7,
+      "preview": "Lecture 9: Abstract Classes and Interfaces"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Graphical_User_Interfaces.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_10_Graphical_User_Interfaces.pdf",
+      "bytes": 512726,
+      "pages": 16,
+      "preview": "Lecture 10: Graphical User Interfaces"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Event_Handling.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_11_Event_Handling.pdf",
+      "bytes": 363080,
+      "pages": 11,
+      "preview": "Lecture 11: Event Handling"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_More_Examples_of_Handling_Events.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_12_More_Examples_of_Handling_Events.pdf",
+      "bytes": 233307,
+      "pages": 6,
+      "preview": "Lecture 12: More Examples of Handling Events"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Adapter_Classes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_13_Adapter_Classes.pdf",
+      "bytes": 461302,
+      "pages": 12,
+      "preview": "Lecture 13: Adapter Classes"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Java_Database_Connectivity.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_14_Java_Database_Connectivity.pdf",
+      "bytes": 303025,
+      "pages": 9,
+      "preview": "Lecture 14: Java Database Connectivity"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_More_On_JDBC.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_15_More_On_JDBC.pdf",
+      "bytes": 283151,
+      "pages": 7,
+      "preview": "Lecture 15: More On JDBC"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Result_Set.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_16_Result_Set.pdf",
+      "bytes": 403479,
+      "pages": 14,
+      "preview": "Lecture 16: Result Set"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Meta_Data.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_17_Meta_Data.pdf",
+      "bytes": 378948,
+      "pages": 10,
+      "preview": "Lecture 17: Meta Data"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Java_Graphics.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_18_Java_Graphics.pdf",
+      "bytes": 422267,
+      "pages": 10,
+      "preview": "Lecture 18: Java Graphics"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_How_to_Animate.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_19_How_to_Animate.pdf",
+      "bytes": 238201,
+      "pages": 8,
+      "preview": "Lecture 19: How to Animate?"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Applets.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_20_Applets.pdf",
+      "bytes": 338880,
+      "pages": 13,
+      "preview": "20.1 Basic Definition"
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Socket_Programming.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_21_Socket_Programming.pdf",
+      "bytes": 378284,
+      "pages": 10,
+      "preview": "Lecture 21: Socket Programming"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_Lecture_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_22_Lecture_22.pdf",
+      "bytes": 146838,
+      "pages": 8,
+      "preview": "• You want to send an object to a stream."
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_Multithreading.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_23_Multithreading.pdf",
+      "bytes": 893599,
+      "pages": 12,
+      "preview": "Lecture 23: Multithreading"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_More_on_Multithreading.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_24_More_on_Multithreading.pdf",
+      "bytes": 1630634,
+      "pages": 12,
+      "preview": "Lecture 24: More on Multithreading"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_Web_Application_Development.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_25_Web_Application_Development.pdf",
+      "bytes": 635480,
+      "pages": 15,
+      "preview": "Lecture 25: Web Application Development"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Java_Servlets.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_26_Java_Servlets.pdf",
+      "bytes": 265021,
+      "pages": 14,
+      "preview": "Lecture 26: Java Servlets"
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_Creating_a_Simple_Web_Application_in_Tomcat.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_27_Creating_a_Simple_Web_Application_in_Tomcat.pdf",
+      "bytes": 305290,
+      "pages": 10,
+      "preview": "Lecture 27: Creating a Simple Web Application in Tomcat"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Servlets_Lifecycle.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_28_Servlets_Lifecycle.pdf",
+      "bytes": 245785,
+      "pages": 12,
+      "preview": "Lecture 28: Servlets Lifecycle"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_More_on_Servlets.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_29_More_on_Servlets.pdf",
+      "bytes": 249173,
+      "pages": 10,
+      "preview": "Lecture 29: More on Servlets"
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Dispatching_Requests.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_30_Dispatching_Requests.pdf",
+      "bytes": 158935,
+      "pages": 11,
+      "preview": "Lecture 30: Dispatching Requests"
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Session_Tracking.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_31_Session_Tracking.pdf",
+      "bytes": 210401,
+      "pages": 12,
+      "preview": "Lecture 31: Session Tracking"
+    },
+    {
+      "n": 32,
+      "lecture": 2,
+      "file": "chapters/Chapter_32_Session_Tracking_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_32_Session_Tracking_2.pdf",
+      "bytes": 260638,
+      "pages": 15,
+      "preview": "Lecture 32: Session Tracking 2"
+    },
+    {
+      "n": 33,
+      "lecture": 33,
+      "file": "chapters/Chapter_33_Address_Book_Case_Study_Using_Servlets.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_33_Address_Book_Case_Study_Using_Servlets.pdf",
+      "bytes": 286092,
+      "pages": 13,
+      "preview": "Lecture 33: Address Book Case Study Using Servlets"
+    },
+    {
+      "n": 34,
+      "lecture": 34,
+      "file": "chapters/Chapter_34_Java_Server_Pages.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_34_Java_Server_Pages.pdf",
+      "bytes": 150897,
+      "pages": 8,
+      "preview": "Lecture 34: Java Server Pages"
+    },
+    {
+      "n": 35,
+      "lecture": 35,
+      "file": "chapters/Chapter_35_JavaServer_Pages.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_35_JavaServer_Pages.pdf",
+      "bytes": 170338,
+      "pages": 9,
+      "preview": "Lecture 35: JavaServer Pages"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_Lecture_36.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_36_Lecture_36.pdf",
+      "bytes": 207561,
+      "pages": 13,
+      "preview": "In the last handout, we learned how to work with JSP directives and the use of implicit objects."
+    },
+    {
+      "n": 37,
+      "lecture": 37,
+      "file": "chapters/Chapter_37_JSP_Action_Elements_and_Scope.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_37_JSP_Action_Elements_and_Scope.pdf",
+      "bytes": 278756,
+      "pages": 15,
+      "preview": "Lecture 37: JSP Action Elements and Scope"
+    },
+    {
+      "n": 38,
+      "lecture": 38,
+      "file": "chapters/Chapter_38_JSP_Custom_Tags.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_38_JSP_Custom_Tags.pdf",
+      "bytes": 225622,
+      "pages": 15,
+      "preview": "Lecture 38: JSP Custom Tags"
+    },
+    {
+      "n": 39,
+      "lecture": 39,
+      "file": "chapters/Chapter_39_MVC_Case_Study.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_39_MVC_Case_Study.pdf",
+      "bytes": 265647,
+      "pages": 16,
+      "preview": "Lecture 39: MVC + Case Study"
+    },
+    {
+      "n": 40,
+      "lecture": 2,
+      "file": "chapters/Chapter_40_Model_2_Architecture_MVC.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_40_Model_2_Architecture_MVC.pdf",
+      "bytes": 275572,
+      "pages": 24,
+      "preview": "Lecture 40: Model 2 Architecture MVC"
+    },
+    {
+      "n": 41,
+      "lecture": 41,
+      "file": "chapters/Chapter_41_Layers_and_Tiers.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_41_Layers_and_Tiers.pdf",
+      "bytes": 258234,
+      "pages": 17,
+      "preview": "Lecture 41: Layers and Tiers"
+    },
+    {
+      "n": 42,
+      "lecture": 42,
+      "file": "chapters/Chapter_42_Expression_Language.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_42_Expression_Language.pdf",
+      "bytes": 247428,
+      "pages": 19,
+      "preview": "Lecture 42: Expression Language"
+    },
+    {
+      "n": 43,
+      "lecture": 43,
+      "file": "chapters/Chapter_43_JavaServer_Pages_Standard_Tag_Library_JSTL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_43_JavaServer_Pages_Standard_Tag_Library_JSTL.pdf",
+      "bytes": 245601,
+      "pages": 12,
+      "preview": "Lecture 43: JavaServer Pages Standard Tag Library (JSTL)"
+    },
+    {
+      "n": 44,
+      "lecture": 44,
+      "file": "chapters/Chapter_44_Client_Side_Validation_JavaServer_Faces_JSF.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_44_Client_Side_Validation_JavaServer_Faces_JSF.pdf",
+      "bytes": 387547,
+      "pages": 10,
+      "preview": "Lecture 44: Client Side Validation & JavaServer Faces (JSF)"
+    },
+    {
+      "n": 45,
+      "lecture": 45,
+      "file": "chapters/Chapter_45_JavaServer_Faces.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/chapters/Chapter_45_JavaServer_Faces.pdf",
+      "bytes": 244195,
+      "pages": 6,
+      "preview": "Lecture 45: JavaServer Faces"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "HTML5_and_CSS3",
+      "kind": "missing_topics",
+      "title": "HTML5 and CSS3",
+      "path": "/content/courses/IT01/notes/missing_topics/HTML5_and_CSS3.md",
+      "sourceRef": "missing_topics/HTML5_and_CSS3.md",
+      "bytes": 3760,
+      "priority": "high"
+    },
+    {
+      "slug": "responsive_design",
+      "kind": "missing_topics",
+      "title": "Responsive Web Design",
+      "path": "/content/courses/IT01/notes/missing_topics/responsive_design.md",
+      "sourceRef": "missing_topics/responsive_design.md",
+      "bytes": 3430,
+      "priority": "high"
+    },
+    {
+      "slug": "web_hosting_and_deployment",
+      "kind": "missing_topics",
+      "title": "Web Hosting and Deployment",
+      "path": "/content/courses/IT01/notes/missing_topics/web_hosting_and_deployment.md",
+      "sourceRef": "missing_topics/web_hosting_and_deployment.md",
+      "bytes": 3320,
+      "priority": "high"
+    },
+    {
+      "slug": "java_applets",
+      "kind": "updated_content",
+      "title": "Java Applets and JDK 1.4-Era Web Client Guidance Are Removed",
+      "path": "/content/courses/IT01/notes/updated_content/java_applets.md",
+      "sourceRef": "updated_content/java_applets.md",
+      "bytes": 3082,
+      "priority": "high"
+    },
+    {
+      "slug": "tomcat55_j2se5_deployment",
+      "kind": "updated_content",
+      "title": "Tomcat 5.5 / J2SE 5 Deployment Instructions Are End-of-Life",
+      "path": "/content/courses/IT01/notes/updated_content/tomcat55_j2se5_deployment.md",
+      "sourceRef": "updated_content/tomcat55_j2se5_deployment.md",
+      "bytes": 3261,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS506 Web Design and Development — Official VU Lecture Playlists",
+      "path": "/content/courses/IT01/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 336,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_Current_Midterm_2022_Papers.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_Current_Midterm_2022_Papers.pdf",
+      "bytes": 342203,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3965392,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 3979927,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4057831,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4072346,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2765685,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 2751606,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2581309,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1765471,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_Web_Design_and_Development_Solved_Objective_Midterm_Papers_For_Preparation.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_Web_Design_and_Development_Solved_Objective_Midterm_Papers_For_Preparation.pdf",
+      "bytes": 491244,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_mid_term_current_paper_Fall_2023.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_mid_term_current_paper_Fall_2023.pdf",
+      "bytes": 4408010,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS506_mid_term_current_paper_Fall_2023_copy.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_mid_term_current_paper_Fall_2023_copy.pdf",
+      "bytes": 4435417,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "bytes": 4467157,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughal.pdf",
+      "bytes": 911832,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_Midterm_MCQS_Solved_With_References_By_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_Midterm_MCQS_Solved_With_References_By_Moaaz.pdf",
+      "bytes": 226735,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 596243,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_Quiz_1_Spring_2024_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_Quiz_1_Spring_2024_by_VU_Stars.pdf",
+      "bytes": 10367069,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_Quiz_File_for_Mid_Term_SP_2023_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_Quiz_File_for_Mid_Term_SP_2023_by_VU_Stars.pdf",
+      "bytes": 3773811,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_Quiz_solved_by_riz_mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_Quiz_solved_by_riz_mughal.pdf",
+      "bytes": 2042292,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_SOLVED_GQ2021_BY_SONU_ILYAS_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_SOLVED_GQ2021_BY_SONU_ILYAS_MUGHAL.pdf",
+      "bytes": 5017972,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_Solved_Grand_Quiz_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_Solved_Grand_Quiz_2020.pdf",
+      "bytes": 159855,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_Solved_Quiz_No_2_by_Reference_1.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_Solved_Quiz_No_2_by_Reference_1.docx",
+      "bytes": 1247291,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_quiz_1_2_Spring_2023_Important_MCQs_By_Learning4Help_Waqas_Qureshi.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_quiz_1_2_Spring_2023_Important_MCQs_By_Learning4Help_Waqas_Qureshi.pdf",
+      "bytes": 7053456,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS506_today_quiz_sovled10_06_2011_3rd_quiz_eagle_eye_naeem_latif.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/CS506_today_quiz_sovled10_06_2011_3rd_quiz_eagle_eye_naeem_latif.pdf",
+      "bytes": 195826,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs506_solved_quiz_no_2_with_reference_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/quizzes-mcqs/cs506_solved_quiz_no_2_with_reference_1.pdf",
+      "bytes": 1695742,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS506_Current_Midterm_Solved_Subjective_Papers_by_Sarim.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/short-notes/CS506_Current_Midterm_Solved_Subjective_Papers_by_Sarim.pdf",
+      "bytes": 3039848,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS506_MIDTERM_SOLVED_SUBJECTIVES_with_refrences_by_MOAAZ.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/short-notes/CS506_MIDTERM_SOLVED_SUBJECTIVES_with_refrences_by_MOAAZ.pdf",
+      "bytes": 231774,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS506_Mid_Term_Subjective_Waqar_by_VUNET.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/midterm/short-notes/CS506_Mid_Term_Subjective_Waqar_by_VUNET.pdf",
+      "bytes": 793111,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS506_Current_Final_Solved_By_Rehan.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/past-papers/CS506_Current_Final_Solved_By_Rehan.pdf",
+      "bytes": 1961550,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8187149,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7964931,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8402373,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7482992,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7853154,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7497465,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 6013571,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_8_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/past-papers/CS506_FINAL_TERM_FILE_8_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 785051,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS506_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/past-papers/CS506_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_3.pdf",
+      "bytes": 2583059,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS506_FINALTERM_SOLVED_MCQS_WITH_REFERENCES_BY_MOAAZ.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/quizzes-mcqs/CS506_FINALTERM_SOLVED_MCQS_WITH_REFERENCES_BY_MOAAZ.pdf",
+      "bytes": 1440056,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS506_Final_Term_MCQs_by_waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/quizzes-mcqs/CS506_Final_Term_MCQs_by_waqar_Siddhu.pdf",
+      "bytes": 25577617,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS506_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/quizzes-mcqs/CS506_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "bytes": 1671621,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS506_Final_Term_Solved_MCQs_By_JUNAID_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/quizzes-mcqs/CS506_Final_Term_Solved_MCQs_By_JUNAID_2.pdf",
+      "bytes": 1640808,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS506_MCQS_FOR_PAPERS_AND_QUIZE.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/quizzes-mcqs/CS506_MCQS_FOR_PAPERS_AND_QUIZE.pdf",
+      "bytes": 1744926,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS506_Quiz_4_By_Vu_Topper_RM_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/quizzes-mcqs/CS506_Quiz_4_By_Vu_Topper_RM_1.pdf",
+      "bytes": 915607,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS506_SOLVED_MCQs_FINAL_TERM_BY_VU_Malik.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/quizzes-mcqs/CS506_SOLVED_MCQs_FINAL_TERM_BY_VU_Malik.pdf",
+      "bytes": 1468230,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS506_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/quizzes-mcqs/CS506_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "bytes": 1611189,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS506_Solved_MCQs_Final_Term_By_JUNAID_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/quizzes-mcqs/CS506_Solved_MCQs_Final_Term_By_JUNAID_2.pdf",
+      "bytes": 1581001,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/cs506_final_term_mcqs_solved_with_references_by_moaaz_vustudy_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/quizzes-mcqs/cs506_final_term_mcqs_solved_with_references_by_moaaz_vustudy_com.pdf",
+      "bytes": 317011,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS506_FinalTerm_Subjective_Solved_2014.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/short-notes/CS506_FinalTerm_Subjective_Solved_2014.docx",
+      "bytes": 323528,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS506_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/short-notes/CS506_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "bytes": 1944070,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS506_Final_Term_Subjective_Solved_with_References_2012_2013.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/short-notes/CS506_Final_Term_Subjective_Solved_with_References_2012_2013.pdf",
+      "bytes": 1381151,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS506_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/short-notes/CS506_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "bytes": 9183163,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS506_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/short-notes/CS506_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "bytes": 2294761,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS506_finalterm_solved_subjective_with_references_by_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS506_Web_Technologies/supplements/final-term/short-notes/CS506_finalterm_solved_subjective_with_references_by_Moaaz.pdf",
+      "bytes": 274681,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 45,
+    "notes": 6,
+    "supplements": 54,
+    "mcqs": 361,
+    "mcqsWithAnswer": 131,
+    "chunks": 1379
+  }
+}

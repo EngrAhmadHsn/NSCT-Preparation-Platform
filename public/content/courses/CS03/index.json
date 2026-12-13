@@ -1,0 +1,312 @@
+{
+  "courseId": "CS03",
+  "nsctTitle": "Parallel And Distributed Computing",
+  "programme": "BS Computer Science",
+  "section": "II",
+  "appendix": "E",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Object Oriented Programming, Operating Systems",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Learn about parallel and distributed computers"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Write portable programs for parallel or distributed architectures using Message-Passing Interface (MPI) library"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Analyze complex problems with shared memory programming with openMP"
+    }
+  ],
+  "outline": "Asynchronous/synchronous computation/communication, concurrency control, fault tolerance, GPU architecture and programming, heterogeneity, interconnection topologies, load balancing, memory consistency model, memory hierarchies, Message passing interface (MPI), MIMD/SIMD, multithreaded programming, parallel algorithms & architectures, parallel I/O, performance analysis and tuning, power, programming models (data parallel, task parallel, process-centric, shared/distributed memory), scalability and performance studies, scheduling, storage systems, synchronization, and tools (Cuda, Swift, Globus, Condor, Amazon AWS, OpenStack, Cilk, gdb, threads, MPICH, OpenMP, Hadoop, FUSE).",
+  "outlineTopics": [
+    "Asynchronous/synchronous computation/communication",
+    "concurrency control",
+    "fault tolerance",
+    "GPU architecture and programming",
+    "heterogeneity",
+    "interconnection topologies",
+    "load balancing",
+    "memory consistency model",
+    "memory hierarchies",
+    "Message passing interface (MPI)",
+    "MIMD/SIMD",
+    "multithreaded programming",
+    "parallel algorithms & architectures",
+    "parallel I/O",
+    "performance analysis and tuning",
+    "power",
+    "programming models (data parallel",
+    "task parallel",
+    "process-centric",
+    "shared/distributed memory)",
+    "scalability and performance studies",
+    "scheduling",
+    "storage systems",
+    "synchronization",
+    "and tools (Cuda",
+    "Swift",
+    "Globus",
+    "Condor",
+    "Amazon AWS",
+    "OpenStack",
+    "Cilk",
+    "threads",
+    "MPICH",
+    "OpenMP",
+    "Hadoop",
+    "FUSE)"
+  ],
+  "vuCode": "CS621",
+  "vuTitle": "Parallel and Distributed Computing",
+  "folder": "CS621_Parallel_And_Distributed_Computing",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/full_handout.pdf",
+    "bytes": 6653383,
+    "pages": 175
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Week_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_01_Week_01.pdf",
+      "bytes": 297315,
+      "pages": 6,
+      "preview": "CS621 Parallel and Distributed Computing"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Week_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_02_Week_02.pdf",
+      "bytes": 225614,
+      "pages": 5,
+      "preview": "Parallel processors collectively have large and fast cache. The memory addresses are distributed across the"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Week_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_03_Week_03.pdf",
+      "bytes": 771479,
+      "pages": 12,
+      "preview": "Following issues must be considered when designing parallel or distributed systems:"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Week_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_04_Week_04.pdf",
+      "bytes": 449629,
+      "pages": 9,
+      "preview": "Introduction to Fault Tolerance"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Week_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_05_Week_05.pdf",
+      "bytes": 486378,
+      "pages": 9,
+      "preview": "• It can be integrated into (the middleware layer) of a distributed system as a general-purpose service."
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Week_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_06_Week_06.pdf",
+      "bytes": 316461,
+      "pages": 9,
+      "preview": "• Lack of determinism: Dynamic mapping introduces non-determinism into the system"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Week_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_07_Week_07.pdf",
+      "bytes": 754154,
+      "pages": 17,
+      "preview": "• Physically, the scenario illustrated here can be viewed as a wide data bus (4 words or 128 bits) connected to"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Week_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_08_Week_08.pdf",
+      "bytes": 644190,
+      "pages": 14,
+      "preview": "Analysis and Performance Metrics: Dynamics Networks"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Week_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_09_Week_09.pdf",
+      "bytes": 828594,
+      "pages": 17,
+      "preview": "• The write operations that led to the value just read, also appear in the write set at L2, where the same"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Week_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_10_Week_10.pdf",
+      "bytes": 424310,
+      "pages": 10,
+      "preview": "and tested on a single virtualized environment and then deployed across multiple nodes in the network, without"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Week_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_11_Week_11.pdf",
+      "bytes": 559821,
+      "pages": 10,
+      "preview": "• Portability - There is no need to modify your source code when you port your"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Week_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_12_Week_12.pdf",
+      "bytes": 800109,
+      "pages": 12,
+      "preview": "Pthreads functions for condition variables"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Week_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_13_Week_13.pdf",
+      "bytes": 837254,
+      "pages": 17,
+      "preview": "• Conservative approaches may yield little concurrency and optimistic approaches may require roll-back"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Week_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_14_Week_14.pdf",
+      "bytes": 593690,
+      "pages": 13,
+      "preview": "Frequent buffer flushes can adversely affect performance."
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Week_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/chapters/Chapter_15_Week_15.pdf",
+      "bytes": 980502,
+      "pages": 15,
+      "preview": "Asymptotic Analysis of Parallel Programs"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "cilk_parallel_language",
+      "kind": "missing_topics",
+      "title": "Cilk: spawn/sync task parallelism with a work-stealing runtime",
+      "path": "/content/courses/CS03/notes/missing_topics/cilk_parallel_language.md",
+      "sourceRef": "missing_topics/cilk_parallel_language.md",
+      "bytes": 5333,
+      "priority": "high"
+    },
+    {
+      "slug": "condor_htcondor_cycle_scavenging",
+      "kind": "missing_topics",
+      "title": "Condor / HTCondor: high-throughput scheduling over harvested desktop cycles",
+      "path": "/content/courses/CS03/notes/missing_topics/condor_htcondor_cycle_scavenging.md",
+      "sourceRef": "missing_topics/condor_htcondor_cycle_scavenging.md",
+      "bytes": 5510,
+      "priority": "high"
+    },
+    {
+      "slug": "fuse_filesystem_in_userspace",
+      "kind": "missing_topics",
+      "title": "FUSE: filesystems in userspace",
+      "path": "/content/courses/CS03/notes/missing_topics/fuse_filesystem_in_userspace.md",
+      "sourceRef": "missing_topics/fuse_filesystem_in_userspace.md",
+      "bytes": 5544,
+      "priority": "high"
+    },
+    {
+      "slug": "globus_grid_toolkit",
+      "kind": "missing_topics",
+      "title": "Globus: managed, high-throughput data transfer for distributed science",
+      "path": "/content/courses/CS03/notes/missing_topics/globus_grid_toolkit.md",
+      "sourceRef": "missing_topics/globus_grid_toolkit.md",
+      "bytes": 5559,
+      "priority": "high"
+    },
+    {
+      "slug": "openstack_cloud_platform",
+      "kind": "missing_topics",
+      "title": "OpenStack: an open-source IaaS control plane",
+      "path": "/content/courses/CS03/notes/missing_topics/openstack_cloud_platform.md",
+      "sourceRef": "missing_topics/openstack_cloud_platform.md",
+      "bytes": 5381,
+      "priority": "high"
+    },
+    {
+      "slug": "swift_parallel_scripting",
+      "kind": "missing_topics",
+      "title": "Swift: implicitly parallel scripting for distributed file-based work",
+      "path": "/content/courses/CS03/notes/missing_topics/swift_parallel_scripting.md",
+      "sourceRef": "missing_topics/swift_parallel_scripting.md",
+      "bytes": 4868,
+      "priority": "high"
+    },
+    {
+      "slug": "mapreduce_superseded_by_dag_engines",
+      "kind": "updated_content",
+      "title": "MapReduce and Hadoop: superseded default, not a removed feature",
+      "path": "/content/courses/CS03/notes/updated_content/mapreduce_superseded_by_dag_engines.md",
+      "sourceRef": "updated_content/mapreduce_superseded_by_dag_engines.md",
+      "bytes": 5166,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS621 Parallel and Distributed Computing — Official VU Lecture Playlists",
+      "path": "/content/courses/CS03/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 227,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS621_Spring_2026_MCQs_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/supplements/midterm/quizzes-mcqs/CS621_Spring_2026_MCQs_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "bytes": 1298173,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS621_Final_Term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS621_Parallel_And_Distributed_Computing/supplements/final-term/past-papers/CS621_Final_Term.pdf",
+      "bytes": 4555096,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 15,
+    "notes": 8,
+    "supplements": 2,
+    "mcqs": 70,
+    "mcqsWithAnswer": 0,
+    "chunks": 565
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "courseId": "IT03",
+  "nsctTitle": "System & Network Administration",
+  "programme": "BS Information Technology",
+  "section": "II",
+  "appendix": "J",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Install and configure server operating systems"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Manage users, services and storage on servers"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Configure and troubleshoot network services"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Apply backup, monitoring and basic security practices"
+    }
+  ],
+  "outline": "Role of a system administrator, installing and configuring Linux and Windows servers, user and group management, file systems and storage, process and service management, scripting for automation, network configuration and services (DNS, DHCP, web, mail), directory services, monitoring and logging, backup and recovery, basic system hardening.",
+  "outlineTopics": [
+    "Role of a system administrator",
+    "installing and configuring Linux and Windows servers",
+    "user and group management",
+    "file systems and storage",
+    "process and service management",
+    "scripting for automation",
+    "network configuration and services (DNS",
+    "DHCP",
+    "mail)",
+    "directory services",
+    "monitoring and logging",
+    "backup and recovery",
+    "basic system hardening"
+  ],
+  "vuCode": "IT601",
+  "vuTitle": "System and Network Administration",
+  "folder": "IT601_System_Network_Administration",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "full",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/IT601_System_Network_Administration/full_handout.pdf",
+    "bytes": 10078401,
+    "pages": 770
+  },
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "basic_system_hardening",
+      "kind": "missing_topics",
+      "title": "Basic System Hardening",
+      "path": "/content/courses/IT03/notes/missing_topics/basic_system_hardening.md",
+      "sourceRef": "missing_topics/basic_system_hardening.md",
+      "bytes": 3266,
+      "priority": "high"
+    },
+    {
+      "slug": "snmpv3_crypto_protocols",
+      "kind": "updated_content",
+      "title": "SNMPv3 Authentication and Privacy Protocols — Modern Replacements",
+      "path": "/content/courses/IT03/notes/updated_content/snmpv3_crypto_protocols.md",
+      "sourceRef": "updated_content/snmpv3_crypto_protocols.md",
+      "bytes": 3578,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "IT601 System and Network Administration — Official VU Lecture Playlists",
+      "path": "/content/courses/IT03/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 344,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/IT601_Mid_term_past_Papers.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/IT601_System_Network_Administration/supplements/midterm/past-papers/IT601_Mid_term_past_Papers.pdf",
+      "bytes": 299857,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/IT601_QUIZ_1_BY_SANA_SHEIKH_copy.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/IT601_System_Network_Administration/supplements/midterm/quizzes-mcqs/IT601_QUIZ_1_BY_SANA_SHEIKH_copy.pdf",
+      "bytes": 945267,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/IT601_Quiz_1_4_November_2024.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/IT601_System_Network_Administration/supplements/midterm/quizzes-mcqs/IT601_Quiz_1_4_November_2024.pdf",
+      "bytes": 1127246,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/IT601_Midterm_Subjective_Preparation_by_MS_Team_pdf.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/IT601_System_Network_Administration/supplements/midterm/short-notes/IT601_Midterm_Subjective_Preparation_by_MS_Team_pdf.pdf",
+      "bytes": 4745978,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/IT601_Finalterm_Current_papers_solved_by_MS_Team.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/IT601_System_Network_Administration/supplements/final-term/past-papers/IT601_Finalterm_Current_papers_solved_by_MS_Team.pdf",
+      "bytes": 1314171,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 0,
+    "notes": 3,
+    "supplements": 5,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 974
+  }
+}

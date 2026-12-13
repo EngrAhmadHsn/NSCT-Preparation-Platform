@@ -1,0 +1,445 @@
+{
+  "courseId": "CORE06",
+  "nsctTitle": "Artificial Intelligence",
+  "programme": "Computing Core",
+  "section": "I",
+  "appendix": "A",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Object Oriented Programming",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Understand the fundamental constructs of Python programming language."
+    },
+    {
+      "id": "CLO-2",
+      "text": "Understand key concepts in the field of artificial intelligence"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Implement artificial intelligence techniques and case studies"
+    }
+  ],
+  "outline": "An Introduction to Artificial Intelligence and its applications towards Knowledge Based Systems; Introduction to Reasoning and Knowledge Representation, Problem Solving by Searching (Informed searching, Uninformed searching, Heuristics, Local searching, Min-max algorithm, Alpha beta pruning, Game-playing); Case Studies: General Problem Solver, Eliza, Student, Macsyma; Learning from examples; ANN and Natural Language Processing; Recent trends in AI and applications of AI algorithms. Python programming language will be used to explore and illustrate various issues and techniques in Artificial Intelligence.",
+  "outlineTopics": [
+    "An Introduction to Artificial Intelligence and its applications towards Knowledge Based Systems",
+    "Introduction to Reasoning and Knowledge Representation",
+    "Problem Solving by Searching (Informed searching",
+    "Uninformed searching",
+    "Heuristics",
+    "Local searching",
+    "Min-max algorithm",
+    "Alpha beta pruning",
+    "Game-playing)",
+    "Case Studies: General Problem Solver",
+    "Eliza",
+    "Student",
+    "Macsyma",
+    "Learning from examples",
+    "ANN and Natural Language Processing",
+    "Recent trends in AI and applications of AI algorithms. Python programming language will be used to explore and illustrate various issues and techniques in Artificial Intelligence"
+  ],
+  "vuCode": "CS607",
+  "vuTitle": "Artificial Intelligence",
+  "folder": "CS607_Artificial_Intelligence",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/full_handout.pdf",
+    "bytes": 5866089,
+    "pages": 198
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 10,
+      "file": "chapters/Chapter_01_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/chapters/Chapter_01_10.pdf",
+      "bytes": 4385295,
+      "pages": 62,
+      "preview": "In chapter one, we discussed a few factors that demonstrate intelligence."
+    },
+    {
+      "n": 2,
+      "lecture": 13,
+      "file": "chapters/Chapter_02_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/chapters/Chapter_02_13.pdf",
+      "bytes": 527559,
+      "pages": 14,
+      "preview": "3 Genetic Algorithms"
+    },
+    {
+      "n": 3,
+      "lecture": 17,
+      "file": "chapters/Chapter_03_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/chapters/Chapter_03_17.pdf",
+      "bytes": 400125,
+      "pages": 23,
+      "preview": "4 Knowledge Representation and Reasoning"
+    },
+    {
+      "n": 4,
+      "lecture": 28,
+      "file": "chapters/Chapter_04_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/chapters/Chapter_04_28.pdf",
+      "bytes": 865064,
+      "pages": 99,
+      "preview": "• Unit preference: prefer using a clause with one literal. Produces shorter"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "macsyma_symbolic_computation",
+      "kind": "missing_topics",
+      "title": "Macsyma: The Symbolic-Computation Case Study",
+      "path": "/content/courses/CORE06/notes/missing_topics/macsyma_symbolic_computation.md",
+      "sourceRef": "missing_topics/macsyma_symbolic_computation.md",
+      "bytes": 6851,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS607 Artificial Intelligence — Official VU Lecture Playlists",
+      "path": "/content/courses/CORE06/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 206,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS607_MIDTERM_CURRENT_PAPERS_FALL_2023_SOLVED_BY_PRINCE_ALVI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/past-papers/CS607_MIDTERM_CURRENT_PAPERS_FALL_2023_SOLVED_BY_PRINCE_ALVI.pdf",
+      "bytes": 3571332,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS607_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/past-papers/CS607_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4193781,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS607_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/past-papers/CS607_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 946484,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS607FinaltermsolvedMcqswithreferencesbyMoaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/quizzes-mcqs/CS607FinaltermsolvedMcqswithreferencesbyMoaaz.pdf",
+      "bytes": 1658207,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS607_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/quizzes-mcqs/CS607_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "bytes": 3480309,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS607_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/quizzes-mcqs/CS607_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughal.pdf",
+      "bytes": 944694,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS607_MIDTERM_SOLVED_MCQS_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/quizzes-mcqs/CS607_MIDTERM_SOLVED_MCQS_By_JUNAID.pdf",
+      "bytes": 1752129,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS607_MidTerm_MCQs_With_Reference_Solved_By_Arslan.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/quizzes-mcqs/CS607_MidTerm_MCQs_With_Reference_Solved_By_Arslan.pdf",
+      "bytes": 383639,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS607_Non_Verifyed_Ans_Quiz_File_for_Mid_Term_SP_2023_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/quizzes-mcqs/CS607_Non_Verifyed_Ans_Quiz_File_for_Mid_Term_SP_2023_by_VU_Stars.pdf",
+      "bytes": 5246807,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS607_Quiz_1_File_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/quizzes-mcqs/CS607_Quiz_1_File_Solved_by_VU_Answer.pdf",
+      "bytes": 585702,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS607_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/quizzes-mcqs/CS607_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 477872,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs607_midterm_mcqs_solved_with_references_by_moaaz_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/quizzes-mcqs/cs607_midterm_mcqs_solved_with_references_by_moaaz_1.pdf",
+      "bytes": 1418781,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs607_solved_quiz_no_2_with_reference_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/quizzes-mcqs/cs607_solved_quiz_no_2_with_reference_1.pdf",
+      "bytes": 1365792,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS607_CURRENT_MIDTERM_SOLVED_SUBJECTIVE_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/short-notes/CS607_CURRENT_MIDTERM_SOLVED_SUBJECTIVE_By_JUNAID.pdf",
+      "bytes": 816573,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS607_Midterm_Solved_Subjective_with_references_by_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/short-notes/CS607_Midterm_Solved_Subjective_with_references_by_Moaaz.pdf",
+      "bytes": 834353,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS607_Spring2026_Image_Subjective_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/midterm/short-notes/CS607_Spring2026_Image_Subjective_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "bytes": 8496445,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS607_Current_Final_Term_Papers_2018_To_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/past-papers/CS607_Current_Final_Term_Papers_2018_To_2020.pdf",
+      "bytes": 43763,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS607_FINAL_TERM_CURRENT_PAPER_2023_SOLVED_BY_PRINCE.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/past-papers/CS607_FINAL_TERM_CURRENT_PAPER_2023_SOLVED_BY_PRINCE.pdf",
+      "bytes": 4426133,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS607_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/past-papers/CS607_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 12794271,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS607_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/past-papers/CS607_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 12959420,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS607_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/past-papers/CS607_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 789154,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS607_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/past-papers/CS607_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 740817,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS607_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/past-papers/CS607_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2042277,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/final_term_paper_of_CS607.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/past-papers/final_term_paper_of_CS607.pdf",
+      "bytes": 110170,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS607FTMCQsbyArshadnasif.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/quizzes-mcqs/CS607FTMCQsbyArshadnasif.pdf",
+      "bytes": 308808,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS607_FinalTerm_MCQs_With_Refrence_Solved_By_Arslan_Arshad_Zain.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/quizzes-mcqs/CS607_FinalTerm_MCQs_With_Refrence_Solved_By_Arslan_Arshad_Zain.pdf",
+      "bytes": 3393922,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS607_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/quizzes-mcqs/CS607_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "bytes": 2304447,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS607_Final_term_solved_Mcqs_with_references_by_Moaaz.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/quizzes-mcqs/CS607_Final_term_solved_Mcqs_with_references_by_Moaaz.doc",
+      "bytes": 309760,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS607_Final_term_solved_Mcqs_with_references_by_Moaaz1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/quizzes-mcqs/CS607_Final_term_solved_Mcqs_with_references_by_Moaaz1.pdf",
+      "bytes": 1888833,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS607_Quiz_2_7_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/quizzes-mcqs/CS607_Quiz_2_7_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 562109,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS607_Quiz_3_4_by_Attiq_Kundi_updated_on_07_09_2022.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/quizzes-mcqs/CS607_Quiz_3_4_by_Attiq_Kundi_updated_on_07_09_2022.pdf",
+      "bytes": 767725,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS607_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/quizzes-mcqs/CS607_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 660497,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS607_Quiz_4_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/quizzes-mcqs/CS607_Quiz_4_By_Vu_Topper_RM.pdf",
+      "bytes": 973816,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS607_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/quizzes-mcqs/CS607_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "bytes": 1317200,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS607_Final_term_solved_Subjective_with_references_by_Moaaz.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/short-notes/CS607_Final_term_solved_Subjective_with_references_by_Moaaz.doc",
+      "bytes": 267776,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS607_Final_term_solved_Subjective_with_references_by_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS607_Artificial_Intelligence/supplements/final-term/short-notes/CS607_Final_term_solved_Subjective_with_references_by_Moaaz.pdf",
+      "bytes": 1554725,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 4,
+    "notes": 2,
+    "supplements": 36,
+    "mcqs": 401,
+    "mcqsWithAnswer": 160,
+    "chunks": 562
+  }
+}

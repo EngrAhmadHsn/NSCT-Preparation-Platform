@@ -1,0 +1,958 @@
+{
+  "courseId": "CORE09",
+  "nsctTitle": "Operating Systems",
+  "programme": "Computing Core",
+  "section": "I",
+  "appendix": "A",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Data Structures",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Understand the characteristics of different structures of the Operating Systems and identify the core functions of the Operating Systems"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Analyze and evaluate the algorithms of the core functions of the Operating Systems and explain the major performance issues with regard to the core functions"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Demonstrate the knowledge in applying system software and tools available in modern operating systems."
+    }
+  ],
+  "outline": "Operating systems basics, system calls, process concept and scheduling, inter-process communication, multithreaded programming, multithreading models, threading issues, process scheduling algorithms, thread scheduling, multiple-processor scheduling, synchronization, critical section, synchronization hardware, synchronization problems, deadlocks, detecting and recovering from deadlocks, memory management, swapping, contiguous memory allocation, segmentation & paging, virtual memory management, demand paging, thrashing, memory-mapped files, file systems, file concept, directory and disk structure, directory implementation, free space management, disk structure and scheduling, swap space management, system protection, virtual machines, operating system security",
+  "outlineTopics": [
+    "Operating systems basics",
+    "system calls",
+    "process concept and scheduling",
+    "inter-process communication",
+    "multithreaded programming",
+    "multithreading models",
+    "threading issues",
+    "process scheduling algorithms",
+    "thread scheduling",
+    "multiple-processor scheduling",
+    "synchronization",
+    "critical section",
+    "synchronization hardware",
+    "synchronization problems",
+    "deadlocks",
+    "detecting and recovering from deadlocks",
+    "memory management",
+    "swapping",
+    "contiguous memory allocation",
+    "segmentation & paging",
+    "virtual memory management",
+    "demand paging",
+    "thrashing",
+    "memory-mapped files",
+    "file systems",
+    "file concept",
+    "directory and disk structure",
+    "directory implementation",
+    "free space management",
+    "disk structure and scheduling",
+    "swap space management",
+    "system protection",
+    "virtual machines",
+    "operating system security"
+  ],
+  "vuCode": "CS604",
+  "vuTitle": "Operating Systems",
+  "folder": "CS604_Operating_Systems",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/full_handout.pdf",
+    "bytes": 4094628,
+    "pages": 290
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lecture_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_01_Lecture_01.pdf",
+      "bytes": 255290,
+      "pages": 4,
+      "preview": "Operating Systems--[CS-604] Lecture No. 1"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Lecture_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_02_Lecture_02.pdf",
+      "bytes": 248698,
+      "pages": 7,
+      "preview": "Operating Systems--[CS-604] Lecture No. 2"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Lecture_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_03_Lecture_03.pdf",
+      "bytes": 426903,
+      "pages": 9,
+      "preview": "Operating Systems--[CS-604] Lecture No. 3"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Lecture_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_04_Lecture_04.pdf",
+      "bytes": 382170,
+      "pages": 8,
+      "preview": "Operating Systems--[CS-604] Lecture No. 4"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Lecture_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_05_Lecture_05.pdf",
+      "bytes": 379581,
+      "pages": 11,
+      "preview": "Operating Systems--[CS-604] Lecture No. 5"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Lecture_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_06_Lecture_06.pdf",
+      "bytes": 255615,
+      "pages": 5,
+      "preview": "Operating System-s--[CS-604] Lecture No. 6"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Lecture_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_07_Lecture_07.pdf",
+      "bytes": 267080,
+      "pages": 5,
+      "preview": "Operating Systems--[CS-604] Lecture No. 7"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Lecture_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_08_Lecture_08.pdf",
+      "bytes": 276528,
+      "pages": 7,
+      "preview": "Operating Systems--[CS-604] Lecture No. 8"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Lecture_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_09_Lecture_09.pdf",
+      "bytes": 273834,
+      "pages": 7,
+      "preview": "Operating Systems--[CS-604] Lecture No. 9"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Lecture_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_10_Lecture_10.pdf",
+      "bytes": 278807,
+      "pages": 6,
+      "preview": "Operating Systems Lecture No. 10"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Lecture_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_11_Lecture_11.pdf",
+      "bytes": 249110,
+      "pages": 6,
+      "preview": "Operating Systems--[CS-604] Lecture No. 11"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Lecture_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_12_Lecture_12.pdf",
+      "bytes": 291461,
+      "pages": 6,
+      "preview": "Operating Systems--[CS-604] Lecture No. 12"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Lecture_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_13_Lecture_13.pdf",
+      "bytes": 299901,
+      "pages": 8,
+      "preview": "Operating Systems--[CS-604] Lecture No.13"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Lecture_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_14_Lecture_14.pdf",
+      "bytes": 207219,
+      "pages": 6,
+      "preview": "Operating Systems [CS-604] ----Lecture No.14"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Lecture_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_15_Lecture_15.pdf",
+      "bytes": 238792,
+      "pages": 4,
+      "preview": "Operating Systems--[CS-604] Lecture No.15"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Lecture_16.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_16_Lecture_16.pdf",
+      "bytes": 235237,
+      "pages": 5,
+      "preview": "Operating Systems--[CS-604] Lecture No.16"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Lecture_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_17_Lecture_17.pdf",
+      "bytes": 317179,
+      "pages": 7,
+      "preview": "Operating Systems--[CS-604] Lecture No.17"
+    },
+    {
+      "n": 18,
+      "lecture": 19,
+      "file": "chapters/Chapter_18_and_19.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_18_and_19.pdf",
+      "bytes": 252919,
+      "pages": 7,
+      "preview": "Operating Systems [CS-604] Lecture No. 18 and 19"
+    },
+    {
+      "n": 19,
+      "lecture": 20,
+      "file": "chapters/Chapter_19_Lecture_20.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_19_Lecture_20.pdf",
+      "bytes": 219077,
+      "pages": 5,
+      "preview": "Operating Systems--[CS-604] Lecture No. 20"
+    },
+    {
+      "n": 20,
+      "lecture": 21,
+      "file": "chapters/Chapter_20_Lecture_21.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_20_Lecture_21.pdf",
+      "bytes": 190371,
+      "pages": 3,
+      "preview": "Operating Systems--[CS-604] Lecture No. 21"
+    },
+    {
+      "n": 21,
+      "lecture": 22,
+      "file": "chapters/Chapter_21_Lecture_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_21_Lecture_22.pdf",
+      "bytes": 187008,
+      "pages": 4,
+      "preview": "Operating Systems--[CS-604] Lecture No. 22"
+    },
+    {
+      "n": 22,
+      "lecture": 23,
+      "file": "chapters/Chapter_22_Lecture_23.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_22_Lecture_23.pdf",
+      "bytes": 234276,
+      "pages": 5,
+      "preview": "Operating Systems--[CS-604] Lecture No. 23"
+    },
+    {
+      "n": 23,
+      "lecture": 24,
+      "file": "chapters/Chapter_23_Lecture_24.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_23_Lecture_24.pdf",
+      "bytes": 294486,
+      "pages": 7,
+      "preview": "Operating Systems--[CS-604] Lecture No.24"
+    },
+    {
+      "n": 24,
+      "lecture": 25,
+      "file": "chapters/Chapter_24_Lecture_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_24_Lecture_25.pdf",
+      "bytes": 271760,
+      "pages": 6,
+      "preview": "Operating Systems--[CS-604] Lecture No. 25"
+    },
+    {
+      "n": 25,
+      "lecture": 26,
+      "file": "chapters/Chapter_25_Lecture_26.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_25_Lecture_26.pdf",
+      "bytes": 304251,
+      "pages": 8,
+      "preview": "Operating Systems--[CS-604] Lecture No. 26"
+    },
+    {
+      "n": 26,
+      "lecture": 27,
+      "file": "chapters/Chapter_26_Lecture_27.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_26_Lecture_27.pdf",
+      "bytes": 235405,
+      "pages": 5,
+      "preview": "Operating Systems--[CS-604] Lecture No. 27"
+    },
+    {
+      "n": 27,
+      "lecture": 28,
+      "file": "chapters/Chapter_27_Lecture_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_27_Lecture_28.pdf",
+      "bytes": 235193,
+      "pages": 9,
+      "preview": "Operating Systems Lecture No. 28"
+    },
+    {
+      "n": 28,
+      "lecture": 29,
+      "file": "chapters/Chapter_28_Lecture_29.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_28_Lecture_29.pdf",
+      "bytes": 201910,
+      "pages": 7,
+      "preview": "Operating Systems Lecture No. 29"
+    },
+    {
+      "n": 29,
+      "lecture": 30,
+      "file": "chapters/Chapter_29_Lecture_30.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_29_Lecture_30.pdf",
+      "bytes": 333326,
+      "pages": 7,
+      "preview": "Operating Systems Lecture No.30"
+    },
+    {
+      "n": 30,
+      "lecture": 31,
+      "file": "chapters/Chapter_30_Lecture_31.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_30_Lecture_31.pdf",
+      "bytes": 260796,
+      "pages": 6,
+      "preview": "Operating Systems [CS-604] Lecture No.31"
+    },
+    {
+      "n": 31,
+      "lecture": 32,
+      "file": "chapters/Chapter_31_Lecture_32.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_31_Lecture_32.pdf",
+      "bytes": 241477,
+      "pages": 5,
+      "preview": "Operating Systems [CS-604] Lecture No.32"
+    },
+    {
+      "n": 32,
+      "lecture": 33,
+      "file": "chapters/Chapter_32_Lecture_33.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_32_Lecture_33.pdf",
+      "bytes": 215452,
+      "pages": 5,
+      "preview": "Operating Systems Lecture No.33"
+    },
+    {
+      "n": 33,
+      "lecture": 34,
+      "file": "chapters/Chapter_33_Lecture_34.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_33_Lecture_34.pdf",
+      "bytes": 452657,
+      "pages": 6,
+      "preview": "Operating Systems Lecture No.34"
+    },
+    {
+      "n": 34,
+      "lecture": 35,
+      "file": "chapters/Chapter_34_Lecture_35.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_34_Lecture_35.pdf",
+      "bytes": 308558,
+      "pages": 6,
+      "preview": "Operating Systems Lecture No.35"
+    },
+    {
+      "n": 35,
+      "lecture": 36,
+      "file": "chapters/Chapter_35_Lecture_36.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_35_Lecture_36.pdf",
+      "bytes": 267082,
+      "pages": 6,
+      "preview": "Operating Systems Lecture No.36"
+    },
+    {
+      "n": 36,
+      "lecture": 37,
+      "file": "chapters/Chapter_36_Lecture_37.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_36_Lecture_37.pdf",
+      "bytes": 280023,
+      "pages": 9,
+      "preview": "Operating Systems Lecture No. 37"
+    },
+    {
+      "n": 37,
+      "lecture": 38,
+      "file": "chapters/Chapter_37_Lecture_38.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_37_Lecture_38.pdf",
+      "bytes": 278375,
+      "pages": 5,
+      "preview": "Operating Systems Lecture No. 38"
+    },
+    {
+      "n": 38,
+      "lecture": 39,
+      "file": "chapters/Chapter_38_Lecture_39.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_38_Lecture_39.pdf",
+      "bytes": 258838,
+      "pages": 6,
+      "preview": "Operating Systems Lecture No. 39"
+    },
+    {
+      "n": 39,
+      "lecture": 40,
+      "file": "chapters/Chapter_39_Lecture_40.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_39_Lecture_40.pdf",
+      "bytes": 254149,
+      "pages": 7,
+      "preview": "Operating Systems Lecture No. 40"
+    },
+    {
+      "n": 40,
+      "lecture": 41,
+      "file": "chapters/Chapter_40_Lecture_41.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_40_Lecture_41.pdf",
+      "bytes": 312175,
+      "pages": 8,
+      "preview": "Operating Systems Lecture No. 41"
+    },
+    {
+      "n": 41,
+      "lecture": 42,
+      "file": "chapters/Chapter_41_Lecture_42.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_41_Lecture_42.pdf",
+      "bytes": 354374,
+      "pages": 9,
+      "preview": "Operating Systems Lecture No.42"
+    },
+    {
+      "n": 42,
+      "lecture": 43,
+      "file": "chapters/Chapter_42_Lecture_43.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_42_Lecture_43.pdf",
+      "bytes": 338547,
+      "pages": 8,
+      "preview": "Operating Systems Lecture No.43"
+    },
+    {
+      "n": 43,
+      "lecture": 44,
+      "file": "chapters/Chapter_43_Lecture_44.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_43_Lecture_44.pdf",
+      "bytes": 331960,
+      "pages": 8,
+      "preview": "Operating Systems Lecture No.44"
+    },
+    {
+      "n": 44,
+      "lecture": 45,
+      "file": "chapters/Chapter_44_Lecture_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/chapters/Chapter_44_Lecture_45.pdf",
+      "bytes": 326507,
+      "pages": 12,
+      "preview": "Operating Systems Lecture No. 45"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "multithreaded_programming",
+      "kind": "missing_topics",
+      "title": "Multithreaded Programming",
+      "path": "/content/courses/CORE09/notes/missing_topics/multithreaded_programming.md",
+      "sourceRef": "missing_topics/multithreaded_programming.md",
+      "bytes": 4338,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS604 Operating Systems — Official VU Lecture Playlists",
+      "path": "/content/courses/CORE09/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 194,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS604_MIDTERM_CURRENT_PAPER_SUBJECTIVE_2023_SOLVED_BY_PRINCE_ALVI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_CURRENT_PAPER_SUBJECTIVE_2023_SOLVED_BY_PRINCE_ALVI.pdf",
+      "bytes": 2519690,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS604_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2692401,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS604_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 2706926,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS604_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4187062,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS604_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4201642,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS604_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3506962,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS604_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_1.pdf",
+      "bytes": 3492465,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS604_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4336061,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS604_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4350732,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS604_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1878149,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/1_Solved_Mcqs_CS604_Midterm_Solved_Mcqs_with_references_byEducation_Gator.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/quizzes-mcqs/1_Solved_Mcqs_CS604_Midterm_Solved_Mcqs_with_references_byEducation_Gator.pdf",
+      "bytes": 4473968,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/1_Unsolved_Mcqs_CS604_Midterm_Solved_Mcqs_with_references_by_Moaaz.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/quizzes-mcqs/1_Unsolved_Mcqs_CS604_Midterm_Solved_Mcqs_with_references_by_Moaaz.docx",
+      "bytes": 1190415,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS604_Grand_Quiz_Solved_2020_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/quizzes-mcqs/CS604_Grand_Quiz_Solved_2020_1.pdf",
+      "bytes": 4530362,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS604_MIDTERM_SOLVED_MCQS_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/quizzes-mcqs/CS604_MIDTERM_SOLVED_MCQS_By_JUNAID.pdf",
+      "bytes": 1454667,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS604_Midterm_Grand_Solved_Quiz_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/quizzes-mcqs/CS604_Midterm_Grand_Solved_Quiz_2.pdf",
+      "bytes": 2271376,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS604_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/quizzes-mcqs/CS604_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 465824,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS604_Quiz_No_1_Dated_DEC_04_2012.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/quizzes-mcqs/CS604_Quiz_No_1_Dated_DEC_04_2012.pdf",
+      "bytes": 505090,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS604_Solved_Grand_Quiz_2020.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/quizzes-mcqs/CS604_Solved_Grand_Quiz_2020.docx",
+      "bytes": 462316,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS604_Solved_Grand_Quiz_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/quizzes-mcqs/CS604_Solved_Grand_Quiz_2020.pdf",
+      "bytes": 162456,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs604_midterm_mcqs_solved_with_references_by_moaaz_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/quizzes-mcqs/cs604_midterm_mcqs_solved_with_references_by_moaaz_1.pdf",
+      "bytes": 1961042,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/2_Subjective_cs604.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/short-notes/2_Subjective_cs604.docx",
+      "bytes": 34201,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS604_CURRENT_MIDTERM_SOLVED_SUBJECTIVE_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/short-notes/CS604_CURRENT_MIDTERM_SOLVED_SUBJECTIVE_By_JUNAID.pdf",
+      "bytes": 1084249,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS604_Midterm_Solved_Subjective_with_references_by_Moaaz_1_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/short-notes/CS604_Midterm_Solved_Subjective_with_references_by_Moaaz_1_1.pdf",
+      "bytes": 1070210,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS604_Midterm_Subjectives_by_Waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/short-notes/CS604_Midterm_Subjectives_by_Waqar_Siddhu.pdf",
+      "bytes": 1483343,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/Mix_Objective_and_Subjective.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/midterm/short-notes/Mix_Objective_and_Subjective.docx",
+      "bytes": 18890,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1635475,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_11_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_11_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 805143,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_12_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_12_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1609376,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_13_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_13_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 6738209,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8367919,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7604034,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8611675,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8236190,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 5625294,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/past-papers/CS604_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2465213,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS604MIDTERMSOLVEDMCQSWITHREFERENCESBYHINA.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/quizzes-mcqs/CS604MIDTERMSOLVEDMCQSWITHREFERENCESBYHINA.pdf",
+      "bytes": 688012,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS604MIDTERMSOLVEDMCQSWITHREFERENCES_Copy.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/quizzes-mcqs/CS604MIDTERMSOLVEDMCQSWITHREFERENCES_Copy.doc",
+      "bytes": 693248,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS604SOLVEDMCQSMegaFileForFINALTERMSolvedByAwais_VUGUJRANWALA_COM.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/quizzes-mcqs/CS604SOLVEDMCQSMegaFileForFINALTERMSolvedByAwais_VUGUJRANWALA_COM.doc",
+      "bytes": 209920,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS604_File_2_Quiz_3_12July23_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/quizzes-mcqs/CS604_File_2_Quiz_3_12July23_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 540086,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS604_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/quizzes-mcqs/CS604_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "bytes": 2019974,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS604_Finalterm_Solved_Mcqs_Solved_with_references.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/quizzes-mcqs/CS604_Finalterm_Solved_Mcqs_Solved_with_references.pdf",
+      "bytes": 457277,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS604_Finalterm_Solved_Mcqs_Solved_with_references_by_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/quizzes-mcqs/CS604_Finalterm_Solved_Mcqs_Solved_with_references_by_Moaaz.pdf",
+      "bytes": 1667849,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS604_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/quizzes-mcqs/CS604_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "bytes": 1549257,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/cs604_final_term_mcqs_solved_with_references_by_moaaz.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/quizzes-mcqs/cs604_final_term_mcqs_solved_with_references_by_moaaz.doc",
+      "bytes": 391680,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/cs604_finalterm_mcqs_with_reference_solved_by_arslan.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/quizzes-mcqs/cs604_finalterm_mcqs_with_reference_solved_by_arslan.pdf",
+      "bytes": 413819,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS604_FINAL_TERM_SUBJECTIVE_WITH_REFERENCE_SOLVED_BY_UMAIR_SAULAT.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/short-notes/CS604_FINAL_TERM_SUBJECTIVE_WITH_REFERENCE_SOLVED_BY_UMAIR_SAULAT.doc",
+      "bytes": 305664,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS604_Final_term_Solved_Subjective_with_references.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/short-notes/CS604_Final_term_Solved_Subjective_with_references.doc",
+      "bytes": 225280,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS604_Final_term_Solved_Subjective_with_references_Short.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/short-notes/CS604_Final_term_Solved_Subjective_with_references_Short.doc",
+      "bytes": 208384,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS604_Final_term_Solved_Subjective_with_references_by_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/short-notes/CS604_Final_term_Solved_Subjective_with_references_by_Moaaz.pdf",
+      "bytes": 1147386,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS604_Final_term_notes_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/short-notes/CS604_Final_term_notes_VUAnswer_com.pdf",
+      "bytes": 1054732,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/cs604_final_term_subjectives_solved_with_references_by_moaaz.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS604_Operating_Systems/supplements/final-term/short-notes/cs604_final_term_subjectives_solved_with_references_by_moaaz.docx",
+      "bytes": 966081,
+      "ext": "docx",
+      "indexed": false
+    }
+  ],
+  "counts": {
+    "chapters": 44,
+    "notes": 2,
+    "supplements": 51,
+    "mcqs": 637,
+    "mcqsWithAnswer": 191,
+    "chunks": 917
+  }
+}

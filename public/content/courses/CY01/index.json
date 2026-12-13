@@ -1,0 +1,138 @@
+{
+  "courseId": "CY01",
+  "nsctTitle": "Network Security",
+  "programme": "BS Cyber Security",
+  "section": "II",
+  "appendix": "D",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Introduction to Cyber Security",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Understand network security threats and methods for security networks"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Secure wired networks by deploying various methods"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Secure wireless networks by deploying various methods"
+    }
+  ],
+  "outline": "Introduction to network security, Networking Concepts and Protocols, Network Threats and Vulnerabilities, Network Security Planning and Policy, Access Control, Defense against Network Attacks, DOS and DDOS detection and prevention, Firewalls, Intrusion Detection and Prevention Systems, Antivirus Filtering, Naming and DNS Security, DNSSEC, IP security, Secure Sockets Layer, VPN, Packet Sniffing and spoofing, Honeypot, Ethernet Security, Wireless Security, Wireless Attacks, Wireless LAN Security with 802.11i, Wireless Security Protocols, Wireless Intrusion Detection, Physical access and Security, Tor Network, Network Forensics. Defense against Network Attacks.",
+  "outlineTopics": [
+    "Introduction to network security",
+    "Networking Concepts and Protocols",
+    "Network Threats and Vulnerabilities",
+    "Network Security Planning and Policy",
+    "Access Control",
+    "Defense against Network Attacks",
+    "DOS and DDOS detection and prevention",
+    "Firewalls",
+    "Intrusion Detection and Prevention Systems",
+    "Antivirus Filtering",
+    "Naming and DNS Security",
+    "DNSSEC",
+    "IP security",
+    "Secure Sockets Layer",
+    "Packet Sniffing and spoofing",
+    "Honeypot",
+    "Ethernet Security",
+    "Wireless Security",
+    "Wireless Attacks",
+    "Wireless LAN Security with 802.11i",
+    "Wireless Security Protocols",
+    "Wireless Intrusion Detection",
+    "Physical access and Security",
+    "Tor Network",
+    "Network Forensics. Defense against Network Attacks"
+  ],
+  "vuCode": "CS315",
+  "vuTitle": "Network Security",
+  "folder": "CS315_Network_Security",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "full",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS315_Network_Security/full_handout.pdf",
+    "bytes": 53946157,
+    "pages": 3535
+  },
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "DNSSEC",
+      "kind": "missing_topics",
+      "title": "DNSSEC",
+      "path": "/content/courses/CY01/notes/missing_topics/DNSSEC.md",
+      "sourceRef": "missing_topics/DNSSEC.md",
+      "bytes": 3962,
+      "priority": "high"
+    },
+    {
+      "slug": "Naming_and_DNS_Security",
+      "kind": "missing_topics",
+      "title": "Naming and DNS Security",
+      "path": "/content/courses/CY01/notes/missing_topics/Naming_and_DNS_Security.md",
+      "sourceRef": "missing_topics/Naming_and_DNS_Security.md",
+      "bytes": 3940,
+      "priority": "high"
+    },
+    {
+      "slug": "des_cbc_mac_and_fips113",
+      "kind": "updated_content",
+      "title": "DES and FIPS 113 Are Withdrawn",
+      "path": "/content/courses/CY01/notes/updated_content/des_cbc_mac_and_fips113.md",
+      "sourceRef": "updated_content/des_cbc_mac_and_fips113.md",
+      "bytes": 3309,
+      "priority": "high"
+    },
+    {
+      "slug": "legacy_idioms",
+      "kind": "legacy_idioms",
+      "title": "CS315 legacy idioms — still works, not modern practice",
+      "path": "/content/courses/CY01/notes/legacy_idioms/legacy_idioms.md",
+      "sourceRef": "legacy_idioms.md",
+      "bytes": 2713,
+      "priority": "normal"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS315 Network Security — Official VU Lecture Playlists",
+      "path": "/content/courses/CY01/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 210,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS315_Spring_2026_MCQs_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS315_Network_Security/supplements/midterm/quizzes-mcqs/CS315_Spring_2026_MCQs_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "bytes": 1961579,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS315_Subjective_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS315_Network_Security/supplements/midterm/short-notes/CS315_Subjective_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "bytes": 593115,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 0,
+    "notes": 5,
+    "supplements": 2,
+    "mcqs": 236,
+    "mcqsWithAnswer": 178,
+    "chunks": 3430
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "courseId": "DS01",
+  "nsctTitle": "Data Mining",
+  "programme": "BS Data Science",
+  "section": "II",
+  "appendix": "C",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Advance Statistics, Introduction to Data Science",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Apply preprocessing techniques on any given raw data."
+    },
+    {
+      "id": "CLO-2",
+      "text": "Select and apply proper data mining algorithm to discover interesting patterns"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Analyze and extract patterns to solve problems and point out how to deploy solution"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Evaluate systematically supervised, semi supervised and unsupervised models and algorithms with respect to their accuracy"
+    }
+  ],
+  "outline": "Introduction to data mining and basic concepts, Pre-Processing Techniques & Summary Statistics, Association Rule mining using Apriori Algorithm and Frequent Pattern Trees, Introduction to Classification Types, Supervised Classification (Decision trees, Naïve Bayes Classification, K-Nearest Neighbors, Support Vector Machines etc.), Unsupervised Classification (K Means, K Median, Hierarchical and Divisive Clustering, Kohonen Self Organizing maps), outlier & anomaly detection, Web and Social Network Mining, Data Mining Trends and Research Frontiers. Implementing concepts using Python",
+  "outlineTopics": [
+    "Introduction to data mining and basic concepts",
+    "Pre-Processing Techniques & Summary Statistics",
+    "Association Rule mining using Apriori Algorithm and Frequent Pattern Trees",
+    "Introduction to Classification Types",
+    "Supervised Classification (Decision trees",
+    "Naïve Bayes Classification",
+    "K-Nearest Neighbors",
+    "Support Vector Machines etc.)",
+    "Unsupervised Classification (K Means",
+    "K Median",
+    "Hierarchical and Divisive Clustering",
+    "Kohonen Self Organizing maps)",
+    "outlier & anomaly detection",
+    "Web and Social Network Mining",
+    "Data Mining Trends and Research Frontiers. Implementing concepts using Python"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "DS01_Data_Mining",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "association_rule_mining",
+      "kind": "missing_topics",
+      "title": "Association Rule Mining: Apriori and Frequent-Pattern Trees",
+      "path": "/content/courses/DS01/notes/missing_topics/association_rule_mining.md",
+      "sourceRef": "missing_topics/association_rule_mining.md",
+      "bytes": 4053,
+      "priority": "high"
+    },
+    {
+      "slug": "classification_and_clustering",
+      "kind": "missing_topics",
+      "title": "Classification, Clustering, and Outlier Detection",
+      "path": "/content/courses/DS01/notes/missing_topics/classification_and_clustering.md",
+      "sourceRef": "missing_topics/classification_and_clustering.md",
+      "bytes": 4811,
+      "priority": "high"
+    },
+    {
+      "slug": "data_mining_process_and_preprocessing",
+      "kind": "missing_topics",
+      "title": "Data Mining Process and Preprocessing",
+      "path": "/content/courses/DS01/notes/missing_topics/data_mining_process_and_preprocessing.md",
+      "sourceRef": "missing_topics/data_mining_process_and_preprocessing.md",
+      "bytes": 3851,
+      "priority": "high"
+    },
+    {
+      "slug": "web_social_mining_trends_and_python",
+      "kind": "missing_topics",
+      "title": "Web and Social Network Mining, Trends, and Python Implementation",
+      "path": "/content/courses/DS01/notes/missing_topics/web_social_mining_trends_and_python.md",
+      "sourceRef": "missing_topics/web_social_mining_trends_and_python.md",
+      "bytes": 5068,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "DS01 Data Mining — Official VU Lecture Playlists",
+      "path": "/content/courses/DS01/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 154,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 5,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 39
+  }
+}

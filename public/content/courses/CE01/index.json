@@ -1,0 +1,710 @@
+{
+  "courseId": "CE01",
+  "nsctTitle": "Digital Logic Design",
+  "programme": "BS Computer Engineering",
+  "section": "II",
+  "appendix": "K",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Acquire knowledge related to the concepts, tools and techniques for the design of digital electronic circuits"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Demonstrate the skills to design and analyze both combinational and sequential circuits using a variety of techniques"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Apply the acquired knowledge to simulate and implement small-scale digital circuits"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Understand the relationship between abstract logic characterizations and practical electrical implementations."
+    }
+  ],
+  "outline": "Number Systems, Logic Gates, Boolean Algebra, Combination logic circuits and designs, Simplification Methods (K-Map, Quinn Mc-Cluskey method), Flip Flops and Latches, Asynchronous and Synchronous circuits, Counters, Shift Registers, Counters, Triggered devices & its types. Mealy machines and Moore machines. Binary Arithmetic and Arithmetic Circuits, Memory Elements, State Machines. Introduction Programmable Logic Devices (CPLD, FPGA) Lab Assignments using tools such as Verilog HDL/VHDL, MultiSim.",
+  "outlineTopics": [
+    "Number Systems",
+    "Logic Gates",
+    "Boolean Algebra",
+    "Combination logic circuits and designs",
+    "Simplification Methods (K-Map",
+    "Quinn Mc-Cluskey method)",
+    "Flip Flops and Latches",
+    "Asynchronous and Synchronous circuits",
+    "Counters",
+    "Shift Registers",
+    "Counters",
+    "Triggered devices & its types. Mealy machines and Moore machines. Binary Arithmetic and Arithmetic Circuits",
+    "Memory Elements",
+    "State Machines. Introduction Programmable Logic Devices (CPLD",
+    "FPGA) Lab Assignments using tools such as Verilog HDL/VHDL",
+    "MultiSim"
+  ],
+  "vuCode": "CS302",
+  "vuTitle": "Digital Logic Design",
+  "folder": "CS302_Digital_Logic_Design",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/full_handout.pdf",
+    "bytes": 6002254,
+    "pages": 468
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lesson_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/chapters/Chapter_01_Lesson_01.pdf",
+      "bytes": 1064436,
+      "pages": 2,
+      "preview": "An Overview & Number Systems 13"
+    },
+    {
+      "n": 2,
+      "lecture": 6,
+      "file": "chapters/Chapter_02_Lesson_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/chapters/Chapter_02_Lesson_06.pdf",
+      "bytes": 1066351,
+      "pages": 2,
+      "preview": "Logic Gates & Operational Characteristics 50"
+    },
+    {
+      "n": 3,
+      "lecture": 14,
+      "file": "chapters/Chapter_03_Lesson_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/chapters/Chapter_03_Lesson_14.pdf",
+      "bytes": 1067375,
+      "pages": 2,
+      "preview": "Odd-Prime Number Detector 118"
+    },
+    {
+      "n": 4,
+      "lecture": 21,
+      "file": "chapters/Chapter_04_Lesson_21.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/chapters/Chapter_04_Lesson_21.pdf",
+      "bytes": 1067302,
+      "pages": 2,
+      "preview": "Tri-State Buffers 196"
+    },
+    {
+      "n": 5,
+      "lecture": 31,
+      "file": "chapters/Chapter_05_Lesson_31.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/chapters/Chapter_05_Lesson_31.pdf",
+      "bytes": 1068882,
+      "pages": 2,
+      "preview": "S-R flip-flop based Implementation 316"
+    },
+    {
+      "n": 6,
+      "lecture": 42,
+      "file": "chapters/Chapter_06_Lesson_42.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/chapters/Chapter_06_Lesson_42.pdf",
+      "bytes": 5777294,
+      "pages": 423,
+      "preview": "PROM (Programmable ROMs) 410"
+    },
+    {
+      "n": 7,
+      "lecture": 43,
+      "file": "chapters/Chapter_07_Lesson_43.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/chapters/Chapter_07_Lesson_43.pdf",
+      "bytes": 1217930,
+      "pages": 11,
+      "preview": "Last In-First Out Memory finds applications in computer systems where it is used to"
+    },
+    {
+      "n": 8,
+      "lecture": 44,
+      "file": "chapters/Chapter_08_Lesson_44.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/chapters/Chapter_08_Lesson_44.pdf",
+      "bytes": 1232889,
+      "pages": 15,
+      "preview": "Each Logic Block consists of a several Logic elements. The details of the Logic"
+    },
+    {
+      "n": 9,
+      "lecture": 45,
+      "file": "chapters/Chapter_09_Lesson_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/chapters/Chapter_09_Lesson_45.pdf",
+      "bytes": 1163821,
+      "pages": 9,
+      "preview": "The most commonly used A/D for converting analogue values to corresponding binary"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "fpga_and_hdl_lab_workflow",
+      "kind": "missing_topics",
+      "title": "FPGA and HDL Lab Workflow",
+      "path": "/content/courses/CE01/notes/missing_topics/fpga_and_hdl_lab_workflow.md",
+      "sourceRef": "missing_topics/fpga_and_hdl_lab_workflow.md",
+      "bytes": 3529,
+      "priority": "high"
+    },
+    {
+      "slug": "multisim_circuit_simulation",
+      "kind": "missing_topics",
+      "title": "Circuit Simulation with Multisim",
+      "path": "/content/courses/CE01/notes/missing_topics/multisim_circuit_simulation.md",
+      "sourceRef": "missing_topics/multisim_circuit_simulation.md",
+      "bytes": 3358,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS302 Digital Logic Design — Official VU Lecture Playlists",
+      "path": "/content/courses/CE01/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 220,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/3_CS302_MID_TERM_SOLVED_PAPER.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/past-papers/3_CS302_MID_TERM_SOLVED_PAPER.pdf",
+      "bytes": 131465,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS302_CURRENT_PAPERS_FALL_2021_SOLVED_BY_ADIL_ALVI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/past-papers/CS302_CURRENT_PAPERS_FALL_2021_SOLVED_BY_ADIL_ALVI.pdf",
+      "bytes": 333903,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS302_Digital_Logic_Design_Solved_MID_Term_Paper_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/past-papers/CS302_Digital_Logic_Design_Solved_MID_Term_Paper_01.pdf",
+      "bytes": 241383,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS302_Digital_Logic_Design_UnSolved_Fall_2018_MID_Term_Paper_01_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/past-papers/CS302_Digital_Logic_Design_UnSolved_Fall_2018_MID_Term_Paper_01_1.pdf",
+      "bytes": 63279,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_1.pdf",
+      "bytes": 130856,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_2.pdf",
+      "bytes": 75046,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_3.pdf",
+      "bytes": 90345,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_4.pdf",
+      "bytes": 118036,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_5.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_5.pdf",
+      "bytes": 102602,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_6.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/past-papers/cs302_MidTerm_PAPER_SOLVED_6.pdf",
+      "bytes": 120566,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS302_Grand_Quiz_Solved_Spring_2021_by_Riz_Mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/quizzes-mcqs/CS302_Grand_Quiz_Solved_Spring_2021_by_Riz_Mughal.pdf",
+      "bytes": 924279,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS302_Mid_Term_Quiz_No_1_2_100_Correct_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/quizzes-mcqs/CS302_Mid_Term_Quiz_No_1_2_100_Correct_By_LGWT.pdf",
+      "bytes": 6918500,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS302_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/quizzes-mcqs/CS302_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 2699055,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS302_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/quizzes-mcqs/CS302_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 600179,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS302_Quiz_1_Solved_by_VU_Answer_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/quizzes-mcqs/CS302_Quiz_1_Solved_by_VU_Answer_1.pdf",
+      "bytes": 601888,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS302_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/quizzes-mcqs/CS302_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 1838814,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS302_Solved_Grand_Quiz_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/quizzes-mcqs/CS302_Solved_Grand_Quiz_2020.pdf",
+      "bytes": 210838,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS302_Unsolved_Quiz_No_2.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/quizzes-mcqs/CS302_Unsolved_Quiz_No_2.docx",
+      "bytes": 1192805,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/Cs302_Quiz_solved_by_riz_mughalquiz_master.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/quizzes-mcqs/Cs302_Quiz_solved_by_riz_mughalquiz_master.pdf",
+      "bytes": 1235768,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs302_quiz_solved_for_MID_TERM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/quizzes-mcqs/cs302_quiz_solved_for_MID_TERM.pdf",
+      "bytes": 954742,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS302_MIDTERM_Solved_Subjectives_With_References_BYEDUCATIONGATOR.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/short-notes/CS302_MIDTERM_Solved_Subjectives_With_References_BYEDUCATIONGATOR.docx",
+      "bytes": 6382372,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS302_MIDTERM_Solved_Subjectives_With_References_BYEDUCATIONGATOR.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/short-notes/CS302_MIDTERM_Solved_Subjectives_With_References_BYEDUCATIONGATOR.pdf",
+      "bytes": 13090532,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS302_MIDTERM_solved_subjectives.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/short-notes/CS302_MIDTERM_solved_subjectives.pdf",
+      "bytes": 557696,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS302_Mid_term_notes_8_files_merged_by_Jamil_Hussain.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/short-notes/CS302_Mid_term_notes_8_files_merged_by_Jamil_Hussain.pdf",
+      "bytes": 6743580,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS302_Midterm_Short_notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/short-notes/CS302_Midterm_Short_notes.pdf",
+      "bytes": 799842,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS302_Midterm_Solved_MCQas_Subjective_by_EducationGator.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/short-notes/CS302_Midterm_Solved_MCQas_Subjective_by_EducationGator.pdf",
+      "bytes": 2835403,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS302_Midterm_Solved_MCQas_Subjective_by_Haya.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/short-notes/CS302_Midterm_Solved_MCQas_Subjective_by_Haya.doc",
+      "bytes": 431616,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS302_Short_notes_and_Subjetive_Paper_for_Midterm.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/short-notes/CS302_Short_notes_and_Subjetive_Paper_for_Midterm.doc",
+      "bytes": 375808,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/cs302_midterm_notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/short-notes/cs302_midterm_notes.pdf",
+      "bytes": 560158,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/cs302_midterm_short_notes_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/midterm/short-notes/cs302_midterm_short_notes_2.pdf",
+      "bytes": 587568,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8041834,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8079103,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7769573,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8231322,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7813542,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3966661,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7740430,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS302_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_1.pdf",
+      "bytes": 2638771,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS302_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_2.pdf",
+      "bytes": 2555250,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS302_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_3.pdf",
+      "bytes": 2578402,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS302_3_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/quizzes-mcqs/CS302_3_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 670601,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS302_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/quizzes-mcqs/CS302_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 1812163,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS302_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/quizzes-mcqs/CS302_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 1305604,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS302_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/quizzes-mcqs/CS302_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "bytes": 1460262,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS302_Final_Term_Solved_MCQs_By_JUNAID_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/quizzes-mcqs/CS302_Final_Term_Solved_MCQs_By_JUNAID_2.pdf",
+      "bytes": 1438828,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS302_Final_term_MCQS_Solved_By_Moaaz_vustudents_pk.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/quizzes-mcqs/CS302_Final_term_MCQS_Solved_By_Moaaz_vustudents_pk.pdf",
+      "bytes": 488971,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS302_Finalterm_Mcqs_2026_by_Ali_khan.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/quizzes-mcqs/CS302_Finalterm_Mcqs_2026_by_Ali_khan.pdf",
+      "bytes": 13999793,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS302_Quiz_No_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/quizzes-mcqs/CS302_Quiz_No_03.pdf",
+      "bytes": 2648164,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS302_Quiz_No_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/quizzes-mcqs/CS302_Quiz_No_04.pdf",
+      "bytes": 1986359,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Cs302_2_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/quizzes-mcqs/Cs302_2_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 665691,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS302_FINALTERM_SOLVED_subjectives_WITH_REFRENCES_BY_MOAAZ.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/short-notes/CS302_FINALTERM_SOLVED_subjectives_WITH_REFRENCES_BY_MOAAZ.pdf",
+      "bytes": 364632,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS302_FINAL_TERM_SOLVED_SUBJECTIVE.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/short-notes/CS302_FINAL_TERM_SOLVED_SUBJECTIVE.pdf",
+      "bytes": 1515261,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS302_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/short-notes/CS302_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "bytes": 1206765,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS302_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/short-notes/CS302_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "bytes": 4722897,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS302_Finalterm_Solved_Subjective_with_Reference.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/short-notes/CS302_Finalterm_Solved_Subjective_with_Reference.pdf",
+      "bytes": 534765,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS302_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/short-notes/CS302_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "bytes": 813130,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS302_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/short-notes/CS302_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1.pdf",
+      "bytes": 753228,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS302_Short_Notes_Final_Term_BY_VU_OXFORD_HAND.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/short-notes/CS302_Short_Notes_Final_Term_BY_VU_OXFORD_HAND.pdf",
+      "bytes": 2444832,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS302_Short_Notes_Final_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS302_Digital_Logic_Design/supplements/final-term/short-notes/CS302_Short_Notes_Final_VUAnswer_com.pdf",
+      "bytes": 484446,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 9,
+    "notes": 3,
+    "supplements": 59,
+    "mcqs": 491,
+    "mcqsWithAnswer": 67,
+    "chunks": 3079
+  }
+}

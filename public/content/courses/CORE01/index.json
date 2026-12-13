@@ -1,0 +1,1061 @@
+{
+  "courseId": "CORE01",
+  "nsctTitle": "Programming Fundamentals",
+  "programme": "Computing Core",
+  "section": "I",
+  "appendix": "A",
+  "creditHours": "4(3-3)",
+  "prerequisites": "None",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Understand basic problem solving steps and logic constructs"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Apply basic programing concepts"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Design and implement algorithms to solve real world problems"
+    }
+  ],
+  "outline": "Introduction to problem solving, a brief review of Von-Neumann architecture, Introduction to programming, role of compiler and linker, introduction to algorithms, basic data types and variables, input/output constructs, arithmetic, comparison and logical operators, conditional statements and execution flow for conditional statements, repetitive statements and execution flow for repetitive statements, lists and their memory organization, multi-dimensional lists, introduction to modular programming, function definition and calling, stack rolling and unrolling, string and string operations, pointers/references, static and dynamic memory allocation, File I/O operations.",
+  "outlineTopics": [
+    "Introduction to problem solving",
+    "a brief review of Von-Neumann architecture",
+    "Introduction to programming",
+    "role of compiler and linker",
+    "introduction to algorithms",
+    "basic data types and variables",
+    "input/output constructs",
+    "arithmetic",
+    "comparison and logical operators",
+    "conditional statements and execution flow for conditional statements",
+    "repetitive statements and execution flow for repetitive statements",
+    "lists and their memory organization",
+    "multi-dimensional lists",
+    "introduction to modular programming",
+    "function definition and calling",
+    "stack rolling and unrolling",
+    "string and string operations",
+    "pointers/references",
+    "static and dynamic memory allocation",
+    "File I/O operations"
+  ],
+  "vuCode": "CS201",
+  "vuTitle": "Introduction to Programming",
+  "folder": "CS201_Programming_Fundamentals",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/full_handout.pdf",
+    "bytes": 3194488,
+    "pages": 605
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lecture_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_01_Lecture_01.pdf",
+      "bytes": 1052001,
+      "pages": 7,
+      "preview": "o What is programming"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Lecture_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_02_Lecture_02.pdf",
+      "bytes": 1011922,
+      "pages": 7,
+      "preview": "Lecture No. 2 chapter 1"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Lecture_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_03_Lecture_03.pdf",
+      "bytes": 984504,
+      "pages": 10,
+      "preview": "Reading Material chapter 1"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Lecture_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_04_Lecture_04.pdf",
+      "bytes": 1049487,
+      "pages": 10,
+      "preview": "Reading Material chapter 1"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Lecture_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_05_Lecture_05.pdf",
+      "bytes": 1068381,
+      "pages": 13,
+      "preview": "Reading Material chapter 2"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Lecture_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_06_Lecture_06.pdf",
+      "bytes": 968316,
+      "pages": 11,
+      "preview": "Lecture No. 6 chapter 2"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Lecture_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_07_Lecture_07.pdf",
+      "bytes": 1030846,
+      "pages": 12,
+      "preview": "Deitel & Deitel – C++ How to Program"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Lecture_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_08_Lecture_08.pdf",
+      "bytes": 1025787,
+      "pages": 12,
+      "preview": "Reading Material Chapter 2"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Lecture_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_09_Lecture_09.pdf",
+      "bytes": 1030126,
+      "pages": 12,
+      "preview": "Reading Material chapter 2"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Lecture_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_10_Lecture_10.pdf",
+      "bytes": 1048094,
+      "pages": 12,
+      "preview": "Reading Material Chapter 3"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Lecture_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_11_Lecture_11.pdf",
+      "bytes": 1032086,
+      "pages": 14,
+      "preview": "Lecture No. 11 chapter 4"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Lecture_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_12_Lecture_12.pdf",
+      "bytes": 1036707,
+      "pages": 13,
+      "preview": "Reading Material chapter 4"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Lecture_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_13_Lecture_13.pdf",
+      "bytes": 1038310,
+      "pages": 20,
+      "preview": "Lecture No. 13 Chapter 4"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Lecture_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_14_Lecture_14.pdf",
+      "bytes": 949627,
+      "pages": 16,
+      "preview": "Deitel & Deitel - C++ How to Program"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Lecture_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_15_Lecture_15.pdf",
+      "bytes": 1041078,
+      "pages": 14,
+      "preview": "Reading Material Chapter 5"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Lecture_16.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_16_Lecture_16.pdf",
+      "bytes": 1045811,
+      "pages": 16,
+      "preview": "Lecture No. 16 Chapter 5, 18"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Lecture_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_17_Lecture_17.pdf",
+      "bytes": 1041795,
+      "pages": 13,
+      "preview": "Reading Material Chapter 5"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Lecture_18.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_18_Lecture_18.pdf",
+      "bytes": 1001070,
+      "pages": 14,
+      "preview": "Deitel & Deitel - C++ How to Program Chapter 14"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_Lecture_19.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_19_Lecture_19.pdf",
+      "bytes": 1055705,
+      "pages": 18,
+      "preview": "Lecture No. 19 Chapter 6"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Lecture_20.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_20_Lecture_20.pdf",
+      "bytes": 1053978,
+      "pages": 18,
+      "preview": "Deitel & Deitel - C++ How to Program"
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Lecture_21.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_21_Lecture_21.pdf",
+      "bytes": 1021418,
+      "pages": 11,
+      "preview": "Deitel & Deitel - C++ How to Program Chapter. 16"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_Lecture_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_22_Lecture_22.pdf",
+      "bytes": 1050311,
+      "pages": 14,
+      "preview": "Reading Material Review previous lectures"
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_Lecture_23.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_23_Lecture_23.pdf",
+      "bytes": 1033195,
+      "pages": 11,
+      "preview": "Reading Material Chapter. 17"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_Lecture_24.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_24_Lecture_24.pdf",
+      "bytes": 1048177,
+      "pages": 14,
+      "preview": "front of it. One can write a poem using this vocabulary which will be replaced by the"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_Lecture_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_25_Lecture_25.pdf",
+      "bytes": 1038477,
+      "pages": 14,
+      "preview": "Reading Material Chapter 3"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Lecture_26.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_26_Lecture_26.pdf",
+      "bytes": 1042341,
+      "pages": 15,
+      "preview": "Deitel & Deitel - C++ How to Program Chapter. 6"
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_Lecture_27.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_27_Lecture_27.pdf",
+      "bytes": 1022477,
+      "pages": 11,
+      "preview": "Reading Material Chapter. 6"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Lecture_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_28_Lecture_28.pdf",
+      "bytes": 1053199,
+      "pages": 17,
+      "preview": "Reading Material Chapter 7"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_Lecture_29.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_29_Lecture_29.pdf",
+      "bytes": 1034457,
+      "pages": 15,
+      "preview": "Reading Material Chapter. 7"
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Lecture_30.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_30_Lecture_30.pdf",
+      "bytes": 1027969,
+      "pages": 11,
+      "preview": "Reading Material Chapter. 3"
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Lecture_31.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_31_Lecture_31.pdf",
+      "bytes": 1037853,
+      "pages": 14,
+      "preview": "• The use of reference data type is the implementation of call by reference in an"
+    },
+    {
+      "n": 32,
+      "lecture": 32,
+      "file": "chapters/Chapter_32_Lecture_32.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_32_Lecture_32.pdf",
+      "bytes": 993082,
+      "pages": 14,
+      "preview": "Reading Material Chapter. 8"
+    },
+    {
+      "n": 33,
+      "lecture": 33,
+      "file": "chapters/Chapter_33_Lecture_33.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_33_Lecture_33.pdf",
+      "bytes": 994668,
+      "pages": 14,
+      "preview": "Reading Material Chapter. 7, 8"
+    },
+    {
+      "n": 34,
+      "lecture": 34,
+      "file": "chapters/Chapter_34_Lecture_34.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_34_Lecture_34.pdf",
+      "bytes": 1032511,
+      "pages": 15,
+      "preview": "according to a specific requirement, as we defined fraction to store numerator and"
+    },
+    {
+      "n": 35,
+      "lecture": 35,
+      "file": "chapters/Chapter_35_Lecture_35.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_35_Lecture_35.pdf",
+      "bytes": 1033047,
+      "pages": 12,
+      "preview": "Reading Material Chapter. 11"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_Lecture_36.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_36_Lecture_36.pdf",
+      "bytes": 1058414,
+      "pages": 12,
+      "preview": "Reading Material Chapter. 11"
+    },
+    {
+      "n": 37,
+      "lecture": 37,
+      "file": "chapters/Chapter_37_Lecture_37.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_37_Lecture_37.pdf",
+      "bytes": 1148519,
+      "pages": 11,
+      "preview": "Reading Material Chapter 11"
+    },
+    {
+      "n": 38,
+      "lecture": 38,
+      "file": "chapters/Chapter_38_Lecture_38.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_38_Lecture_38.pdf",
+      "bytes": 1041237,
+      "pages": 16,
+      "preview": "Reading Material Chapter. 11, 7, 3"
+    },
+    {
+      "n": 39,
+      "lecture": 39,
+      "file": "chapters/Chapter_39_Lecture_39.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_39_Lecture_39.pdf",
+      "bytes": 993481,
+      "pages": 14,
+      "preview": "represent the static concept in a different way. But just knowing that concept"
+    },
+    {
+      "n": 40,
+      "lecture": 40,
+      "file": "chapters/Chapter_40_Lecture_40.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_40_Lecture_40.pdf",
+      "bytes": 1037436,
+      "pages": 16,
+      "preview": "Reading Material Chapter 7"
+    },
+    {
+      "n": 41,
+      "lecture": 41,
+      "file": "chapters/Chapter_41_Lecture_41.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_41_Lecture_41.pdf",
+      "bytes": 1035921,
+      "pages": 14,
+      "preview": "Reading Material Chapter. 12"
+    },
+    {
+      "n": 42,
+      "lecture": 42,
+      "file": "chapters/Chapter_42_Lecture_42.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_42_Lecture_42.pdf",
+      "bytes": 1025818,
+      "pages": 11,
+      "preview": "Reading Material Chapter. 12, 20"
+    },
+    {
+      "n": 43,
+      "lecture": 43,
+      "file": "chapters/Chapter_43_Lecture_43.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_43_Lecture_43.pdf",
+      "bytes": 1026695,
+      "pages": 10,
+      "preview": "Lecture 1, Lecture 25 - Lecture 42"
+    },
+    {
+      "n": 44,
+      "lecture": 44,
+      "file": "chapters/Chapter_44_Lecture_44.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_44_Lecture_44.pdf",
+      "bytes": 1014466,
+      "pages": 25,
+      "preview": "Lecture 25 - Lecture 43"
+    },
+    {
+      "n": 45,
+      "lecture": 45,
+      "file": "chapters/Chapter_45_Lecture_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/chapters/Chapter_45_Lecture_45.pdf",
+      "bytes": 1037287,
+      "pages": 12,
+      "preview": "Lecture 43 - Lecture 44"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "stack_rolling_and_unrolling",
+      "kind": "missing_topics",
+      "title": "Stack rolling and unrolling (the call stack and activation records)",
+      "path": "/content/courses/CORE01/notes/missing_topics/stack_rolling_and_unrolling.md",
+      "sourceRef": "missing_topics/stack_rolling_and_unrolling.md",
+      "bytes": 5312,
+      "priority": "high"
+    },
+    {
+      "slug": "von_neumann_architecture_review",
+      "kind": "missing_topics",
+      "title": "A brief review of Von-Neumann architecture",
+      "path": "/content/courses/CORE01/notes/missing_topics/von_neumann_architecture_review.md",
+      "sourceRef": "missing_topics/von_neumann_architecture_review.md",
+      "bytes": 5304,
+      "priority": "high"
+    },
+    {
+      "slug": "iostream_h_pre_standard_header",
+      "kind": "updated_content",
+      "title": "`#include <iostream.h>` — a removed pre-standard header",
+      "path": "/content/courses/CORE01/notes/updated_content/iostream_h_pre_standard_header.md",
+      "sourceRef": "updated_content/iostream_h_pre_standard_header.md",
+      "bytes": 4545,
+      "priority": "high"
+    },
+    {
+      "slug": "legacy_idioms",
+      "kind": "legacy_idioms",
+      "title": "CS201 legacy idioms — still works, not modern practice",
+      "path": "/content/courses/CORE01/notes/legacy_idioms/legacy_idioms.md",
+      "sourceRef": "legacy_idioms.md",
+      "bytes": 3258,
+      "priority": "normal"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS201 Introduction to Programming — Official VU Lecture Playlists",
+      "path": "/content/courses/CORE01/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 232,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/1_CS201_MID_TERM_SOLVED_PAPER.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/1_CS201_MID_TERM_SOLVED_PAPER.doc",
+      "bytes": 68096,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/1_CS201_MID_TERM_SOLVED_PAPER.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/1_CS201_MID_TERM_SOLVED_PAPER.pdf",
+      "bytes": 448828,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS201_MIDTERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/CS201_MIDTERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4195795,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS201_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/CS201_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4042570,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS201_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/CS201_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4057352,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS201_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/CS201_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4246156,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS201_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/CS201_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4260946,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS201_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/CS201_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4020270,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS201_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/CS201_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4034921,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS201_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/CS201_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3983050,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS201_GRAND_QUIZ_MIDTERM_2020_SOLVED_BY_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/quizzes-mcqs/CS201_GRAND_QUIZ_MIDTERM_2020_SOLVED_BY_HADI.pdf",
+      "bytes": 14377162,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS201_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/quizzes-mcqs/CS201_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughal.pdf",
+      "bytes": 936483,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS201_Midterm_Solved_Quiz_1_Fall_2014.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/quizzes-mcqs/CS201_Midterm_Solved_Quiz_1_Fall_2014.pdf",
+      "bytes": 577719,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS201_Midterm_Solved_Quiz_1_Fall_2018.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/quizzes-mcqs/CS201_Midterm_Solved_Quiz_1_Fall_2018.pdf",
+      "bytes": 1260423,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS201_Midterm_Solved_Quiz_1_Fall_2019.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/quizzes-mcqs/CS201_Midterm_Solved_Quiz_1_Fall_2019.docx",
+      "bytes": 231196,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS201_Midterm_Solved_Quizs_1_2_Fall_2014.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/quizzes-mcqs/CS201_Midterm_Solved_Quizs_1_2_Fall_2014.docx",
+      "bytes": 585026,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS201_Regualr_Quiz_2_Spring_2023_100_Correct_Solved_BY_Muhammad_Zaman.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/quizzes-mcqs/CS201_Regualr_Quiz_2_Spring_2023_100_Correct_Solved_BY_Muhammad_Zaman.pdf",
+      "bytes": 1179717,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs201_midterm_solved_quizs_1_2015.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/quizzes-mcqs/cs201_midterm_solved_quizs_1_2015.docx",
+      "bytes": 19834,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs201_midterm_solved_quizs_1_2_fall_2016.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/quizzes-mcqs/cs201_midterm_solved_quizs_1_2_fall_2016.docx",
+      "bytes": 897086,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs201_solved_quiz_no_1_2014_1.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/quizzes-mcqs/cs201_solved_quiz_no_1_2014_1.docx",
+      "bytes": 14063,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/10_Download_CS201_Midterm_Solved_Subjective_with_Reference.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/short-notes/10_Download_CS201_Midterm_Solved_Subjective_with_Reference.pdf",
+      "bytes": 1069233,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/18_Download_CS201_Midterm_Solved_Subjective_with_Reference_by_Ishfaq.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/short-notes/18_Download_CS201_Midterm_Solved_Subjective_with_Reference_by_Ishfaq.pdf",
+      "bytes": 329893,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/7_Download_CS201_Solved_Subjective_with_Reference_by_Aqib.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/short-notes/7_Download_CS201_Solved_Subjective_with_Reference_by_Aqib.doc",
+      "bytes": 2336256,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/7_Download_CS201_Solved_Subjective_with_Reference_by_EducationGator.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/short-notes/7_Download_CS201_Solved_Subjective_with_Reference_by_EducationGator.pdf",
+      "bytes": 1783937,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS201_MIDTERM_SUBJECTIVE_2010_to_2019.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/short-notes/CS201_MIDTERM_SUBJECTIVE_2010_to_2019.pdf",
+      "bytes": 257913,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS201_curent_subjective_solved_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/short-notes/CS201_curent_subjective_solved_1.pdf",
+      "bytes": 223915,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS201_midterm_subjectives_solved_with_references_by_moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/short-notes/CS201_midterm_subjectives_solved_with_references_by_moaaz.pdf",
+      "bytes": 1288051,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS201_midterm_subjectives_solved_with_references_by_moaaz_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/short-notes/CS201_midterm_subjectives_solved_with_references_by_moaaz_2.pdf",
+      "bytes": 1192694,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS201_midterm_subjectives_solved_with_references_by_moaaz_study_with_hamza_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/short-notes/CS201_midterm_subjectives_solved_with_references_by_moaaz_study_with_hamza_25.pdf",
+      "bytes": 1233398,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/cs201_solved_subjective_with_reference_by_aqib.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/midterm/short-notes/cs201_solved_subjective_with_reference_by_aqib.pdf",
+      "bytes": 421536,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI_1.pdf",
+      "bytes": 1384649,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 14626319,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 13293188,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI_1.pdf",
+      "bytes": 13886731,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1063506,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/past-papers/CS201_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI_1.pdf",
+      "bytes": 2158297,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/Introduction_to_Programming_CS201_Fall_2005_Final_Term_Paper.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/past-papers/Introduction_to_Programming_CS201_Fall_2005_Final_Term_Paper.pdf",
+      "bytes": 191032,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/Introduction_to_Programming_CS201_Spring_2005_Final_Term_Paper.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/past-papers/Introduction_to_Programming_CS201_Spring_2005_Final_Term_Paper.pdf",
+      "bytes": 200652,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/Introduction_to_Programming_CS201_Spring_2006_Final_Term_Paper_Session_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/past-papers/Introduction_to_Programming_CS201_Spring_2006_Final_Term_Paper_Session_1.pdf",
+      "bytes": 160839,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/Introduction_to_Programming_CS201_Spring_2006_Final_Term_Paper_Session_2_Copy.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/past-papers/Introduction_to_Programming_CS201_Spring_2006_Final_Term_Paper_Session_2_Copy.pdf",
+      "bytes": 149314,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS201_2_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/quizzes-mcqs/CS201_2_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 664004,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS201_3_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/quizzes-mcqs/CS201_3_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 664961,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS201_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/quizzes-mcqs/CS201_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 2459722,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS201_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/quizzes-mcqs/CS201_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 1653590,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS201_Grand_QUIZ_Solved_BY_Sonu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/quizzes-mcqs/CS201_Grand_QUIZ_Solved_BY_Sonu.pdf",
+      "bytes": 2454946,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS201_Quiz_No_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/quizzes-mcqs/CS201_Quiz_No_3.pdf",
+      "bytes": 3972831,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS201_Quiz_No_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/quizzes-mcqs/CS201_Quiz_No_4.pdf",
+      "bytes": 4979257,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS201_Quiz_solved_by_riz_mughal_quiz_master.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/quizzes-mcqs/CS201_Quiz_solved_by_riz_mughal_quiz_master.pdf",
+      "bytes": 2428950,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Cs201_4_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/quizzes-mcqs/Cs201_4_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 658797,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Quiz_CS201_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/quizzes-mcqs/Quiz_CS201_4.pdf",
+      "bytes": 846154,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS201_FINAL_SUBJECTIVE_SOLVED.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/short-notes/CS201_FINAL_SUBJECTIVE_SOLVED.pdf",
+      "bytes": 264164,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS201_Final_Term_Notes_2_By_VU_Learning.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/short-notes/CS201_Final_Term_Notes_2_By_VU_Learning.pdf",
+      "bytes": 257967,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS201_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/short-notes/CS201_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "bytes": 1067456,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS201_Finalterm_subjective_solved_by_moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/short-notes/CS201_Finalterm_subjective_solved_by_moaaz.pdf",
+      "bytes": 504620,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS201_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/short-notes/CS201_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1_1.pdf",
+      "bytes": 927116,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS201_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/short-notes/CS201_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1_2.pdf",
+      "bytes": 990423,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS201_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/short-notes/CS201_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1_3.pdf",
+      "bytes": 374365,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS201_Solved_SUBJECTIVE_Final_Term_By_JUNAID_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/short-notes/CS201_Solved_SUBJECTIVE_Final_Term_By_JUNAID_1.pdf",
+      "bytes": 1398995,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS201_curent_subjective_solved_Finalterm_1_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/short-notes/CS201_curent_subjective_solved_Finalterm_1_1.pdf",
+      "bytes": 437662,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/Cs_201_F_T_Short_Notes_By_Vu_Toper.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS201_Programming_Fundamentals/supplements/final-term/short-notes/Cs_201_F_T_Short_Notes_By_Vu_Toper.pdf",
+      "bytes": 158392,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 45,
+    "notes": 5,
+    "supplements": 60,
+    "mcqs": 141,
+    "mcqsWithAnswer": 32,
+    "chunks": 2601
+  }
+}

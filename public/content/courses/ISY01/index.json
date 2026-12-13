@@ -1,0 +1,929 @@
+{
+  "courseId": "ISY01",
+  "nsctTitle": "System Analysis",
+  "programme": "BS Information Systems",
+  "section": "II",
+  "appendix": "H",
+  "creditHours": "3(3-0)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain system development life cycle approaches"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Gather and analyze requirements for an information system"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Model processes and data using DFDs, ERDs and UML"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Prepare a system analysis document for a business problem"
+    }
+  ],
+  "outline": "Information systems and the SDLC, development methodologies, project initiation and feasibility analysis, requirements elicitation, process modeling (DFDs), data modeling (ERDs), object-oriented analysis with UML, system proposal and documentation, introduction to design, implementation and maintenance considerations.",
+  "outlineTopics": [
+    "Information systems and the SDLC",
+    "development methodologies",
+    "project initiation and feasibility analysis",
+    "requirements elicitation",
+    "process modeling (DFDs)",
+    "data modeling (ERDs)",
+    "object-oriented analysis with UML",
+    "system proposal and documentation",
+    "introduction to design",
+    "implementation and maintenance considerations"
+  ],
+  "vuCode": "CS507",
+  "vuTitle": "Information System",
+  "folder": "CS507_System_Analysis",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/full_handout.pdf",
+    "bytes": 1591231,
+    "pages": 246
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lesson_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_01_Lesson_01.pdf",
+      "bytes": 215589,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Lesson_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_02_Lesson_02.pdf",
+      "bytes": 208208,
+      "pages": 3,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Lesson_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_03_Lesson_03.pdf",
+      "bytes": 209846,
+      "pages": 4,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Lesson_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_04_Lesson_04.pdf",
+      "bytes": 232544,
+      "pages": 5,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Lesson_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_05_Lesson_05.pdf",
+      "bytes": 218166,
+      "pages": 5,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Lesson_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_06_Lesson_06.pdf",
+      "bytes": 198009,
+      "pages": 3,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Lesson_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_07_Lesson_07.pdf",
+      "bytes": 210306,
+      "pages": 4,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Lesson_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_08_Lesson_08.pdf",
+      "bytes": 231424,
+      "pages": 7,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Lesson_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_09_Lesson_09.pdf",
+      "bytes": 205991,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Lesson_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_10_Lesson_10.pdf",
+      "bytes": 239715,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Lesson_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_11_Lesson_11.pdf",
+      "bytes": 212901,
+      "pages": 6,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Lesson_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_12_Lesson_12.pdf",
+      "bytes": 212371,
+      "pages": 6,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Lesson_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_13_Lesson_13.pdf",
+      "bytes": 286351,
+      "pages": 9,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Lesson_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_14_Lesson_14.pdf",
+      "bytes": 238206,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Lesson_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_15_Lesson_15.pdf",
+      "bytes": 208368,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Lesson_16.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_16_Lesson_16.pdf",
+      "bytes": 215409,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Lesson_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_17_Lesson_17.pdf",
+      "bytes": 207849,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Lesson_18.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_18_Lesson_18.pdf",
+      "bytes": 227504,
+      "pages": 8,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_Lesson_19.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_19_Lesson_19.pdf",
+      "bytes": 253548,
+      "pages": 7,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Lesson_20.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_20_Lesson_20.pdf",
+      "bytes": 219586,
+      "pages": 5,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Lesson_21.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_21_Lesson_21.pdf",
+      "bytes": 214306,
+      "pages": 5,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_Lesson_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_22_Lesson_22.pdf",
+      "bytes": 240787,
+      "pages": 5,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_Lesson_23.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_23_Lesson_23.pdf",
+      "bytes": 204161,
+      "pages": 5,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_Lesson_24.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_24_Lesson_24.pdf",
+      "bytes": 254098,
+      "pages": 9,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_Lesson_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_25_Lesson_25.pdf",
+      "bytes": 430079,
+      "pages": 9,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Lesson_26.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_26_Lesson_26.pdf",
+      "bytes": 210436,
+      "pages": 6,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_Lesson_27.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_27_Lesson_27.pdf",
+      "bytes": 210218,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Lesson_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_28_Lesson_28.pdf",
+      "bytes": 220481,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_Lesson_29.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_29_Lesson_29.pdf",
+      "bytes": 207327,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Lesson_30.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_30_Lesson_30.pdf",
+      "bytes": 219201,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Lesson_31.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_31_Lesson_31.pdf",
+      "bytes": 202710,
+      "pages": 3,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 32,
+      "lecture": 32,
+      "file": "chapters/Chapter_32_Lesson_32.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_32_Lesson_32.pdf",
+      "bytes": 210744,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 33,
+      "lecture": 33,
+      "file": "chapters/Chapter_33_Lesson_33.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_33_Lesson_33.pdf",
+      "bytes": 209629,
+      "pages": 4,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 34,
+      "lecture": 34,
+      "file": "chapters/Chapter_34_Lesson_34.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_34_Lesson_34.pdf",
+      "bytes": 207327,
+      "pages": 3,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 35,
+      "lecture": 35,
+      "file": "chapters/Chapter_35_Lesson_35.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_35_Lesson_35.pdf",
+      "bytes": 212651,
+      "pages": 5,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_Lesson_36.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_36_Lesson_36.pdf",
+      "bytes": 202777,
+      "pages": 4,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 37,
+      "lecture": 37,
+      "file": "chapters/Chapter_37_Lesson_37.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_37_Lesson_37.pdf",
+      "bytes": 211038,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 38,
+      "lecture": 38,
+      "file": "chapters/Chapter_38_Lesson_38.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_38_Lesson_38.pdf",
+      "bytes": 251410,
+      "pages": 6,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 39,
+      "lecture": 39,
+      "file": "chapters/Chapter_39_Lesson_39.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_39_Lesson_39.pdf",
+      "bytes": 201384,
+      "pages": 4,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 40,
+      "lecture": 40,
+      "file": "chapters/Chapter_40_Lesson_40.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_40_Lesson_40.pdf",
+      "bytes": 245211,
+      "pages": 6,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 41,
+      "lecture": 41,
+      "file": "chapters/Chapter_41_Lesson_41.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_41_Lesson_41.pdf",
+      "bytes": 269632,
+      "pages": 10,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 42,
+      "lecture": 42,
+      "file": "chapters/Chapter_42_Lesson_42.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_42_Lesson_42.pdf",
+      "bytes": 214589,
+      "pages": 5,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 43,
+      "lecture": 43,
+      "file": "chapters/Chapter_43_Lesson_43.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_43_Lesson_43.pdf",
+      "bytes": 245685,
+      "pages": 6,
+      "preview": "Information System (CS507)"
+    },
+    {
+      "n": 44,
+      "lecture": 44,
+      "file": "chapters/Chapter_44_Lesson_44.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_44_Lesson_44.pdf",
+      "bytes": 207788,
+      "pages": 6,
+      "preview": "Information System (CS507) VU"
+    },
+    {
+      "n": 45,
+      "lecture": 45,
+      "file": "chapters/Chapter_45_Lesson_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/chapters/Chapter_45_Lesson_45.pdf",
+      "bytes": 249542,
+      "pages": 8,
+      "preview": "Information System (CS507)"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS507 Information System — Official VU Lecture Playlists",
+      "path": "/content/courses/ISY01/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 197,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS507_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/past-papers/CS507_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8688385,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS507_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/past-papers/CS507_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8910235,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS507_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/past-papers/CS507_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1038931,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS507_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/past-papers/CS507_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1008432,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS507_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/past-papers/CS507_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 444864,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS507_Midterm_File_1_Waqar_Siddhu_Solved_Past_Paper_by_Jc_FIA.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/past-papers/CS507_Midterm_File_1_Waqar_Siddhu_Solved_Past_Paper_by_Jc_FIA.pdf",
+      "bytes": 1331680,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS507_Midterm_File_2_Waqar_Siddhu_Solved_Past_Paper_by_Jc_FIA.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/past-papers/CS507_Midterm_File_2_Waqar_Siddhu_Solved_Past_Paper_by_Jc_FIA.pdf",
+      "bytes": 1252191,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/Abdullah_CS507_Quiz_2_and_3_Solved_2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/Abdullah_CS507_Quiz_2_and_3_Solved_2021.pdf",
+      "bytes": 19187073,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_All_in_one_Quizzes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_All_in_one_Quizzes.pdf",
+      "bytes": 601254,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_GQ.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_GQ.pdf",
+      "bytes": 24837415,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_MidTerm_MCQs_With_Reference_Solved_By_Arslan.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_MidTerm_MCQs_With_Reference_Solved_By_Arslan.pdf",
+      "bytes": 313847,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_MidTerm_MCQs_With_Reference_Solved_By_Arslan_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_MidTerm_MCQs_With_Reference_Solved_By_Arslan_2.pdf",
+      "bytes": 898221,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_MidTerm_MCQs_merged.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_MidTerm_MCQs_merged.pdf",
+      "bytes": 1151472,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_Mid_Term_Quiz_Mega_File.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_Mid_Term_Quiz_Mega_File.pdf",
+      "bytes": 1177327,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_Objective_file_for_Mid_Term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_Objective_file_for_Mid_Term.pdf",
+      "bytes": 5296907,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_QUIZ_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_QUIZ_2.pdf",
+      "bytes": 520118,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_Quiz_1_File_by_Tanveer_Online_Academy.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_Quiz_1_File_by_Tanveer_Online_Academy.pdf",
+      "bytes": 196121,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_Quiz_No.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_Quiz_No.docx",
+      "bytes": 13144,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_Quiz_for_Mid_Term_Merged.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_Quiz_for_Mid_Term_Merged.pdf",
+      "bytes": 4294231,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_SOLVED_GQ2021_BY_SONU_ILYAS_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_SOLVED_GQ2021_BY_SONU_ILYAS_MUGHAL.pdf",
+      "bytes": 2070109,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS507_Spring_2026_MCQs_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/quizzes-mcqs/CS507_Spring_2026_MCQs_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "bytes": 1447404,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS507_Information_System_Short_Notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/short-notes/CS507_Information_System_Short_Notes.pdf",
+      "bytes": 429268,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS507_Subjective_file_for_Mid_term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/midterm/short-notes/CS507_Subjective_file_for_Mid_term.pdf",
+      "bytes": 362238,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_Current_Paper_Subjective.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_Current_Paper_Subjective.pdf",
+      "bytes": 53842,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_1_SOLVED_BY_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_1_SOLVED_BY_HADI.pdf",
+      "bytes": 11933202,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 11948762,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2957616,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 916963,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1115768,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 814926,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2092506,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_FinalTerm_2016_shared_students.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_FinalTerm_2016_shared_students.pdf",
+      "bytes": 690431,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_Mega_File_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_Mega_File_2.pdf",
+      "bytes": 3153137,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_a_Final_Term_Past_Papers_File_1_by_Tanveer_Online_Academy_Subjective.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_a_Final_Term_Past_Papers_File_1_by_Tanveer_Online_Academy_Subjective.pdf",
+      "bytes": 731275,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS507_a_Final_Term_Past_Papers_File_2_by_Tanveer_Online_Academy_Subjective.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/CS507_a_Final_Term_Past_Papers_File_2_by_Tanveer_Online_Academy_Subjective.pdf",
+      "bytes": 764274,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/Cs507_current_solved_by_Tanveer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/Cs507_current_solved_by_Tanveer.pdf",
+      "bytes": 756695,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/cs507_shorts.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/cs507_shorts.pdf",
+      "bytes": 787812,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/sovledByhawk.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/past-papers/sovledByhawk.pdf",
+      "bytes": 396867,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS507_FinalTerm_Quiz03Lecture33to42SolvedByMuhammadAfaaq1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/quizzes-mcqs/CS507_FinalTerm_Quiz03Lecture33to42SolvedByMuhammadAfaaq1.pdf",
+      "bytes": 401728,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS507_Mcq_s_Final_Term_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/quizzes-mcqs/CS507_Mcq_s_Final_Term_By_Vu_Topper_RM.pdf",
+      "bytes": 719118,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS507_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/quizzes-mcqs/CS507_Quiz_3_6_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 666086,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS507_Quiz_3_7_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/quizzes-mcqs/CS507_Quiz_3_7_July2023_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 568943,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS507_Quiz_4_18July23_FINALS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/quizzes-mcqs/CS507_Quiz_4_18July23_FINALS_by_MISS_MEHWISH.pdf",
+      "bytes": 536928,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS507_Quiz_4_File_by_Tanveer_Online_Academy.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/quizzes-mcqs/CS507_Quiz_4_File_by_Tanveer_Online_Academy.pdf",
+      "bytes": 234074,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS507_Quiz_for_Final_Term_Merged.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/quizzes-mcqs/CS507_Quiz_for_Final_Term_Merged.pdf",
+      "bytes": 871473,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS507_SOLVED_MCQs_FINAL_TERM_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/quizzes-mcqs/CS507_SOLVED_MCQs_FINAL_TERM_BY_JUNAID.pdf",
+      "bytes": 685350,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS507_SOLVED_MCQs_FINAL_TERM_BY_JUNAID_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/quizzes-mcqs/CS507_SOLVED_MCQs_FINAL_TERM_BY_JUNAID_1.pdf",
+      "bytes": 653535,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Cs_507_Solved_Mcq_s_Final_Term_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/quizzes-mcqs/Cs_507_Solved_Mcq_s_Final_Term_By_Vu_Topper_RM.pdf",
+      "bytes": 376370,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS507_Finals_Solved_handwritten_notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/short-notes/CS507_Finals_Solved_handwritten_notes.pdf",
+      "bytes": 3715543,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS507_Subjective_For_Final_Term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS507_System_Analysis/supplements/final-term/short-notes/CS507_Subjective_For_Final_Term.pdf",
+      "bytes": 4182690,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 45,
+    "notes": 1,
+    "supplements": 50,
+    "mcqs": 406,
+    "mcqsWithAnswer": 143,
+    "chunks": 1411
+  }
+}

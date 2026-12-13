@@ -1,0 +1,150 @@
+{
+  "courseId": "DS02",
+  "nsctTitle": "Data Visualization",
+  "programme": "BS Data Science",
+  "section": "II",
+  "appendix": "C",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Data Warehousing & Business Intelligence",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Provides knowledge about importance, necessity, and justification of performing exploratory data analysis and visualization"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Introduce various type of charts along with their alternatives solution to show same data from versatile aspects."
+    },
+    {
+      "id": "CLO-3",
+      "text": "Improving the competency of the students to analyze different problems and select the most appropriate solution."
+    },
+    {
+      "id": "CLO-4",
+      "text": "Use of R, various recent tools, and technologies to develop hands-on skills for exploratory data analysis and visualization."
+    }
+  ],
+  "outline": "Introduction of Exploratory Data Analysis and Visualization, Building Blocks and Basic Operations; Types of Exploratory Graphs, single and multi-dimensional summaries, five number summary, box plots, histogram, bar plot and others; Distributions, their representation using histograms, outliers, variance; Probability Mass Functions and their visualization; Cumulative distribution functions, percentile-based statistics, random numbers; Modelling distributions, exponential, normal, lognormal, pareto; Probability density functions, kernel density estimation; Relationship between variables, scatter plots, correlation, covariance; Estimation and Hypothesis Testing; Clustering using K-means and Hierarchical; Time series and survival analysis; Implementing concepts with R (or similar language)",
+  "outlineTopics": [
+    "Introduction of Exploratory Data Analysis and Visualization",
+    "Building Blocks and Basic Operations",
+    "Types of Exploratory Graphs",
+    "single and multi-dimensional summaries",
+    "five number summary",
+    "box plots",
+    "histogram",
+    "bar plot and others",
+    "Distributions",
+    "their representation using histograms",
+    "outliers",
+    "variance",
+    "Probability Mass Functions and their visualization",
+    "Cumulative distribution functions",
+    "percentile-based statistics",
+    "random numbers",
+    "Modelling distributions",
+    "exponential",
+    "normal",
+    "lognormal",
+    "pareto",
+    "Probability density functions",
+    "kernel density estimation",
+    "Relationship between variables",
+    "scatter plots",
+    "correlation",
+    "covariance",
+    "Estimation and Hypothesis Testing",
+    "Clustering using K-means and Hierarchical",
+    "Time series and survival analysis",
+    "Implementing concepts with R (or similar language)"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "DS02_Data_Visualization",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "clustering_for_visualization",
+      "kind": "missing_topics",
+      "title": "Clustering for Visualization",
+      "path": "/content/courses/DS02/notes/missing_topics/clustering_for_visualization.md",
+      "sourceRef": "missing_topics/clustering_for_visualization.md",
+      "bytes": 4308,
+      "priority": "high"
+    },
+    {
+      "slug": "estimation_and_hypothesis_testing",
+      "kind": "missing_topics",
+      "title": "Estimation and Hypothesis Testing",
+      "path": "/content/courses/DS02/notes/missing_topics/estimation_and_hypothesis_testing.md",
+      "sourceRef": "missing_topics/estimation_and_hypothesis_testing.md",
+      "bytes": 4227,
+      "priority": "high"
+    },
+    {
+      "slug": "exploratory_data_analysis_and_visualization_basics",
+      "kind": "missing_topics",
+      "title": "Exploratory Data Analysis and Visualization Basics",
+      "path": "/content/courses/DS02/notes/missing_topics/exploratory_data_analysis_and_visualization_basics.md",
+      "sourceRef": "missing_topics/exploratory_data_analysis_and_visualization_basics.md",
+      "bytes": 4351,
+      "priority": "high"
+    },
+    {
+      "slug": "probability_distributions_and_random_variables",
+      "kind": "missing_topics",
+      "title": "Probability Distributions and Random Variables",
+      "path": "/content/courses/DS02/notes/missing_topics/probability_distributions_and_random_variables.md",
+      "sourceRef": "missing_topics/probability_distributions_and_random_variables.md",
+      "bytes": 4174,
+      "priority": "high"
+    },
+    {
+      "slug": "relationships_between_variables",
+      "kind": "missing_topics",
+      "title": "Relationships Between Variables",
+      "path": "/content/courses/DS02/notes/missing_topics/relationships_between_variables.md",
+      "sourceRef": "missing_topics/relationships_between_variables.md",
+      "bytes": 3828,
+      "priority": "high"
+    },
+    {
+      "slug": "summarizing_and_visualizing_distributions",
+      "kind": "missing_topics",
+      "title": "Summarizing and Visualizing Distributions",
+      "path": "/content/courses/DS02/notes/missing_topics/summarizing_and_visualizing_distributions.md",
+      "sourceRef": "missing_topics/summarizing_and_visualizing_distributions.md",
+      "bytes": 4297,
+      "priority": "high"
+    },
+    {
+      "slug": "time_series_survival_analysis_and_r_implementation",
+      "kind": "missing_topics",
+      "title": "Time Series, Survival Analysis, and R Implementation",
+      "path": "/content/courses/DS02/notes/missing_topics/time_series_survival_analysis_and_r_implementation.md",
+      "sourceRef": "missing_topics/time_series_survival_analysis_and_r_implementation.md",
+      "bytes": 4425,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "DS02 Data Visualization — Official VU Lecture Playlists",
+      "path": "/content/courses/DS02/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 161,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 8,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 62
+  }
+}

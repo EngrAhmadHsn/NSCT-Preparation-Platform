@@ -1,0 +1,929 @@
+{
+  "courseId": "CORE10",
+  "nsctTitle": "Analysis Of Algorithms",
+  "programme": "Computing Core",
+  "section": "I",
+  "appendix": "A",
+  "creditHours": "3(3-0)",
+  "prerequisites": "Data Structures",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "algorithm"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Identify the characteristics of data and/or other conditions or assumptions that lead to different behaviors."
+    },
+    {
+      "id": "CLO-3",
+      "text": "Determine informally the time and space complexity of simple algorithms"
+    },
+    {
+      "id": "CLO-4",
+      "text": "List and contrast standard complexity classes"
+    },
+    {
+      "id": "CLO-5",
+      "text": "Use big O, Omega, Theta notation formally to give asymptotic upper bounds on time and space complexity of algorithms"
+    },
+    {
+      "id": "CLO-6",
+      "text": "Use of the strategies (brute-force, greedy, divide-and-conquer, and dynamic programming) to solve an appropriate problem"
+    },
+    {
+      "id": "CLO-7",
+      "text": "Solve problems using graph algorithms, including single-source and all-pairs shortest paths, and at least one minimum spanning tree algorithm"
+    },
+    {
+      "id": "CLO-8",
+      "text": "Trace and/or implement a string-matching algorithm"
+    }
+  ],
+  "outline": "Introduction; role of algorithms in computing, Analysis on nature of input and size of input Asymptotic notations; Big- -o, little- recurrence relations; Algorithm Design Techniques, Brute Force Approach, Divide-and-conquer approach; Merge, Quick Sort, Greedy approach; Dynamic programming; Elements of Dynamic Programming, Search trees; Heaps; Hashing; Graph algorithms, shortest paths, sparse graphs, String matching; Introduction to complexity classes.",
+  "outlineTopics": [
+    "Introduction",
+    "role of algorithms in computing",
+    "Analysis on nature of input and size of input Asymptotic notations",
+    "Big- -o",
+    "little- recurrence relations",
+    "Algorithm Design Techniques",
+    "Brute Force Approach",
+    "Divide-and-conquer approach",
+    "Merge",
+    "Quick Sort",
+    "Greedy approach",
+    "Dynamic programming",
+    "Elements of Dynamic Programming",
+    "Search trees",
+    "Heaps",
+    "Hashing",
+    "Graph algorithms",
+    "shortest paths",
+    "sparse graphs",
+    "String matching",
+    "Introduction to complexity classes"
+  ],
+  "vuCode": "CS502",
+  "vuTitle": "Fundamentals of Algorithms",
+  "folder": "CS502_Analysis_Of_Algorithms",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/full_handout.pdf",
+    "bytes": 1545455,
+    "pages": 187
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Chapter_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/chapters/Chapter_01_Chapter_01.pdf",
+      "bytes": 216906,
+      "pages": 17,
+      "preview": "1.1 Origin of word: Algorithm"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Chapter_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/chapters/Chapter_02_Chapter_02.pdf",
+      "bytes": 122287,
+      "pages": 5,
+      "preview": "You may be asking that we continue to use the notation Θ() but have never deﬁned it. Let’s remedy this"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Chapter_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/chapters/Chapter_03_Chapter_03.pdf",
+      "bytes": 182069,
+      "pages": 13,
+      "preview": "Divide and Conquer Strategy"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Chapter_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/chapters/Chapter_04_Chapter_04.pdf",
+      "bytes": 238290,
+      "pages": 19,
+      "preview": "For the next series of lectures, we will focus on sorting. There a number of reasons for sorting. Here are a"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Chapter_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/chapters/Chapter_05_Chapter_05.pdf",
+      "bytes": 184996,
+      "pages": 17,
+      "preview": "The lower bound implies that if we hope to sort numbers faster than O(n log n), we cannot do it by"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Chapter_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/chapters/Chapter_06_Chapter_06.pdf",
+      "bytes": 228587,
+      "pages": 25,
+      "preview": "6.1 Fibonacci Sequence"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Chapter_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/chapters/Chapter_07_Chapter_07.pdf",
+      "bytes": 187151,
+      "pages": 17,
+      "preview": "An optimization problem is one in which you want to ﬁnd, not just a solution, but the best solution."
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Chapter_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/chapters/Chapter_08_Chapter_08.pdf",
+      "bytes": 714330,
+      "pages": 57,
+      "preview": "We begin a major new topic: Graphs. Graphs are important discrete structures because they are a ﬂexible"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Chapter_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/chapters/Chapter_09_Chapter_09.pdf",
+      "bytes": 259701,
+      "pages": 17,
+      "preview": "So far in the course, we have been building up a “bag of tricks” for solving algorithmic problems."
+    }
+  ],
+  "notes": [
+    {
+      "slug": "hashing",
+      "kind": "missing_topics",
+      "title": "Hashing",
+      "path": "/content/courses/CORE10/notes/missing_topics/hashing.md",
+      "sourceRef": "missing_topics/hashing.md",
+      "bytes": 3890,
+      "priority": "high"
+    },
+    {
+      "slug": "string_matching",
+      "kind": "missing_topics",
+      "title": "String Matching",
+      "path": "/content/courses/CORE10/notes/missing_topics/string_matching.md",
+      "sourceRef": "missing_topics/string_matching.md",
+      "bytes": 4116,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS502 Fundamentals of Algorithms — Official VU Lecture Playlists",
+      "path": "/content/courses/CORE10/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 212,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502MIDFundamentals_of_Algorithms_CS502_Spring_2013_MidTerm_Paper.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502MIDFundamentals_of_Algorithms_CS502_Spring_2013_MidTerm_Paper.pdf",
+      "bytes": 144020,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1439207,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4150556,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4168676,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3746111,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 3764059,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 6619310,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 6601273,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8505860,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 8524126,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4648033,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4666305,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 5209026,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_6_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_6_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 5190765,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3446068,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_7_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_7_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 3428296,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_8_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_8_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3148245,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS502_MIDTERM_FILE_9_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_9_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1294098,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502Quiz_01_SOLVED_BY_SONU_midterm_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502Quiz_01_SOLVED_BY_SONU_midterm_1.pdf",
+      "bytes": 1207920,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "bytes": 11266967,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL_1.pdf",
+      "bytes": 17304920,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_GRAND_QUIZ_SOLVED_www_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_GRAND_QUIZ_SOLVED_www_VUAnswer_com.pdf",
+      "bytes": 1529481,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_Grand_Quiz_2020_by_VU_BOUNDED_FOREVER.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_Grand_Quiz_2020_by_VU_BOUNDED_FOREVER.pdf",
+      "bytes": 691098,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_Grand_Quiz_2020_www_vuanswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_Grand_Quiz_2020_www_vuanswer_com.pdf",
+      "bytes": 1129321,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_Grand_Quiz_Solved_Spring_2021_by_Riz_Mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_Grand_Quiz_Solved_Spring_2021_by_Riz_Mughal.pdf",
+      "bytes": 783082,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_MIDTERM_SOLVED_MCQS_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_MIDTERM_SOLVED_MCQS_By_JUNAID.pdf",
+      "bytes": 1452954,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_MIDTERM_SOLVED_MCQS_By_JUNAID_1_1_removed.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_MIDTERM_SOLVED_MCQS_By_JUNAID_1_1_removed.pdf",
+      "bytes": 1041179,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_MIDTERM_SOLVED_MCQS_By_JUNAID_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_MIDTERM_SOLVED_MCQS_By_JUNAID_2.pdf",
+      "bytes": 1277150,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 681744,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_Quiz_2_Solved_By_Scorpio.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_Quiz_2_Solved_By_Scorpio.pdf",
+      "bytes": 306660,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_Quiz_MCQs_by_Ammara_Dated_14_11_2010.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_Quiz_MCQs_by_Ammara_Dated_14_11_2010.pdf",
+      "bytes": 106020,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_Quiz_MCQs_by_imran_jee_Dated_12_11_2010.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_Quiz_MCQs_by_imran_jee_Dated_12_11_2010.pdf",
+      "bytes": 183935,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_SOLVED_GQ2021_BY_SONU_ILYAS_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_SOLVED_GQ2021_BY_SONU_ILYAS_MUGHAL.pdf",
+      "bytes": 4462774,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_SOLVED_GRAND_QUIZ_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_SOLVED_GRAND_QUIZ_VUAnswer_com.pdf",
+      "bytes": 7045293,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS502_SOLVED_MORE_GQ2021_BY_SONU_ILYAS_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/CS502_SOLVED_MORE_GQ2021_BY_SONU_ILYAS_MUGHAL.pdf",
+      "bytes": 7978393,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs502_Midterm_Solved_MCQs.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/cs502_Midterm_Solved_MCQs.pdf",
+      "bytes": 1101112,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs502_midterm_all_solved_quizes_in_one_file.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/cs502_midterm_all_solved_quizes_in_one_file.pdf",
+      "bytes": 1602753,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs502_solved_midterm_grand_quiz_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/quizzes-mcqs/cs502_solved_midterm_grand_quiz_2020.pdf",
+      "bytes": 1038225,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_MIDTERM_SOLVED_SUBJECTIVE_PAPERS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_MIDTERM_SOLVED_SUBJECTIVE_PAPERS.pdf",
+      "bytes": 586236,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_MidTerm_Solved_Subjective_mega_file_by_Saifi.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_MidTerm_Solved_Subjective_mega_file_by_Saifi.pdf",
+      "bytes": 498766,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_EducationGator.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_EducationGator.pdf",
+      "bytes": 989340,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_Moaaz.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_Moaaz.docx",
+      "bytes": 162988,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_Moaaz.pdf",
+      "bytes": 563989,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_Moaaz_1.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_Moaaz_1.docx",
+      "bytes": 159210,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_Moaaz_2.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_Moaaz_2.docx",
+      "bytes": 160719,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_Moaaz_3.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_Midterm_Solved_Subjective_With_References_by_Moaaz_3.docx",
+      "bytes": 361804,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_Midterm_Subjectives_by_Waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_Midterm_Subjectives_by_Waqar_Siddhu.pdf",
+      "bytes": 4047142,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_SHORT_NOTES_FOR_MID_TERM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_SHORT_NOTES_FOR_MID_TERM.pdf",
+      "bytes": 8407450,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_Subjective_Important_mid_notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_Subjective_Important_mid_notes.pdf",
+      "bytes": 710070,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_Subjective_Important_notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_Subjective_Important_notes.pdf",
+      "bytes": 655243,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_Subjective_file_for_Mid_Term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_Subjective_file_for_Mid_Term.pdf",
+      "bytes": 2006215,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS502_mid_Subjective.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/midterm/short-notes/CS502_mid_Subjective.pdf",
+      "bytes": 872909,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS502_Current_Paper_FinalTerm_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/past-papers/CS502_Current_Paper_FinalTerm_By_Vu_Topper_RM.pdf",
+      "bytes": 100733,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS502_FINAL_TERM_CURRENT_PAPER_2022_SOLVED_BY_PRNCE_ALVI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/past-papers/CS502_FINAL_TERM_CURRENT_PAPER_2022_SOLVED_BY_PRNCE_ALVI.pdf",
+      "bytes": 626166,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7163730,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1225662,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7023229,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 6527322,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8104510,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8089973,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/past-papers/CS502_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 5246046,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS502_Finalterm_papers.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/past-papers/CS502_Finalterm_papers.pdf",
+      "bytes": 169142,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS502_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_4_0.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/past-papers/CS502_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_4_0.pdf",
+      "bytes": 3167443,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS502_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/quizzes-mcqs/CS502_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "bytes": 2323044,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS502_Final_term_MCQS_Solved_By_Moaaz_vustudents_pk_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/quizzes-mcqs/CS502_Final_term_MCQS_Solved_By_Moaaz_vustudents_pk_2.pdf",
+      "bytes": 2566233,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS502_Final_term_solved_Mcqs_with_references_by_Moaaz.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/quizzes-mcqs/CS502_Final_term_solved_Mcqs_with_references_by_Moaaz.doc",
+      "bytes": 442368,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS502_GRAND_QUIZ_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/quizzes-mcqs/CS502_GRAND_QUIZ_BY_JUNAID.pdf",
+      "bytes": 1203334,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS502_Quiz_4_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/quizzes-mcqs/CS502_Quiz_4_By_Vu_Topper_RM.pdf",
+      "bytes": 1488436,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS502_SOLVED_MCQs_FINAL_TERM_BY_JUNAID.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/quizzes-mcqs/CS502_SOLVED_MCQs_FINAL_TERM_BY_JUNAID.docx",
+      "bytes": 700428,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS502_SOLVED_MCQs_FINAL_TERM_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/quizzes-mcqs/CS502_SOLVED_MCQs_FINAL_TERM_BY_JUNAID.pdf",
+      "bytes": 3299542,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS502_SOLVED_MCQs_FINAL_TERM_VU_Malik.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/quizzes-mcqs/CS502_SOLVED_MCQs_FINAL_TERM_VU_Malik.pdf",
+      "bytes": 1658956,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS502_quiz_4_Important_MCQs_By_Learning4Help_Waqas_Qureshi.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/quizzes-mcqs/CS502_quiz_4_Important_MCQs_By_Learning4Help_Waqas_Qureshi.pdf",
+      "bytes": 2709849,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/cs502_quiz_final_term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/quizzes-mcqs/cs502_quiz_final_term.pdf",
+      "bytes": 17879893,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS502_FINALTERM_SUBJECTIVE_SOLVED.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/short-notes/CS502_FINALTERM_SUBJECTIVE_SOLVED.doc",
+      "bytes": 457728,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS502_FINAL_TERMA_SUBJECTIVE_SOLVED_WITH_REFERENCE.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/short-notes/CS502_FINAL_TERMA_SUBJECTIVE_SOLVED_WITH_REFERENCE.doc",
+      "bytes": 457728,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS502_Final_Term_Solved_Subjective.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/short-notes/CS502_Final_Term_Solved_Subjective.pdf",
+      "bytes": 765984,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS502_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/short-notes/CS502_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "bytes": 6537162,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS502_Final_term_solved_Subjective_with_references_by_Moaaz.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/short-notes/CS502_Final_term_solved_Subjective_with_references_by_Moaaz.doc",
+      "bytes": 1100288,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS502_Final_term_solved_Subjective_with_references_by_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/short-notes/CS502_Final_term_solved_Subjective_with_references_by_Moaaz.pdf",
+      "bytes": 1954475,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS502_SOLVED_SUBJECTIVE_FOR_FINAL_TERM.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/short-notes/CS502_SOLVED_SUBJECTIVE_FOR_FINAL_TERM.doc",
+      "bytes": 176128,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS502_ShortNotes_FinalTerm_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS502_Analysis_Of_Algorithms/supplements/final-term/short-notes/CS502_ShortNotes_FinalTerm_By_Vu_Topper_RM.pdf",
+      "bytes": 328305,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 9,
+    "notes": 3,
+    "supplements": 81,
+    "mcqs": 1941,
+    "mcqsWithAnswer": 837,
+    "chunks": 790
+  }
+}

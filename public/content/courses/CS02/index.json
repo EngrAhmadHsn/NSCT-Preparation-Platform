@@ -1,0 +1,976 @@
+{
+  "courseId": "CS02",
+  "nsctTitle": "Computer Architecture",
+  "programme": "BS Computer Science",
+  "section": "II",
+  "appendix": "E",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in HEC 2023 curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain instruction set architecture design and how high-level programs map to machine instructions"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Analyze processor performance using execution time, CPI, clock rate and"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Design the datapath and control of a pipelined processor and resolve pipeline hazards"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Analyze the performance of a memory hierarchy, including caches and virtual memory"
+    },
+    {
+      "id": "CLO-5",
+      "text": "Explain instruction-, data- and thread-level parallelism in modern processors"
+    }
+  ],
+  "outline": "energy; instruction set architecture (RISC-V or MIPS), instruction formats and addressing modes, RISC vs CISC; computer arithmetic, integer and IEEE 754 floating-point units; single-cycle and multi-cycle datapath and control; pipelining, structural, data and control hazards, forwarding, stalls and branch prediction; memory hierarchy, cache organization (direct-mapped and set-associative), replacement and write policies, cache performance; virtual memory, page tables and TLBs; instruction-level parallelism, superscalar and out-of-order execution; data-level parallelism, vector, SIMD and GPU architectures; thread- level parallelism, multicore processors and cache coherence; I/O, buses and storage. Lab work using a hardware description language (Verilog/VHDL) or an architecture simulator.",
+  "outlineTopics": [
+    "energy",
+    "instruction set architecture (RISC-V or MIPS)",
+    "instruction formats and addressing modes",
+    "RISC vs CISC",
+    "computer arithmetic",
+    "integer and IEEE 754 floating-point units",
+    "single-cycle and multi-cycle datapath and control",
+    "pipelining",
+    "structural",
+    "data and control hazards",
+    "forwarding",
+    "stalls and branch prediction",
+    "memory hierarchy",
+    "cache organization (direct-mapped and set-associative)",
+    "replacement and write policies",
+    "cache performance",
+    "virtual memory",
+    "page tables and TLBs",
+    "instruction-level parallelism",
+    "superscalar and out-of-order execution",
+    "data-level parallelism",
+    "vector",
+    "SIMD and GPU architectures",
+    "thread- level parallelism",
+    "multicore processors and cache coherence",
+    "buses and storage. Lab work using a hardware description language (Verilog/VHDL) or an architecture simulator"
+  ],
+  "vuCode": "CS401",
+  "vuTitle": "Computer Architecture & Assembly Language Programming",
+  "folder": "CS401_Computer_Architecture",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/full_handout.pdf",
+    "bytes": 1207911,
+    "pages": 202
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Introduction_to_Assembly_Language.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_01_Introduction_to_Assembly_Language.pdf",
+      "bytes": 258927,
+      "pages": 17,
+      "preview": "Introduction to Assembly"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Addressing_Modes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_02_Addressing_Modes.pdf",
+      "bytes": 243787,
+      "pages": 15,
+      "preview": "The first instruction of our first assembly language program was “mov ax,"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Branching.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_03_Branching.pdf",
+      "bytes": 218284,
+      "pages": 13,
+      "preview": "Conditional jump was introduced in the last chapter to loop for the"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Bit_Manipulations.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_04_Bit_Manipulations.pdf",
+      "bytes": 242994,
+      "pages": 13,
+      "preview": "With the important capability of decision making in our repertoire we move"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Subroutines.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_05_Subroutines.pdf",
+      "bytes": 224572,
+      "pages": 17,
+      "preview": "Till now we have accumulated the very basic tools of assembly language"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Display_Memory.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_06_Display_Memory.pdf",
+      "bytes": 221403,
+      "pages": 13,
+      "preview": "The debugger gives a very close vision of the processor. That is why every"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_String_Instructions.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_07_String_Instructions.pdf",
+      "bytes": 213473,
+      "pages": 13,
+      "preview": "Till now very simple instructions of the 8088 microprocessor have been"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Software_Interrupts.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_08_Software_Interrupts.pdf",
+      "bytes": 217097,
+      "pages": 11,
+      "preview": "Interrupts in reality are events that occurred outside the processor and the"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Real_Time_Interrupts_and_Hardware_Interfacing.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_09_Real_Time_Interrupts_and_Hardware_Interfacing.pdf",
+      "bytes": 252779,
+      "pages": 21,
+      "preview": "Real Time Interrupts and"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Debug_Interrupts.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_10_Debug_Interrupts.pdf",
+      "bytes": 179300,
+      "pages": 7,
+      "preview": "The use of the trap flag has been deferred till now. The three flags not used"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Multitasking.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_11_Multitasking.pdf",
+      "bytes": 176475,
+      "pages": 11,
+      "preview": "To experience the power of assembly language we introduce how to"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Video_Services.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_12_Video_Services.pdf",
+      "bytes": 174505,
+      "pages": 7,
+      "preview": "The Basic Input Output System (BIOS) provides services for video,"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Secondary_Storage.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_13_Secondary_Storage.pdf",
+      "bytes": 188771,
+      "pages": 17,
+      "preview": "A floppy disk is a circular plate with a fine coating of magnetic material"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Serial_Port_Programming.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_14_Serial_Port_Programming.pdf",
+      "bytes": 149025,
+      "pages": 5,
+      "preview": "Serial Port Programming"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Protected_Mode_Programming.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_15_Protected_Mode_Programming.pdf",
+      "bytes": 221357,
+      "pages": 13,
+      "preview": "Till now we have been discussing the 8088 architecture which was a 16bit"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Interfacing_with_High_Level_Languages.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_16_Interfacing_with_High_Level_Languages.pdf",
+      "bytes": 144443,
+      "pages": 5,
+      "preview": "Interfacing with High"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Comparison_with_Other_Processors.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/chapters/Chapter_17_Comparison_with_Other_Processors.pdf",
+      "bytes": 120601,
+      "pages": 4,
+      "preview": "Comparison with Other"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "SIMD_and_GPU_architectures",
+      "kind": "missing_topics",
+      "title": "SIMD and GPU Architectures",
+      "path": "/content/courses/CS02/notes/missing_topics/SIMD_and_GPU_architectures.md",
+      "sourceRef": "missing_topics/SIMD_and_GPU_architectures.md",
+      "bytes": 4766,
+      "priority": "high"
+    },
+    {
+      "slug": "buses_storage_and_hdl_lab_work",
+      "kind": "missing_topics",
+      "title": "Buses, Storage, and HDL Lab Work",
+      "path": "/content/courses/CS02/notes/missing_topics/buses_storage_and_hdl_lab_work.md",
+      "sourceRef": "missing_topics/buses_storage_and_hdl_lab_work.md",
+      "bytes": 5804,
+      "priority": "high"
+    },
+    {
+      "slug": "cache_organization_direct_mapped_and_set_associative",
+      "kind": "missing_topics",
+      "title": "Cache Organization: Direct-Mapped and Set-Associative",
+      "path": "/content/courses/CS02/notes/missing_topics/cache_organization_direct_mapped_and_set_associative.md",
+      "sourceRef": "missing_topics/cache_organization_direct_mapped_and_set_associative.md",
+      "bytes": 5018,
+      "priority": "high"
+    },
+    {
+      "slug": "cache_performance",
+      "kind": "missing_topics",
+      "title": "Cache Performance",
+      "path": "/content/courses/CS02/notes/missing_topics/cache_performance.md",
+      "sourceRef": "missing_topics/cache_performance.md",
+      "bytes": 5410,
+      "priority": "high"
+    },
+    {
+      "slug": "energy",
+      "kind": "missing_topics",
+      "title": "Energy and Power in Computer Architecture",
+      "path": "/content/courses/CS02/notes/missing_topics/energy.md",
+      "sourceRef": "missing_topics/energy.md",
+      "bytes": 4056,
+      "priority": "high"
+    },
+    {
+      "slug": "forwarding",
+      "kind": "missing_topics",
+      "title": "Forwarding (Bypassing)",
+      "path": "/content/courses/CS02/notes/missing_topics/forwarding.md",
+      "sourceRef": "missing_topics/forwarding.md",
+      "bytes": 4988,
+      "priority": "high"
+    },
+    {
+      "slug": "memory_hierarchy",
+      "kind": "missing_topics",
+      "title": "Memory Hierarchy",
+      "path": "/content/courses/CS02/notes/missing_topics/memory_hierarchy.md",
+      "sourceRef": "missing_topics/memory_hierarchy.md",
+      "bytes": 5294,
+      "priority": "high"
+    },
+    {
+      "slug": "multicore_processors_and_cache_coherence",
+      "kind": "missing_topics",
+      "title": "Multicore Processors and Cache Coherence",
+      "path": "/content/courses/CS02/notes/missing_topics/multicore_processors_and_cache_coherence.md",
+      "sourceRef": "missing_topics/multicore_processors_and_cache_coherence.md",
+      "bytes": 5070,
+      "priority": "high"
+    },
+    {
+      "slug": "page_tables_and_TLBs",
+      "kind": "missing_topics",
+      "title": "Page Tables and TLBs",
+      "path": "/content/courses/CS02/notes/missing_topics/page_tables_and_TLBs.md",
+      "sourceRef": "missing_topics/page_tables_and_TLBs.md",
+      "bytes": 5538,
+      "priority": "high"
+    },
+    {
+      "slug": "pipelining",
+      "kind": "missing_topics",
+      "title": "Pipelining",
+      "path": "/content/courses/CS02/notes/missing_topics/pipelining.md",
+      "sourceRef": "missing_topics/pipelining.md",
+      "bytes": 5044,
+      "priority": "high"
+    },
+    {
+      "slug": "replacement_and_write_policies",
+      "kind": "missing_topics",
+      "title": "Replacement and Write Policies",
+      "path": "/content/courses/CS02/notes/missing_topics/replacement_and_write_policies.md",
+      "sourceRef": "missing_topics/replacement_and_write_policies.md",
+      "bytes": 5144,
+      "priority": "high"
+    },
+    {
+      "slug": "single_cycle_and_multi_cycle_datapath_and_control",
+      "kind": "missing_topics",
+      "title": "Single-Cycle and Multi-Cycle Datapath and Control",
+      "path": "/content/courses/CS02/notes/missing_topics/single_cycle_and_multi_cycle_datapath_and_control.md",
+      "sourceRef": "missing_topics/single_cycle_and_multi_cycle_datapath_and_control.md",
+      "bytes": 5194,
+      "priority": "high"
+    },
+    {
+      "slug": "stalls_and_branch_prediction",
+      "kind": "missing_topics",
+      "title": "Stalls and Branch Prediction",
+      "path": "/content/courses/CS02/notes/missing_topics/stalls_and_branch_prediction.md",
+      "sourceRef": "missing_topics/stalls_and_branch_prediction.md",
+      "bytes": 5707,
+      "priority": "high"
+    },
+    {
+      "slug": "structural_hazards",
+      "kind": "missing_topics",
+      "title": "Structural Pipeline Hazards",
+      "path": "/content/courses/CS02/notes/missing_topics/structural_hazards.md",
+      "sourceRef": "missing_topics/structural_hazards.md",
+      "bytes": 5179,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS401 Computer Architecture & Assembly Language Programming — Official VU Lecture Playlists",
+      "path": "/content/courses/CS02/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 286,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_Current_Papers_2018_To_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_Current_Papers_2018_To_2020.pdf",
+      "bytes": 187125,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_CURRENT_PAPER.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_CURRENT_PAPER.pdf",
+      "bytes": 431661,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3771518,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 3756905,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3907455,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3811689,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 3826288,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4023966,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4009301,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4121329,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_5_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4106811,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1800545,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1241303,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_8_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_8_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3245172,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_MIDTERM_FILE_9_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_9_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4120259,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS401_Objective_and_Subjective_Midterm_Past_Papers.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_Objective_and_Subjective_Midterm_Past_Papers.pdf",
+      "bytes": 1336144,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS_401_MCQSSOLVED_PAPER.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS_401_MCQSSOLVED_PAPER.doc",
+      "bytes": 370688,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS_401_MID_TERM_SOLVED_PAPER.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS_401_MID_TERM_SOLVED_PAPER.doc",
+      "bytes": 79360,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS401_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/quizzes-mcqs/CS401_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "bytes": 4680085,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS401_QUIZ_SOLVED_BY_SONU_ILYAS_MUGHAL_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/quizzes-mcqs/CS401_QUIZ_SOLVED_BY_SONU_ILYAS_MUGHAL_1.pdf",
+      "bytes": 2475920,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS401_Quiz_1_2021_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/quizzes-mcqs/CS401_Quiz_1_2021_1.pdf",
+      "bytes": 1553428,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS401_Quiz_1_2021_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/quizzes-mcqs/CS401_Quiz_1_2021_2.pdf",
+      "bytes": 724944,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS401_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/quizzes-mcqs/CS401_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 471842,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS401_Quiz_File_for_Mid_Term_SP_2023_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/quizzes-mcqs/CS401_Quiz_File_for_Mid_Term_SP_2023_by_VU_Stars.pdf",
+      "bytes": 2914984,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs401_MID_solved_MCQS_2012.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/quizzes-mcqs/cs401_MID_solved_MCQS_2012.pdf",
+      "bytes": 1957288,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs401_grand_quiz_spring_2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/quizzes-mcqs/cs401_grand_quiz_spring_2021.pdf",
+      "bytes": 2944380,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs401_solved_quiz_no_2_reference_by_nimra_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/quizzes-mcqs/cs401_solved_quiz_no_2_reference_by_nimra_1.pdf",
+      "bytes": 135814,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs401_solved_quiz_reference_by_masroor.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/quizzes-mcqs/cs401_solved_quiz_reference_by_masroor.docx",
+      "bytes": 1281530,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS401_Highlighted_Notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/short-notes/CS401_Highlighted_Notes.pdf",
+      "bytes": 5534507,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS401_MIDTRMS_NOTES_BY_SONU.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/short-notes/CS401_MIDTRMS_NOTES_BY_SONU.pdf",
+      "bytes": 5416165,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS401_MID_TERM_SOLVED_SUBJECTIVE.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/short-notes/CS401_MID_TERM_SOLVED_SUBJECTIVE.pdf",
+      "bytes": 414897,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS401_Midterm_Solved_Subjectives_With_References_By_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/short-notes/CS401_Midterm_Solved_Subjectives_With_References_By_Moaaz.pdf",
+      "bytes": 187695,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS401_Midterm_Solved_Subjectives_With_References_By_Moaaz_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/short-notes/CS401_Midterm_Solved_Subjectives_With_References_By_Moaaz_2.pdf",
+      "bytes": 289662,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS401_SHORT_NOTES_BY_BHINDER.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/short-notes/CS401_SHORT_NOTES_BY_BHINDER.pdf",
+      "bytes": 19935620,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS401_Short_Notes_By.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/short-notes/CS401_Short_Notes_By.pdf",
+      "bytes": 91652,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS401_Short_Notes_Ch_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/short-notes/CS401_Short_Notes_Ch_1.pdf",
+      "bytes": 4121597,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS401_Short_Notes_Ch_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/short-notes/CS401_Short_Notes_Ch_2.pdf",
+      "bytes": 2141437,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS401_Short_Notes_vusolutionpoint_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/midterm/short-notes/CS401_Short_Notes_vusolutionpoint_com.pdf",
+      "bytes": 877432,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7433013,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_11_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_11_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4349555,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_12_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_12_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 5507860,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_13_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_13_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3008383,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI_1.pdf",
+      "bytes": 8287408,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8179910,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7271358,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 460316,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/past-papers/CS401_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8919306,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS401_Final_2020_Current_Paper_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/past-papers/CS401_Final_2020_Current_Paper_by_VU_Answer.pdf",
+      "bytes": 498049,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS401_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/quizzes-mcqs/CS401_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "bytes": 1701567,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS401_Final_term_MCQS_Solved_With_References_By_Moaaz_vustudy_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/quizzes-mcqs/CS401_Final_term_MCQS_Solved_With_References_By_Moaaz_vustudy_com.pdf",
+      "bytes": 261751,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS401_GRAND_QUIZ_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/quizzes-mcqs/CS401_GRAND_QUIZ_BY_JUNAID.pdf",
+      "bytes": 368446,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS401_QUIZ_4_SOLVE_BY_VU_SOLUTION_2023.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/quizzes-mcqs/CS401_QUIZ_4_SOLVE_BY_VU_SOLUTION_2023.pdf",
+      "bytes": 622533,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS401_Quiz_4_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/quizzes-mcqs/CS401_Quiz_4_By_Vu_Topper_RM.pdf",
+      "bytes": 830496,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS401_SOLVED_MCQs_FINAL_TERM_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/quizzes-mcqs/CS401_SOLVED_MCQs_FINAL_TERM_BY_JUNAID.pdf",
+      "bytes": 1459082,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS401_Solved_MCQs_Final_Term_By_JUNAID_File_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/quizzes-mcqs/CS401_Solved_MCQs_Final_Term_By_JUNAID_File_1.pdf",
+      "bytes": 1737855,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS401_Solved_MCQs_Final_Term_By_JUNAID_File_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/quizzes-mcqs/CS401_Solved_MCQs_Final_Term_By_JUNAID_File_2.pdf",
+      "bytes": 1183352,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS401_TODAY_Grand_Quiz_2021_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/quizzes-mcqs/CS401_TODAY_Grand_Quiz_2021_BY_JUNAID.pdf",
+      "bytes": 351847,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS401_lec_23_45_srch_quiz_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/quizzes-mcqs/CS401_lec_23_45_srch_quiz_1.pdf",
+      "bytes": 2529268,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS401_FINALTERM_SOLVED_SUBJECTIVE_WITH_REFERENCES_BY_MOAAZ.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/short-notes/CS401_FINALTERM_SOLVED_SUBJECTIVE_WITH_REFERENCES_BY_MOAAZ.pdf",
+      "bytes": 279364,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS401_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/short-notes/CS401_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "bytes": 1429092,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS401_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/short-notes/CS401_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "bytes": 6623647,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS401_Final_Term_Subjective_by_waqar_Siddhu_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/short-notes/CS401_Final_Term_Subjective_by_waqar_Siddhu_1.pdf",
+      "bytes": 4792519,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS401_Final_term_Subjectives_Solved_With_References_by_Moaaz_vustudy_com.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/short-notes/CS401_Final_term_Subjectives_Solved_With_References_by_Moaaz_vustudy_com.doc",
+      "bytes": 876032,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS401_MCQs_Short_Notes_Final_TERM_VUAnswer_com_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/short-notes/CS401_MCQs_Short_Notes_Final_TERM_VUAnswer_com_1.pdf",
+      "bytes": 1607305,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS401_Notes_By_ZAIN_RAJPOOT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/short-notes/CS401_Notes_By_ZAIN_RAJPOOT.pdf",
+      "bytes": 6426282,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS401_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/short-notes/CS401_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "bytes": 891587,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS401_Subjective_FinalTerm_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS401_Computer_Architecture/supplements/final-term/short-notes/CS401_Subjective_FinalTerm_By_Vu_Topper_RM.pdf",
+      "bytes": 140837,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 17,
+    "notes": 15,
+    "supplements": 67,
+    "mcqs": 650,
+    "mcqsWithAnswer": 237,
+    "chunks": 2305
+  }
+}

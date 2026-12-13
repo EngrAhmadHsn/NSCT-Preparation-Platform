@@ -1,0 +1,111 @@
+{
+  "courseId": "ISY03",
+  "nsctTitle": "Management Of Information Systems",
+  "programme": "BS Information Systems",
+  "section": "II",
+  "appendix": "H",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain the role of information systems in organizations"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Apply IS strategy and governance concepts to organizational cases"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Analyze IT investment and risk issues"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Discuss ethical, legal and security issues in IS management"
+    }
+  ],
+  "outline": "Information systems in organizations, IS strategy and alignment with business goals, IT governance, decision support and management information systems, data and knowledge management, IT investment and value, outsourcing and sourcing decisions, IS security and risk management, ethical and legal issues, managing IS projects and change.",
+  "outlineTopics": [
+    "Information systems in organizations",
+    "IS strategy and alignment with business goals",
+    "IT governance",
+    "decision support and management information systems",
+    "data and knowledge management",
+    "IT investment and value",
+    "outsourcing and sourcing decisions",
+    "IS security and risk management",
+    "ethical and legal issues",
+    "managing IS projects and change"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "ISY03_Management_Of_Information_Systems",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "decision_support_data_and_knowledge_management",
+      "kind": "missing_topics",
+      "title": "Decision Support, Data and Knowledge Management",
+      "path": "/content/courses/ISY03/notes/missing_topics/decision_support_data_and_knowledge_management.md",
+      "sourceRef": "missing_topics/decision_support_data_and_knowledge_management.md",
+      "bytes": 3216,
+      "priority": "high"
+    },
+    {
+      "slug": "information_systems_in_organizations",
+      "kind": "missing_topics",
+      "title": "Information Systems in Organizations",
+      "path": "/content/courses/ISY03/notes/missing_topics/information_systems_in_organizations.md",
+      "sourceRef": "missing_topics/information_systems_in_organizations.md",
+      "bytes": 3288,
+      "priority": "high"
+    },
+    {
+      "slug": "is_strategy_governance_and_investment",
+      "kind": "missing_topics",
+      "title": "IS Strategy, Governance and Investment",
+      "path": "/content/courses/ISY03/notes/missing_topics/is_strategy_governance_and_investment.md",
+      "sourceRef": "missing_topics/is_strategy_governance_and_investment.md",
+      "bytes": 3272,
+      "priority": "high"
+    },
+    {
+      "slug": "managing_is_projects_and_change",
+      "kind": "missing_topics",
+      "title": "Managing IS Projects and Change",
+      "path": "/content/courses/ISY03/notes/missing_topics/managing_is_projects_and_change.md",
+      "sourceRef": "missing_topics/managing_is_projects_and_change.md",
+      "bytes": 3386,
+      "priority": "high"
+    },
+    {
+      "slug": "sourcing_security_risk_ethics_and_law",
+      "kind": "missing_topics",
+      "title": "Sourcing, Security, Risk, Ethics and Law",
+      "path": "/content/courses/ISY03/notes/missing_topics/sourcing_security_risk_ethics_and_law.md",
+      "sourceRef": "missing_topics/sourcing_security_risk_ethics_and_law.md",
+      "bytes": 3724,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "ISY03 Management Of Information Systems — Official VU Lecture Playlists",
+      "path": "/content/courses/ISY03/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 177,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 6,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 38
+  }
+}

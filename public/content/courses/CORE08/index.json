@@ -1,0 +1,881 @@
+{
+  "courseId": "CORE08",
+  "nsctTitle": "Software Engineering",
+  "programme": "Computing Core",
+  "section": "I",
+  "appendix": "A",
+  "creditHours": "3(3-0)",
+  "prerequisites": "None",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Describe various software engineering processes and activates"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Apply the system modeling techniques to model a medium size software systems"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Apply software quality assurance and testing principles to medium size software systems"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Discuss key principles and common methods for software project management such as scheduling, size estimation, cost estimation and risk analysis"
+    }
+  ],
+  "outline": "Nature of Software, Overview of Software Engineering, Professional software development, Software engineering practice, Software process structure, Software process models, Agile software Development, Agile process models, Agile development techniques, Requirements engineering process, Functional and non-functional requirements, Context models, Interaction models, Structural models, behavioral models, model driven engineering, Architectural design, Design and implementation, UML diagrams, Design patterns, Software testing and quality assurance, Software evolution, Project management and project planning, configuration management, Software Process improvement",
+  "outlineTopics": [
+    "Nature of Software",
+    "Overview of Software Engineering",
+    "Professional software development",
+    "Software engineering practice",
+    "Software process structure",
+    "Software process models",
+    "Agile software Development",
+    "Agile process models",
+    "Agile development techniques",
+    "Requirements engineering process",
+    "Functional and non-functional requirements",
+    "Context models",
+    "Interaction models",
+    "Structural models",
+    "behavioral models",
+    "model driven engineering",
+    "Architectural design",
+    "Design and implementation",
+    "UML diagrams",
+    "Design patterns",
+    "Software testing and quality assurance",
+    "Software evolution",
+    "Project management and project planning",
+    "configuration management",
+    "Software Process improvement"
+  ],
+  "vuCode": "CS504",
+  "vuTitle": "Software Engineering – I",
+  "folder": "CS504_Software_Engineering",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/full_handout.pdf",
+    "bytes": 2292031,
+    "pages": 262
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lecture_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_01_Lecture_01.pdf",
+      "bytes": 370259,
+      "pages": 11,
+      "preview": "Introduction to Software Engineering"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Lecture_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_02_Lecture_02.pdf",
+      "bytes": 270638,
+      "pages": 6,
+      "preview": "Introduction to Software Development"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Lecture_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_03_Lecture_03.pdf",
+      "bytes": 293818,
+      "pages": 5,
+      "preview": "Requirement Engineering"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Lecture_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_04_Lecture_04.pdf",
+      "bytes": 317497,
+      "pages": 9,
+      "preview": "Requirement Engineering-2"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Lecture_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_05_Lecture_05.pdf",
+      "bytes": 395247,
+      "pages": 6,
+      "preview": "Relationship of Several components of Software"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Lecture_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_06_Lecture_06.pdf",
+      "bytes": 441912,
+      "pages": 8,
+      "preview": "Use Diagram for a Library System"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Lecture_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_07_Lecture_07.pdf",
+      "bytes": 290189,
+      "pages": 5,
+      "preview": "3.14 Source and sink analysis"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Lecture_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_08_Lecture_08.pdf",
+      "bytes": 359729,
+      "pages": 10,
+      "preview": "State Transition Diagrams"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Lecture_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_09_Lecture_09.pdf",
+      "bytes": 361897,
+      "pages": 10,
+      "preview": "4.3 Typical Processes"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Lecture_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_10_Lecture_10.pdf",
+      "bytes": 419244,
+      "pages": 8,
+      "preview": "Prototyping and GUI Design"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Lecture_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_11_Lecture_11.pdf",
+      "bytes": 175689,
+      "pages": 4,
+      "preview": "Recalling our discussion of software construction process, once the requirements of a"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Lecture_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_12_Lecture_12.pdf",
+      "bytes": 298387,
+      "pages": 12,
+      "preview": "6.3 Coupling and Cohesion"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Lecture_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_13_Lecture_13.pdf",
+      "bytes": 326780,
+      "pages": 7,
+      "preview": "Object Oriented Analysis and Design"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Lecture_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_14_Lecture_14.pdf",
+      "bytes": 320643,
+      "pages": 4,
+      "preview": "Object Oriented Analysis"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Lecture_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_15_Lecture_15.pdf",
+      "bytes": 182718,
+      "pages": 2,
+      "preview": "Many different notations are used for documenting the object oriented design. Most"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Lecture_16.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_16_Lecture_16.pdf",
+      "bytes": 208073,
+      "pages": 3,
+      "preview": "Derivation of the Object Model – The Coad Methodology"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Lecture_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_17_Lecture_17.pdf",
+      "bytes": 199734,
+      "pages": 3,
+      "preview": "A structure is a manner of organization which expresses a semantically strong"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Lecture_18.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_18_Lecture_18.pdf",
+      "bytes": 237401,
+      "pages": 4,
+      "preview": "6. What calculations can it do?"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_Lecture_19.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_19_Lecture_19.pdf",
+      "bytes": 281150,
+      "pages": 7,
+      "preview": " Tax Category (Descriptive things)"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Lecture_20.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_20_Lecture_20.pdf",
+      "bytes": 505358,
+      "pages": 10,
+      "preview": "Interaction Diagra9ms – depicting the dynamic behaviour of"
+    },
+    {
+      "n": 21,
+      "lecture": 22,
+      "file": "chapters/Chapter_21_Lecture_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_21_Lecture_22.pdf",
+      "bytes": 336663,
+      "pages": 8,
+      "preview": "Software and System Architecture"
+    },
+    {
+      "n": 22,
+      "lecture": 23,
+      "file": "chapters/Chapter_22_Lecture_23.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_22_Lecture_23.pdf",
+      "bytes": 420117,
+      "pages": 5,
+      "preview": "8.6 Architectural Views"
+    },
+    {
+      "n": 23,
+      "lecture": 24,
+      "file": "chapters/Chapter_23_Lecture_24.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_23_Lecture_24.pdf",
+      "bytes": 284305,
+      "pages": 5,
+      "preview": "Each style describes a system category that encompasses:"
+    },
+    {
+      "n": 24,
+      "lecture": 25,
+      "file": "chapters/Chapter_24_Lecture_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_24_Lecture_25.pdf",
+      "bytes": 373199,
+      "pages": 8,
+      "preview": "8.11 Representative Client/Server Configurations"
+    },
+    {
+      "n": 25,
+      "lecture": 26,
+      "file": "chapters/Chapter_25_Lecture_26.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_25_Lecture_26.pdf",
+      "bytes": 306991,
+      "pages": 4,
+      "preview": "Introduction to Design Patterns"
+    },
+    {
+      "n": 26,
+      "lecture": 27,
+      "file": "chapters/Chapter_26_Lecture_27.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_26_Lecture_27.pdf",
+      "bytes": 323501,
+      "pages": 7,
+      "preview": " Describe the patterns of communication between classes and objects"
+    },
+    {
+      "n": 27,
+      "lecture": 28,
+      "file": "chapters/Chapter_27_Lecture_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_27_Lecture_28.pdf",
+      "bytes": 310269,
+      "pages": 10,
+      "preview": "Good Programming Practices and Guidelines"
+    },
+    {
+      "n": 28,
+      "lecture": 299,
+      "file": "chapters/Chapter_28_Lecture_299.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_28_Lecture_299.pdf",
+      "bytes": 394914,
+      "pages": 8,
+      "preview": "10.4 File handling tips for Java and C++"
+    },
+    {
+      "n": 29,
+      "lecture": 309,
+      "file": "chapters/Chapter_29_Lecture_309.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_29_Lecture_309.pdf",
+      "bytes": 280414,
+      "pages": 9,
+      "preview": "10.6 Layout and Comments in Java and C++"
+    },
+    {
+      "n": 30,
+      "lecture": 329,
+      "file": "chapters/Chapter_30_Lecture_329.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_30_Lecture_329.pdf",
+      "bytes": 203572,
+      "pages": 7,
+      "preview": "10.9 Clarity through modularity"
+    },
+    {
+      "n": 31,
+      "lecture": 339,
+      "file": "chapters/Chapter_31_Lecture_339.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_31_Lecture_339.pdf",
+      "bytes": 200997,
+      "pages": 4,
+      "preview": "Common Coding mistakes"
+    },
+    {
+      "n": 32,
+      "lecture": 349,
+      "file": "chapters/Chapter_32_Lecture_349.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_32_Lecture_349.pdf",
+      "bytes": 277182,
+      "pages": 6,
+      "preview": "Many applications need to be ported on to many different platforms. As we have seen, it"
+    },
+    {
+      "n": 33,
+      "lecture": 359,
+      "file": "chapters/Chapter_33_Lecture_359.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_33_Lecture_359.pdf",
+      "bytes": 247064,
+      "pages": 9,
+      "preview": "10.14 Exception handling"
+    },
+    {
+      "n": 34,
+      "lecture": 369,
+      "file": "chapters/Chapter_34_Lecture_369.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_34_Lecture_369.pdf",
+      "bytes": 336219,
+      "pages": 4,
+      "preview": "Software Verification and Validation"
+    },
+    {
+      "n": 35,
+      "lecture": 379,
+      "file": "chapters/Chapter_35_Lecture_379.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/chapters/Chapter_35_Lecture_379.pdf",
+      "bytes": 515522,
+      "pages": 34,
+      "preview": "o To prove that a formula or hypothesis is incorrect you have to show only"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "auto_ptr_to_unique_ptr",
+      "kind": "updated_content",
+      "title": "`auto_ptr` Has Been Removed — Use `unique_ptr`",
+      "path": "/content/courses/CORE08/notes/updated_content/auto_ptr_to_unique_ptr.md",
+      "sourceRef": "updated_content/auto_ptr_to_unique_ptr.md",
+      "bytes": 4552,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS504 Software Engineering – I — Official VU Lecture Playlists",
+      "path": "/content/courses/CORE08/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 206,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS504_MIDTERM_CURRENT_PAPER_FALL_2021_SOLVED_BY_ADIL_ALVI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/past-papers/CS504_MIDTERM_CURRENT_PAPER_FALL_2021_SOLVED_BY_ADIL_ALVI.pdf",
+      "bytes": 488827,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS504_MIDTERM_CURRENT_PAPER_FALL_2021_SOLVED_B_ADIL_ALVI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/past-papers/CS504_MIDTERM_CURRENT_PAPER_FALL_2021_SOLVED_B_ADIL_ALVI.pdf",
+      "bytes": 479604,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS504_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/past-papers/CS504_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3854644,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS504_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/past-papers/CS504_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 3872604,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS504_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/past-papers/CS504_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3938273,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS504_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/past-papers/CS504_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 3956220,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS504_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/past-papers/CS504_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3966103,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS504_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/past-papers/CS504_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 3984062,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS504_MIDTERM_SOLVED_PAPER.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/past-papers/CS504_MIDTERM_SOLVED_PAPER.pdf",
+      "bytes": 138087,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/cs504_all_current_solved_papers.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/past-papers/cs504_all_current_solved_papers.pdf",
+      "bytes": 182059,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS504_GQ2020_SOLVED_BY_SONU_ILYAS.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/quizzes-mcqs/CS504_GQ2020_SOLVED_BY_SONU_ILYAS.pdf",
+      "bytes": 2445634,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS504_Grand_Quiz_Solved_2020_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/quizzes-mcqs/CS504_Grand_Quiz_Solved_2020_1.pdf",
+      "bytes": 6276315,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS504_Grand_Quiz_Solved_Spring_2021_by_Riz_Mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/quizzes-mcqs/CS504_Grand_Quiz_Solved_Spring_2021_by_Riz_Mughal.pdf",
+      "bytes": 929901,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS504_QUIZ_SOLVED_BY_SONU_ILYAS_MUGHAL_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/quizzes-mcqs/CS504_QUIZ_SOLVED_BY_SONU_ILYAS_MUGHAL_1.pdf",
+      "bytes": 3191798,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS504_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/quizzes-mcqs/CS504_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 807946,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS504_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/quizzes-mcqs/CS504_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 559001,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS504_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/quizzes-mcqs/CS504_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 768629,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS504_SOLVED_QUIZ_2_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/quizzes-mcqs/CS504_SOLVED_QUIZ_2_By_JUNAID.pdf",
+      "bytes": 894610,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS504_Solved_Grand_Quiz_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/quizzes-mcqs/CS504_Solved_Grand_Quiz_2020.pdf",
+      "bytes": 157364,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS504_Solved_Quiz_No_2_with_Reference_1.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/quizzes-mcqs/CS504_Solved_Quiz_No_2_with_Reference_1.doc",
+      "bytes": 64512,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS504_MIDTERM_SOLVED_SUBJECTIVE_WITH_REFERENCE_BY_SONU.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/short-notes/CS504_MIDTERM_SOLVED_SUBJECTIVE_WITH_REFERENCE_BY_SONU.pdf",
+      "bytes": 2050472,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS504_MIDTERM_SOLVED_SUBJECTIVE_WITH_REFRENCES_BY_MOAAZ.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/short-notes/CS504_MIDTERM_SOLVED_SUBJECTIVE_WITH_REFRENCES_BY_MOAAZ.pdf",
+      "bytes": 372023,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS504_Mid_Term_Subjective_Waqar_by_VUNET.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/short-notes/CS504_Mid_Term_Subjective_Waqar_by_VUNET.pdf",
+      "bytes": 1434835,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS504_Midterm_Subjective_Papers_By_Waqar_Sidhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/short-notes/CS504_Midterm_Subjective_Papers_By_Waqar_Sidhu.pdf",
+      "bytes": 1340492,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS504_Midterm_Subjectives_by_Waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/short-notes/CS504_Midterm_Subjectives_by_Waqar_Siddhu.pdf",
+      "bytes": 1422819,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS504_Subjective_Lecture_1_to_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/short-notes/CS504_Subjective_Lecture_1_to_22.pdf",
+      "bytes": 594974,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS504_Subjective_by_Moaaz_Mid_Term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/short-notes/CS504_Subjective_by_Moaaz_Mid_Term.pdf",
+      "bytes": 384909,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/Cs504_Midterm_Subjective.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/midterm/short-notes/Cs504_Midterm_Subjective.pdf",
+      "bytes": 1264277,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS504_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/past-papers/CS504_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 12548919,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS504_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/past-papers/CS504_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1966853,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS504_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/past-papers/CS504_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1317429,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS504_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/past-papers/CS504_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2710341,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS504_Finalterm_Solved_Papers_MAGA_file_all_paperz_are_in_1_file.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/past-papers/CS504_Finalterm_Solved_Papers_MAGA_file_all_paperz_are_in_1_file.doc",
+      "bytes": 436224,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/cs504_final_terms.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/past-papers/cs504_final_terms.docx",
+      "bytes": 19877,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS504MIDTERMSOLVEDMCQSWITHREFERENCESBYMOAAZ.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/quizzes-mcqs/CS504MIDTERMSOLVEDMCQSWITHREFERENCESBYMOAAZ.pdf",
+      "bytes": 325937,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS504_12july2023_final_quizes_by_SANA_SHEIKH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/quizzes-mcqs/CS504_12july2023_final_quizes_by_SANA_SHEIKH.pdf",
+      "bytes": 637993,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS504_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/quizzes-mcqs/CS504_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 1118496,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS504_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/quizzes-mcqs/CS504_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 861986,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS504_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/quizzes-mcqs/CS504_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "bytes": 1959538,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS504_Final_term_MCQS_Solved_With_References_By_Moaaz_vustudy_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/quizzes-mcqs/CS504_Final_term_MCQS_Solved_With_References_By_Moaaz_vustudy_com.pdf",
+      "bytes": 310405,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS504_Grand_Quiz_Dec2020_MCS_of_Virtuallians.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/quizzes-mcqs/CS504_Grand_Quiz_Dec2020_MCS_of_Virtuallians.pdf",
+      "bytes": 538622,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS504_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/quizzes-mcqs/CS504_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "bytes": 1907342,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS504_Solved_MCQs_Final_Term_By_JUNAID_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/quizzes-mcqs/CS504_Solved_MCQs_Final_Term_By_JUNAID_1.pdf",
+      "bytes": 2054235,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS504_grand_quiz_By_Arsal_Shani_and_Aina_Malik_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/quizzes-mcqs/CS504_grand_quiz_By_Arsal_Shani_and_Aina_Malik_1.pdf",
+      "bytes": 784953,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS504_FINALTERM_SUBJECTIVE_SOLVED_WITH_REFERENCES_BY_MOAAZ.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/short-notes/CS504_FINALTERM_SUBJECTIVE_SOLVED_WITH_REFERENCES_BY_MOAAZ.pdf",
+      "bytes": 304077,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS504_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/short-notes/CS504_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "bytes": 1499629,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS504_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/short-notes/CS504_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "bytes": 4776057,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS504_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/short-notes/CS504_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "bytes": 1346232,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS504_Short_Notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/short-notes/CS504_Short_Notes.pdf",
+      "bytes": 452602,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS504_Short_Notes_Final_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/short-notes/CS504_Short_Notes_Final_VUAnswer_com.pdf",
+      "bytes": 696524,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS504_final_term_short_notes_19_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/short-notes/CS504_final_term_short_notes_19_45.pdf",
+      "bytes": 3929550,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS504_final_term_short_notes_23_to_45_1_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS504_Software_Engineering/supplements/final-term/short-notes/CS504_final_term_short_notes_23_to_45_1_1.pdf",
+      "bytes": 1252528,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 35,
+    "notes": 2,
+    "supplements": 52,
+    "mcqs": 1039,
+    "mcqsWithAnswer": 543,
+    "chunks": 1529
+  }
+}

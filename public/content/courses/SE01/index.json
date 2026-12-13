@@ -1,0 +1,104 @@
+{
+  "courseId": "SE01",
+  "nsctTitle": "Software Construction & Development",
+  "programme": "BS Software Engineering",
+  "section": "II",
+  "appendix": "F",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Apply coding standards and best practices when constructing software"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Use version control and build tools in a team environment"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Apply debugging, unit testing and refactoring techniques"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Develop a working application using a modern framework"
+    }
+  ],
+  "outline": "Software construction fundamentals, coding standards and defensive programming, code review, version control and branching strategies, build automation and continuous integration, debugging, unit testing and test-driven development, refactoring, API and framework use, configuration management, deployment basics, working in agile teams.",
+  "outlineTopics": [
+    "Software construction fundamentals",
+    "coding standards and defensive programming",
+    "code review",
+    "version control and branching strategies",
+    "build automation and continuous integration",
+    "debugging",
+    "unit testing and test-driven development",
+    "refactoring",
+    "API and framework use",
+    "configuration management",
+    "deployment basics",
+    "working in agile teams"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "SE01_Software_Construction_Development",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "api_use_deployment_and_agile_teams",
+      "kind": "missing_topics",
+      "title": "API Use, Deployment Basics and Agile Teams",
+      "path": "/content/courses/SE01/notes/missing_topics/api_use_deployment_and_agile_teams.md",
+      "sourceRef": "missing_topics/api_use_deployment_and_agile_teams.md",
+      "bytes": 6071,
+      "priority": "high"
+    },
+    {
+      "slug": "construction_fundamentals_and_defensive_coding",
+      "kind": "missing_topics",
+      "title": "Construction Fundamentals and Defensive Coding",
+      "path": "/content/courses/SE01/notes/missing_topics/construction_fundamentals_and_defensive_coding.md",
+      "sourceRef": "missing_topics/construction_fundamentals_and_defensive_coding.md",
+      "bytes": 4667,
+      "priority": "high"
+    },
+    {
+      "slug": "testing_and_refactoring",
+      "kind": "missing_topics",
+      "title": "Testing and Refactoring",
+      "path": "/content/courses/SE01/notes/missing_topics/testing_and_refactoring.md",
+      "sourceRef": "missing_topics/testing_and_refactoring.md",
+      "bytes": 5229,
+      "priority": "high"
+    },
+    {
+      "slug": "version_control_build_and_ci",
+      "kind": "missing_topics",
+      "title": "Version Control, Build Automation and CI",
+      "path": "/content/courses/SE01/notes/missing_topics/version_control_build_and_ci.md",
+      "sourceRef": "missing_topics/version_control_build_and_ci.md",
+      "bytes": 5442,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "SE01 Software Construction Development — Official VU Lecture Playlists",
+      "path": "/content/courses/SE01/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 176,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 5,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 45
+  }
+}

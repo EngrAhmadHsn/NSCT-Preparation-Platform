@@ -1,0 +1,490 @@
+{
+  "courseId": "SE03",
+  "nsctTitle": "Software Requirement Engineering",
+  "programme": "BS Software Engineering",
+  "section": "II",
+  "appendix": "F",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain the requirements engineering process and its challenges"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Elicit and analyze requirements using appropriate techniques"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Specify and model requirements using use cases, user stories and UML"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Validate and manage changing requirements"
+    }
+  ],
+  "outline": "Requirements engineering process, stakeholders and elicitation techniques (interviews, workshops, observation, prototyping), functional and non-functional requirements, requirements analysis and negotiation, use cases and user stories, requirements modeling with UML, writing an SRS, requirements validation and verification, traceability and requirements change management, requirements in agile projects.",
+  "outlineTopics": [
+    "Requirements engineering process",
+    "stakeholders and elicitation techniques (interviews",
+    "workshops",
+    "observation",
+    "prototyping)",
+    "functional and non-functional requirements",
+    "requirements analysis and negotiation",
+    "use cases and user stories",
+    "requirements modeling with UML",
+    "writing an SRS",
+    "requirements validation and verification",
+    "traceability and requirements change management",
+    "requirements in agile projects"
+  ],
+  "vuCode": "CS708",
+  "vuTitle": "Software Requirement Engineering",
+  "folder": "CS708_Software_Requirement_Engineering",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/full_handout.pdf",
+    "bytes": 4971999,
+    "pages": 242
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lecture_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_01_Lecture_01.pdf",
+      "bytes": 1094530,
+      "pages": 4,
+      "preview": "• Requirements form the basis for all software products"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Lecture_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_02_Lecture_02.pdf",
+      "bytes": 1010439,
+      "pages": 4,
+      "preview": "Non-Functional Requirements"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Lecture_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_03_Lecture_03.pdf",
+      "bytes": 983331,
+      "pages": 4,
+      "preview": "Non-Functional Requirements Discussion"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Lecture_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_04_Lecture_04.pdf",
+      "bytes": 978404,
+      "pages": 3,
+      "preview": "Another View of Requirements"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Lecture_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_05_Lecture_05.pdf",
+      "bytes": 1037300,
+      "pages": 5,
+      "preview": "• A process is an organized set of activities, which transforms inputs to outputs"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Lecture_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_06_Lecture_06.pdf",
+      "bytes": 1120187,
+      "pages": 6,
+      "preview": "Requirements Engineering Process"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Lecture_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_07_Lecture_07.pdf",
+      "bytes": 1135142,
+      "pages": 6,
+      "preview": "• Actors and stakeholders in the requirements engineering process"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Lecture_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_08_Lecture_08.pdf",
+      "bytes": 1074615,
+      "pages": 5,
+      "preview": "• Some aspects of the requirements engineering process deal with social and cultural issues"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Lecture_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_09_Lecture_09.pdf",
+      "bytes": 995317,
+      "pages": 4,
+      "preview": "Requirements Engineering Process"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Lecture_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_10_Lecture_10.pdf",
+      "bytes": 1020430,
+      "pages": 5,
+      "preview": "Components of Requirements Elicitation"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Lecture_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_11_Lecture_11.pdf",
+      "bytes": 1015286,
+      "pages": 6,
+      "preview": "Specific Elicitation Techniques"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Lecture_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_12_Lecture_12.pdf",
+      "bytes": 1014544,
+      "pages": 4,
+      "preview": "Requirements Analysis and Negotiation"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Lecture_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_13_Lecture_13.pdf",
+      "bytes": 995927,
+      "pages": 4,
+      "preview": "Requirements Interactions"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Lecture_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_14_Lecture_14.pdf",
+      "bytes": 992318,
+      "pages": 3,
+      "preview": "Requirements Error/Defect: A deficiency in the requirements quality that can hamper"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Lecture_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_15_Lecture_15.pdf",
+      "bytes": 1210014,
+      "pages": 5,
+      "preview": "• Inspections, by all accounts, do a better job of error removal than any competing"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Lecture_16.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_16_Lecture_16.pdf",
+      "bytes": 1015929,
+      "pages": 4,
+      "preview": "Validation Objectives"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Lecture_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_17_Lecture_17.pdf",
+      "bytes": 1230146,
+      "pages": 6,
+      "preview": "Understandability: Can readers of the document understand what the requirements mean?"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Lecture_18.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_18_Lecture_18.pdf",
+      "bytes": 982807,
+      "pages": 4,
+      "preview": "Requirements Management"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_Lecture_19.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_19_Lecture_19.pdf",
+      "bytes": 1016907,
+      "pages": 6,
+      "preview": "Requirements Identification"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Lecture_20.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_20_Lecture_20.pdf",
+      "bytes": 1004920,
+      "pages": 4,
+      "preview": "Requirements Traceability"
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Lecture_21.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_21_Lecture_21.pdf",
+      "bytes": 1087108,
+      "pages": 4,
+      "preview": "Prototyping: It is the technique of constructing a partial implementation of a system so that"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_Lecture_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_22_Lecture_22.pdf",
+      "bytes": 972824,
+      "pages": 2,
+      "preview": "Lecture 22 is review of lectures 01-21"
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_Lecture_23.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_23_Lecture_23.pdf",
+      "bytes": 983837,
+      "pages": 4,
+      "preview": "Writing Requirements"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_Lecture_24.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_24_Lecture_24.pdf",
+      "bytes": 983200,
+      "pages": 4,
+      "preview": "Requirements Document"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_Lecture_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_25_Lecture_25.pdf",
+      "bytes": 1001029,
+      "pages": 5,
+      "preview": "Specifying Requirements"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Lecture_26.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_26_Lecture_26.pdf",
+      "bytes": 1026551,
+      "pages": 5,
+      "preview": "• No system exists in isolation. Every interesting system interacts with human or"
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_Lecture_27.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_27_Lecture_27.pdf",
+      "bytes": 1066205,
+      "pages": 6,
+      "preview": "Documenting Use Cases"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Lecture_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_28_Lecture_28.pdf",
+      "bytes": 1070988,
+      "pages": 7,
+      "preview": "A Well-Structured Use Case"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_Lecture_29.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_29_Lecture_29.pdf",
+      "bytes": 985346,
+      "pages": 5,
+      "preview": "• Modeling is a central part of all activities that lead up to the development good software"
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Lecture_30.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_30_Lecture_30.pdf",
+      "bytes": 1066853,
+      "pages": 6,
+      "preview": "Object-Oriented Modeling Methods"
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Lecture_31.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_31_Lecture_31.pdf",
+      "bytes": 984973,
+      "pages": 5,
+      "preview": "Steps in Object-Oriented Analysis"
+    },
+    {
+      "n": 32,
+      "lecture": 32,
+      "file": "chapters/Chapter_32_Lecture_32.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_32_Lecture_32.pdf",
+      "bytes": 1142158,
+      "pages": 6,
+      "preview": "Entity Classes in Banking System"
+    },
+    {
+      "n": 33,
+      "lecture": 33,
+      "file": "chapters/Chapter_33_Lecture_33.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_33_Lecture_33.pdf",
+      "bytes": 1061587,
+      "pages": 7,
+      "preview": "Conceptual Static Model for Problem Domain: Physical Classes"
+    },
+    {
+      "n": 34,
+      "lecture": 34,
+      "file": "chapters/Chapter_34_Lecture_34.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_34_Lecture_34.pdf",
+      "bytes": 1157850,
+      "pages": 6,
+      "preview": "• Object-oriented modeling"
+    },
+    {
+      "n": 35,
+      "lecture": 35,
+      "file": "chapters/Chapter_35_Lecture_35.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_35_Lecture_35.pdf",
+      "bytes": 1261443,
+      "pages": 6,
+      "preview": "Function-oriented Modeling Techniques"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_Lecture_36.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_36_Lecture_36.pdf",
+      "bytes": 1184768,
+      "pages": 5,
+      "preview": "Structured Analysis and Design Technique (SADT)"
+    },
+    {
+      "n": 37,
+      "lecture": 37,
+      "file": "chapters/Chapter_37_Lecture_37.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_37_Lecture_37.pdf",
+      "bytes": 1085728,
+      "pages": 6,
+      "preview": "• Temporal relationships are difficult to understand"
+    },
+    {
+      "n": 38,
+      "lecture": 38,
+      "file": "chapters/Chapter_38_Lecture_38.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_38_Lecture_38.pdf",
+      "bytes": 1261370,
+      "pages": 8,
+      "preview": "• There are two ways to model dynamic behavior"
+    },
+    {
+      "n": 39,
+      "lecture": 39,
+      "file": "chapters/Chapter_39_Lecture_39.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_39_Lecture_39.pdf",
+      "bytes": 1523382,
+      "pages": 7,
+      "preview": "Interaction Diagrams"
+    },
+    {
+      "n": 40,
+      "lecture": 40,
+      "file": "chapters/Chapter_40_Lecture_40.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_40_Lecture_40.pdf",
+      "bytes": 2232748,
+      "pages": 22,
+      "preview": "Requirements Document"
+    },
+    {
+      "n": 41,
+      "lecture": 41,
+      "file": "chapters/Chapter_41_Lecture_41.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_41_Lecture_41.pdf",
+      "bytes": 990354,
+      "pages": 6,
+      "preview": "• Agile methods are a family of software development processes"
+    },
+    {
+      "n": 42,
+      "lecture": 42,
+      "file": "chapters/Chapter_42_Lecture_42.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_42_Lecture_42.pdf",
+      "bytes": 984309,
+      "pages": 4,
+      "preview": "• Internet is a network of networks"
+    },
+    {
+      "n": 43,
+      "lecture": 43,
+      "file": "chapters/Chapter_43_Lecture_43.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_43_Lecture_43.pdf",
+      "bytes": 986888,
+      "pages": 5,
+      "preview": "The interest in software product lines emerged from the field of software reuse when"
+    },
+    {
+      "n": 44,
+      "lecture": 44,
+      "file": "chapters/Chapter_44_Lecture_44.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_44_Lecture_44.pdf",
+      "bytes": 1084388,
+      "pages": 7,
+      "preview": "The Decision Making Process"
+    },
+    {
+      "n": 45,
+      "lecture": 45,
+      "file": "chapters/Chapter_45_Lecture_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS708_Software_Requirement_Engineering/chapters/Chapter_45_Lecture_45.pdf",
+      "bytes": 972750,
+      "pages": 2,
+      "preview": "Lecture 45 is review of lectures 23-44"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "workshops",
+      "kind": "missing_topics",
+      "title": "Requirements Workshops and Joint Application Development",
+      "path": "/content/courses/SE03/notes/missing_topics/workshops.md",
+      "sourceRef": "missing_topics/workshops.md",
+      "bytes": 3603,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS708 Software Requirement Engineering — Official VU Lecture Playlists",
+      "path": "/content/courses/SE03/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 225,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 45,
+    "notes": 2,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 441
+  }
+}

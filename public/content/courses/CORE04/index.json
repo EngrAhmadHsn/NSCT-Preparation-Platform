@@ -1,0 +1,1143 @@
+{
+  "courseId": "CORE04",
+  "nsctTitle": "Data Structures",
+  "programme": "Computing Core",
+  "section": "I",
+  "appendix": "A",
+  "creditHours": "4(3-3)",
+  "prerequisites": "Programming Fundamentals",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Implement various data structures and their algorithms and apply them in implementing simple applications"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Analyze simple algorithms and determine their complexities."
+    },
+    {
+      "id": "CLO-3",
+      "text": "Apply the knowledge of data structure to other application domains."
+    },
+    {
+      "id": "CLO-4",
+      "text": "Design new data structures and algorithms to solve problems."
+    }
+  ],
+  "outline": "Abstract data types, complexity analysis, Big Oh notation, Stacks (linked lists and array implementations), Recursion and analyzing recursive algorithms, divide and conquer algorithms, Sorting algorithms (selection, insertion, merge, quick, bubble, heap, shell, radix, bucket), queue, dequeuer, priority queues (linked and array implementations of queues), linked list & its various types, sorted linked list, searching an unsorted array, binary search for sorted arrays, hashing and indexing, open addressing and chaining, trees and tree traversals, binary search trees, heaps, M-way tress, balanced trees, graphs, breadth-first and depth-first traversal, topological order, shortest path, adjacency matrix and adjacency list implementations, memory management and garbage collection.",
+  "outlineTopics": [
+    "Abstract data types",
+    "complexity analysis",
+    "Big Oh notation",
+    "Stacks (linked lists and array implementations)",
+    "Recursion and analyzing recursive algorithms",
+    "divide and conquer algorithms",
+    "Sorting algorithms (selection",
+    "insertion",
+    "merge",
+    "quick",
+    "bubble",
+    "heap",
+    "shell",
+    "radix",
+    "bucket)",
+    "queue",
+    "dequeuer",
+    "priority queues (linked and array implementations of queues)",
+    "linked list & its various types",
+    "sorted linked list",
+    "searching an unsorted array",
+    "binary search for sorted arrays",
+    "hashing and indexing",
+    "open addressing and chaining",
+    "trees and tree traversals",
+    "binary search trees",
+    "heaps",
+    "M-way tress",
+    "balanced trees",
+    "graphs",
+    "breadth-first and depth-first traversal",
+    "topological order",
+    "shortest path",
+    "adjacency matrix and adjacency list implementations",
+    "memory management and garbage collection"
+  ],
+  "vuCode": "CS301",
+  "vuTitle": "Data Structures",
+  "folder": "CS301_Data_Structures",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/full_handout.pdf",
+    "bytes": 3649290,
+    "pages": 548
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lecture_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_01_Lecture_01.pdf",
+      "bytes": 232216,
+      "pages": 10,
+      "preview": "Data Structures Chapter. 3"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Lecture_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_02_Lecture_02.pdf",
+      "bytes": 221584,
+      "pages": 9,
+      "preview": "Data Structures and Algorithm Analysis in C++ Chapter. 3"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Lecture_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_03_Lecture_03.pdf",
+      "bytes": 235020,
+      "pages": 13,
+      "preview": "Data Structures Chapter. 3"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Lecture_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_04_Lecture_04.pdf",
+      "bytes": 263243,
+      "pages": 15,
+      "preview": "Data Structures Chapter. 3"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Lecture_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_05_Lecture_05.pdf",
+      "bytes": 217011,
+      "pages": 11,
+      "preview": "Data Structures Chapter. 3"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Lecture_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_06_Lecture_06.pdf",
+      "bytes": 215516,
+      "pages": 8,
+      "preview": "Data Structures Chapter. 3"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Lecture_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_07_Lecture_07.pdf",
+      "bytes": 216046,
+      "pages": 9,
+      "preview": "Data Structures Chapter. 3"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Lecture_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_08_Lecture_08.pdf",
+      "bytes": 250060,
+      "pages": 12,
+      "preview": "Data Structures Chapter. 3"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Lecture_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_09_Lecture_09.pdf",
+      "bytes": 235805,
+      "pages": 12,
+      "preview": "Data Structures Chapter. 3"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Lecture_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_10_Lecture_10.pdf",
+      "bytes": 224936,
+      "pages": 13,
+      "preview": "Data Structures and Algorithm Analysis in C++ Chapter. 3,"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Lecture_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_11_Lecture_11.pdf",
+      "bytes": 260872,
+      "pages": 19,
+      "preview": "Data Structures Chapter. 4"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Lecture_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_12_Lecture_12.pdf",
+      "bytes": 235198,
+      "pages": 13,
+      "preview": "Data Structures Chapter 4"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Lecture_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_13_Lecture_13.pdf",
+      "bytes": 228827,
+      "pages": 12,
+      "preview": "Data Structures Chapter. 4"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Lecture_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_14_Lecture_14.pdf",
+      "bytes": 237020,
+      "pages": 13,
+      "preview": "Data Structures Chapter. 4"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Lecture_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_15_Lecture_15.pdf",
+      "bytes": 319678,
+      "pages": 13,
+      "preview": "Data Structures Chapter. 4"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Lecture_16.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_16_Lecture_16.pdf",
+      "bytes": 254032,
+      "pages": 20,
+      "preview": "Data Structures Chapter. 4"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Lecture_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_17_Lecture_17.pdf",
+      "bytes": 242880,
+      "pages": 15,
+      "preview": "Data Structures and Algorithm Analysis in C++"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Lecture_18.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_18_Lecture_18.pdf",
+      "bytes": 216685,
+      "pages": 9,
+      "preview": "Data Structures Chapter. 4"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_Lecture_19.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_19_Lecture_19.pdf",
+      "bytes": 230482,
+      "pages": 10,
+      "preview": "Data Structures Chapter. 4"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Lecture_20.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_20_Lecture_20.pdf",
+      "bytes": 235410,
+      "pages": 12,
+      "preview": "Data Structures and Algorithm Analysis in C++ Chapter. 4"
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Lecture_21.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_21_Lecture_21.pdf",
+      "bytes": 282510,
+      "pages": 10,
+      "preview": "Data Structures Chapter. 4"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_Lecture_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_22_Lecture_22.pdf",
+      "bytes": 257202,
+      "pages": 18,
+      "preview": "Data Structures and Algorithm Analysis in C++ Chapter. 4"
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_Lecture_23.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_23_Lecture_23.pdf",
+      "bytes": 249514,
+      "pages": 17,
+      "preview": "Data Structures Chapter. 4"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_Lecture_24.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_24_Lecture_24.pdf",
+      "bytes": 274365,
+      "pages": 12,
+      "preview": "Data Structures Chapter. 4"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_Lecture_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_25_Lecture_25.pdf",
+      "bytes": 240313,
+      "pages": 13,
+      "preview": "Data Structures and Algorithm Analysis in C++ Chapter. 4, 10"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Lecture_26.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_26_Lecture_26.pdf",
+      "bytes": 243451,
+      "pages": 12,
+      "preview": "Reading Material Chapter. 4"
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_Lecture_27.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_27_Lecture_27.pdf",
+      "bytes": 387057,
+      "pages": 15,
+      "preview": "Data Structures and Algorithm Analysis in C++ Chapter. 4"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Lecture_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_28_Lecture_28.pdf",
+      "bytes": 333480,
+      "pages": 13,
+      "preview": "Data Structures Chapter. 6"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_Lecture_29.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_29_Lecture_29.pdf",
+      "bytes": 340130,
+      "pages": 16,
+      "preview": "Data Structures Chapter. 6"
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Lecture_30.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_30_Lecture_30.pdf",
+      "bytes": 453232,
+      "pages": 13,
+      "preview": "Data Structures Chapter. 6"
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Lecture_31.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_31_Lecture_31.pdf",
+      "bytes": 256368,
+      "pages": 11,
+      "preview": "Data Structures Chapter. 6"
+    },
+    {
+      "n": 32,
+      "lecture": 32,
+      "file": "chapters/Chapter_32_Lecture_32.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_32_Lecture_32.pdf",
+      "bytes": 249982,
+      "pages": 10,
+      "preview": "Data Structures Chapter. 6"
+    },
+    {
+      "n": 33,
+      "lecture": 33,
+      "file": "chapters/Chapter_33_Lecture_33.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_33_Lecture_33.pdf",
+      "bytes": 352529,
+      "pages": 8,
+      "preview": "Data Structures Chapter. 6, 8"
+    },
+    {
+      "n": 34,
+      "lecture": 34,
+      "file": "chapters/Chapter_34_Lecture_34.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_34_Lecture_34.pdf",
+      "bytes": 251313,
+      "pages": 8,
+      "preview": "Data Structures Chapter. 8"
+    },
+    {
+      "n": 35,
+      "lecture": 35,
+      "file": "chapters/Chapter_35_Lecture_35.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_35_Lecture_35.pdf",
+      "bytes": 229529,
+      "pages": 12,
+      "preview": "Reading Material Chapter. 8"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_Lecture_36.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_36_Lecture_36.pdf",
+      "bytes": 454648,
+      "pages": 13,
+      "preview": "Data Structures Chapter. 8"
+    },
+    {
+      "n": 37,
+      "lecture": 37,
+      "file": "chapters/Chapter_37_Lecture_37.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_37_Lecture_37.pdf",
+      "bytes": 244135,
+      "pages": 9,
+      "preview": "Data Structures Chapter. 8"
+    },
+    {
+      "n": 38,
+      "lecture": 38,
+      "file": "chapters/Chapter_38_Lecture_38.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_38_Lecture_38.pdf",
+      "bytes": 216654,
+      "pages": 7,
+      "preview": "• Table and Dictionaries"
+    },
+    {
+      "n": 39,
+      "lecture": 39,
+      "file": "chapters/Chapter_39_Lecture_39.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_39_Lecture_39.pdf",
+      "bytes": 236588,
+      "pages": 12,
+      "preview": "Reading Material Chapter. 10"
+    },
+    {
+      "n": 40,
+      "lecture": 40,
+      "file": "chapters/Chapter_40_Lecture_40.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_40_Lecture_40.pdf",
+      "bytes": 242443,
+      "pages": 9,
+      "preview": "Reading Material Chapter. 10"
+    },
+    {
+      "n": 41,
+      "lecture": 41,
+      "file": "chapters/Chapter_41_Lecture_41.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_41_Lecture_41.pdf",
+      "bytes": 230608,
+      "pages": 11,
+      "preview": "Data Structures and Algorithm Analysis in C++ Chapter. 10"
+    },
+    {
+      "n": 42,
+      "lecture": 42,
+      "file": "chapters/Chapter_42_Lecture_42.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_42_Lecture_42.pdf",
+      "bytes": 228282,
+      "pages": 10,
+      "preview": "Reading Material Chapter. 5"
+    },
+    {
+      "n": 43,
+      "lecture": 43,
+      "file": "chapters/Chapter_43_Lecture_43.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_43_Lecture_43.pdf",
+      "bytes": 205722,
+      "pages": 7,
+      "preview": "Data Structures Chapter. 5, 7"
+    },
+    {
+      "n": 44,
+      "lecture": 44,
+      "file": "chapters/Chapter_44_Lecture_44.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_44_Lecture_44.pdf",
+      "bytes": 231223,
+      "pages": 12,
+      "preview": "Data Structures Chapter. 7"
+    },
+    {
+      "n": 45,
+      "lecture": 45,
+      "file": "chapters/Chapter_45_Lecture_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/chapters/Chapter_45_Lecture_45.pdf",
+      "bytes": 270549,
+      "pages": 22,
+      "preview": "Reading Material Chapter. 7"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "Adjacency_matrix_and_adjacency_list_implementations",
+      "kind": "missing_topics",
+      "title": "Adjacency Matrix and Adjacency List Implementations",
+      "path": "/content/courses/CORE04/notes/missing_topics/Adjacency_matrix_and_adjacency_list_implementations.md",
+      "sourceRef": "missing_topics/Adjacency_matrix_and_adjacency_list_implementations.md",
+      "bytes": 5076,
+      "priority": "high"
+    },
+    {
+      "slug": "Bucket_sort",
+      "kind": "missing_topics",
+      "title": "Bucket Sort",
+      "path": "/content/courses/CORE04/notes/missing_topics/Bucket_sort.md",
+      "sourceRef": "missing_topics/Bucket_sort.md",
+      "bytes": 4728,
+      "priority": "high"
+    },
+    {
+      "slug": "Deque",
+      "kind": "missing_topics",
+      "title": "Deque (Double-Ended Queue)",
+      "path": "/content/courses/CORE04/notes/missing_topics/Deque.md",
+      "sourceRef": "missing_topics/Deque.md",
+      "bytes": 4311,
+      "priority": "high"
+    },
+    {
+      "slug": "M_way_search_trees",
+      "kind": "missing_topics",
+      "title": "M-Way Search Trees",
+      "path": "/content/courses/CORE04/notes/missing_topics/M_way_search_trees.md",
+      "sourceRef": "missing_topics/M_way_search_trees.md",
+      "bytes": 4250,
+      "priority": "high"
+    },
+    {
+      "slug": "Memory_management_and_garbage_collection",
+      "kind": "missing_topics",
+      "title": "Memory Management and Garbage Collection",
+      "path": "/content/courses/CORE04/notes/missing_topics/Memory_management_and_garbage_collection.md",
+      "sourceRef": "missing_topics/Memory_management_and_garbage_collection.md",
+      "bytes": 5354,
+      "priority": "high"
+    },
+    {
+      "slug": "Radix_sort",
+      "kind": "missing_topics",
+      "title": "Radix Sort",
+      "path": "/content/courses/CORE04/notes/missing_topics/Radix_sort.md",
+      "sourceRef": "missing_topics/Radix_sort.md",
+      "bytes": 5382,
+      "priority": "high"
+    },
+    {
+      "slug": "Recursion_and_analyzing_recursive_algorithms",
+      "kind": "missing_topics",
+      "title": "Recursion and Analyzing Recursive Algorithms",
+      "path": "/content/courses/CORE04/notes/missing_topics/Recursion_and_analyzing_recursive_algorithms.md",
+      "sourceRef": "missing_topics/Recursion_and_analyzing_recursive_algorithms.md",
+      "bytes": 5645,
+      "priority": "high"
+    },
+    {
+      "slug": "Shell_sort",
+      "kind": "missing_topics",
+      "title": "Shell Sort",
+      "path": "/content/courses/CORE04/notes/missing_topics/Shell_sort.md",
+      "sourceRef": "missing_topics/Shell_sort.md",
+      "bytes": 4500,
+      "priority": "high"
+    },
+    {
+      "slug": "Topological_order",
+      "kind": "missing_topics",
+      "title": "Topological Order",
+      "path": "/content/courses/CORE04/notes/missing_topics/Topological_order.md",
+      "sourceRef": "missing_topics/Topological_order.md",
+      "bytes": 5136,
+      "priority": "high"
+    },
+    {
+      "slug": "iostream_h",
+      "kind": "updated_content",
+      "title": "The Pre-Standard `<iostream.h>` Header",
+      "path": "/content/courses/CORE04/notes/updated_content/iostream_h.md",
+      "sourceRef": "updated_content/iostream_h.md",
+      "bytes": 4181,
+      "priority": "high"
+    },
+    {
+      "slug": "legacy_idioms",
+      "kind": "legacy_idioms",
+      "title": "Legacy C++ Idioms in the CS301 Handout",
+      "path": "/content/courses/CORE04/notes/legacy_idioms/legacy_idioms.md",
+      "sourceRef": "legacy_idioms.md",
+      "bytes": 3693,
+      "priority": "normal"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS301 Data Structures — Official VU Lecture Playlists",
+      "path": "/content/courses/CORE04/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 190,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS301_CURRENT_PAPERS_FALL_2021_SOLVED_BY_ADIL_ALVI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_CURRENT_PAPERS_FALL_2021_SOLVED_BY_ADIL_ALVI.pdf",
+      "bytes": 161363,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS301_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4042441,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS301_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 4055790,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS301_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4064320,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS301_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI_1.pdf",
+      "bytes": 4049676,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS301_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 3913609,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS301_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 3928223,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS301_Midterm_Paper_2_by_Waqar_Solved_by_Hadi.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_Midterm_Paper_2_by_Waqar_Solved_by_Hadi.pdf",
+      "bytes": 2673910,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS301_Midterm_Paper_3_by_Waqar_Solved.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_Midterm_Paper_3_by_Waqar_Solved.pdf",
+      "bytes": 2516978,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS301_Midterm_Solved_Paper_by_Waqar.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_Midterm_Solved_Paper_by_Waqar.pdf",
+      "bytes": 2561187,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS301_Midterm_Solved_Quiz_1_Fall_2012.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/quizzes-mcqs/CS301_Midterm_Solved_Quiz_1_Fall_2012.pdf",
+      "bytes": 153686,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS301_Midterm_Solved_Quiz_2_Fall_2014.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/quizzes-mcqs/CS301_Midterm_Solved_Quiz_2_Fall_2014.pdf",
+      "bytes": 416649,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS301_solved_grand_quiz_spring_2021_by_Riz_Mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/quizzes-mcqs/CS301_solved_grand_quiz_spring_2021_by_Riz_Mughal.pdf",
+      "bytes": 896333,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs301_midterm_solved_greand_quiz_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/quizzes-mcqs/cs301_midterm_solved_greand_quiz_2020.pdf",
+      "bytes": 2281393,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs301_midterm_solved_greand_quiz_2020_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/quizzes-mcqs/cs301_midterm_solved_greand_quiz_2020_2.pdf",
+      "bytes": 3791851,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs301_midterm_solved_quiz_1_2_fall_2012.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/quizzes-mcqs/cs301_midterm_solved_quiz_1_2_fall_2012.doc",
+      "bytes": 1099264,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs301_midterm_solved_quiz_1_2_fall_2012.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/quizzes-mcqs/cs301_midterm_solved_quiz_1_2_fall_2012.pdf",
+      "bytes": 867315,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs301_midterm_solved_quiz_1_2_fall_2015.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/quizzes-mcqs/cs301_midterm_solved_quiz_1_2_fall_2015.docx",
+      "bytes": 2209359,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs301_midterm_solved_quiz_2_fall_2019.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/quizzes-mcqs/cs301_midterm_solved_quiz_2_fall_2019.doc",
+      "bytes": 244224,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs301_midterm_solved_quiz_2_fall_2019.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/quizzes-mcqs/cs301_midterm_solved_quiz_2_fall_2019.pdf",
+      "bytes": 140635,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS301_MIDTERM_SUBJECTIVE_SOLVED_WITH_REFRENCES_BY_EDUCATIONGATOR.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/short-notes/CS301_MIDTERM_SUBJECTIVE_SOLVED_WITH_REFRENCES_BY_EDUCATIONGATOR.docx",
+      "bytes": 2463364,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS301_MIDTERM_SUBJECTIVE_SOLVED_WITH_REFRENCES_BY_EDUCATIONGATOR.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/short-notes/CS301_MIDTERM_SUBJECTIVE_SOLVED_WITH_REFRENCES_BY_EDUCATIONGATOR.pdf",
+      "bytes": 1479681,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS301_MIDTERM_SUBJECTIVE_SOLVED_WITH_REFRENCES_BY_MOAAZ_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/short-notes/CS301_MIDTERM_SUBJECTIVE_SOLVED_WITH_REFRENCES_BY_MOAAZ_1.pdf",
+      "bytes": 250376,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS301_MIDTERM_SUBJECTIVE_SOLVED_dn.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/short-notes/CS301_MIDTERM_SUBJECTIVE_SOLVED_dn.pdf",
+      "bytes": 250376,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS301_Midterm_Solved_Subjective_with_Reference_by_Ashfaq.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/short-notes/CS301_Midterm_Solved_Subjective_with_Reference_by_Ashfaq.pdf",
+      "bytes": 416412,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS301_Midterm_Solved_Subjective_with_Reference_by_Student.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/short-notes/CS301_Midterm_Solved_Subjective_with_Reference_by_Student.pdf",
+      "bytes": 77663,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS301_Short_Notes_for_Midterm_Exams_2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/short-notes/CS301_Short_Notes_for_Midterm_Exams_2021.pdf",
+      "bytes": 1257793,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS301_Short_Notes_for_Midterm_Exams_2021_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/short-notes/CS301_Short_Notes_for_Midterm_Exams_2021_1.pdf",
+      "bytes": 324546,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/cs301_midterm_solved_subjective_with_reference_by_ashfaq_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/short-notes/cs301_midterm_solved_subjective_with_reference_by_ashfaq_2.pdf",
+      "bytes": 1060549,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/cs301_midterm_solved_subjective_with_reference_by_student_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/midterm/short-notes/cs301_midterm_solved_subjective_with_reference_by_student_2.pdf",
+      "bytes": 469138,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8241418,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI_1.pdf",
+      "bytes": 7759116,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7551278,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7770652,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7670106,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 449929,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/past-papers/CS301_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 4436561,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS301_FinalMegaSolvedPapers.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/past-papers/CS301_FinalMegaSolvedPapers.pdf",
+      "bytes": 1953171,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS301_Final_2020_Current_Paper_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/past-papers/CS301_Final_2020_Current_Paper_by_VU_Answer.pdf",
+      "bytes": 369005,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS_301_CURRENT_PAPER_DATE_13FEB_2012_BY_MASOOM_FAIRY.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/past-papers/CS_301_CURRENT_PAPER_DATE_13FEB_2012_BY_MASOOM_FAIRY.pdf",
+      "bytes": 174835,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS301_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/quizzes-mcqs/CS301_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 1731981,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS301_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/quizzes-mcqs/CS301_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 1304131,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS301_Final_term_MCQS_Solved_With_References_By_Moaaz_vustudy_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/quizzes-mcqs/CS301_Final_term_MCQS_Solved_With_References_By_Moaaz_vustudy_com.pdf",
+      "bytes": 375605,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS301_QUIZ_4_SOLVE_BY_VU_SOLUTION_2023.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/quizzes-mcqs/CS301_QUIZ_4_SOLVE_BY_VU_SOLUTION_2023.pdf",
+      "bytes": 638464,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS301_QUIZ_SOLVED_BY_SONU_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/quizzes-mcqs/CS301_QUIZ_SOLVED_BY_SONU_MUGHAL.pdf",
+      "bytes": 2745738,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS301_Quiz_No_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/quizzes-mcqs/CS301_Quiz_No_3.pdf",
+      "bytes": 1335281,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS301_Quiz_No_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/quizzes-mcqs/CS301_Quiz_No_4.pdf",
+      "bytes": 1327069,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS301_Quiz_solved_by_riz_mughal_quiz_master.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/quizzes-mcqs/CS301_Quiz_solved_by_riz_mughal_quiz_master.pdf",
+      "bytes": 2871527,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS_301_Quiz_4_Spring_2023_By_Pin2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/quizzes-mcqs/CS_301_Quiz_4_Spring_2023_By_Pin2.pdf",
+      "bytes": 4073126,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/cs301_final_term_mcqs_solved_with_references_by_moaaz_vustudy_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/quizzes-mcqs/cs301_final_term_mcqs_solved_with_references_by_moaaz_vustudy_1.pdf",
+      "bytes": 431399,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS301_FinalTerm_Solved_Subjectives_By_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/short-notes/CS301_FinalTerm_Solved_Subjectives_By_Moaaz.pdf",
+      "bytes": 512474,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS301_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/short-notes/CS301_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "bytes": 2010789,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS301_Final_Term_Solved_Subjectives_With_References_By_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/short-notes/CS301_Final_Term_Solved_Subjectives_With_References_By_Moaaz.pdf",
+      "bytes": 563952,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS301_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/short-notes/CS301_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "bytes": 6226615,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS301_Finalterm_Subjective_2013_solved.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/short-notes/CS301_Finalterm_Subjective_2013_solved.pdf",
+      "bytes": 263199,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS301_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/short-notes/CS301_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID.pdf",
+      "bytes": 1800234,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS301_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_0.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/short-notes/CS301_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_0.pdf",
+      "bytes": 1740434,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS301_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/short-notes/CS301_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_2.pdf",
+      "bytes": 1381924,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS301_Solved_Subjective_Papers_By_Moaaz_For_Final_Term_By_Dilawar_Notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/short-notes/CS301_Solved_Subjective_Papers_By_Moaaz_For_Final_Term_By_Dilawar_Notes.pdf",
+      "bytes": 625067,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/cs301_final_term_subjectives_solved_with_references_by_moaaz_vustudy_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS301_Data_Structures/supplements/final-term/short-notes/cs301_final_term_subjectives_solved_with_references_by_moaaz_vustudy_1.pdf",
+      "bytes": 470899,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 45,
+    "notes": 12,
+    "supplements": 60,
+    "mcqs": 156,
+    "mcqsWithAnswer": 78,
+    "chunks": 2604
+  }
+}

@@ -1,0 +1,1035 @@
+{
+  "courseId": "CORE02",
+  "nsctTitle": "Object Oriented Programming",
+  "programme": "Computing Core",
+  "section": "I",
+  "appendix": "A",
+  "creditHours": "4(3-3)",
+  "prerequisites": "Programming Fundamentals",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Understand principles of object oriented paradigm."
+    },
+    {
+      "id": "CLO-2",
+      "text": "Identify the objects & their relationships to build object oriented solution"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Model a solution for a given problem using object oriented principles"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Examine an object oriented solution"
+    }
+  ],
+  "outline": "Introduction to object oriented design, history and advantages of object oriented design, introduction to object oriented programming concepts, classes, objects, data encapsulation, constructors, destructors, access modifiers, const vs non-const functions, static data members & functions, function overloading, operator overloading, identification of classes and their relationships, composition, aggregation, inheritance, multiple inheritance, polymorphism, abstract classes and interfaces, generic programming concepts, function & class templates, standard template library, object streams, data and object serialization using object streams, exception handling.",
+  "outlineTopics": [
+    "Introduction to object oriented design",
+    "history and advantages of object oriented design",
+    "introduction to object oriented programming concepts",
+    "classes",
+    "objects",
+    "data encapsulation",
+    "constructors",
+    "destructors",
+    "access modifiers",
+    "const vs non-const functions",
+    "static data members & functions",
+    "function overloading",
+    "operator overloading",
+    "identification of classes and their relationships",
+    "composition",
+    "aggregation",
+    "inheritance",
+    "multiple inheritance",
+    "polymorphism",
+    "abstract classes and interfaces",
+    "generic programming concepts",
+    "function & class templates",
+    "standard template library",
+    "object streams",
+    "data and object serialization using object streams",
+    "exception handling"
+  ],
+  "vuCode": "CS304",
+  "vuTitle": "Object Oriented Programming",
+  "folder": "CS304_Object_Oriented_Programming",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/full_handout.pdf",
+    "bytes": 3104949,
+    "pages": 387
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lecture_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_01_Lecture_01.pdf",
+      "bytes": 1317657,
+      "pages": 8,
+      "preview": "Objective of this course is to make students familiar with the concepts of"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Lecture_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_02_Lecture_02.pdf",
+      "bytes": 1095831,
+      "pages": 7,
+      "preview": "1. Information Hiding"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Lecture_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_03_Lecture_03.pdf",
+      "bytes": 1204088,
+      "pages": 9,
+      "preview": "• Major benefits of inheritance (Reuse)"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Lecture_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_04_Lecture_04.pdf",
+      "bytes": 1144848,
+      "pages": 12,
+      "preview": "• Sub typing (extension)"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Lecture_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_05_Lecture_05.pdf",
+      "bytes": 1192138,
+      "pages": 16,
+      "preview": "Multiple Inheritance"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Lecture_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_06_Lecture_06.pdf",
+      "bytes": 1164423,
+      "pages": 11,
+      "preview": "06.1.Class Compatibility"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Lecture_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_07_Lecture_07.pdf",
+      "bytes": 1173271,
+      "pages": 7,
+      "preview": "The basic concept “Object” of Object Orientation (thinking in terms of objects) is"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Lecture_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_08_Lecture_08.pdf",
+      "bytes": 1154779,
+      "pages": 13,
+      "preview": "08.1.Member Functions"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Lecture_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_09_Lecture_09.pdf",
+      "bytes": 1163348,
+      "pages": 15,
+      "preview": "Copy constructors are used when:"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Lecture_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_10_Lecture_10.pdf",
+      "bytes": 1152771,
+      "pages": 7,
+      "preview": "10.1.Uses of this Pointer"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Lecture_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_11_Lecture_11.pdf",
+      "bytes": 1108437,
+      "pages": 8,
+      "preview": "11.1.Usage example of Constant member functions"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Lecture_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_12_Lecture_12.pdf",
+      "bytes": 1067273,
+      "pages": 7,
+      "preview": "“A variable that is part of a class, yet is not part of an object of that class, is called"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Lecture_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_13_Lecture_13.pdf",
+      "bytes": 1040223,
+      "pages": 5,
+      "preview": "13.1.Pointer to Objects"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Lecture_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_14_Lecture_14.pdf",
+      "bytes": 1089773,
+      "pages": 9,
+      "preview": "Consider the following implementation of the student class we discussed in previous"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Lecture_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_15_Lecture_15.pdf",
+      "bytes": 1083971,
+      "pages": 11,
+      "preview": "We saw composition in last lecture, its Conceptual notation is given below,"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Lecture_16.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_16_Lecture_16.pdf",
+      "bytes": 1093511,
+      "pages": 8,
+      "preview": "16.1.Operator overloading"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Lecture_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_17_Lecture_17.pdf",
+      "bytes": 1080306,
+      "pages": 7,
+      "preview": "Binary operators (cont.)"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Lecture_18.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_18_Lecture_18.pdf",
+      "bytes": 1104320,
+      "pages": 4,
+      "preview": "18.1.Self assignment problem:"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_Lecture_19.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_19_Lecture_19.pdf",
+      "bytes": 1056045,
+      "pages": 6,
+      "preview": "Overloading stream insertion extraction operators"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Lecture_20.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_20_Lecture_20.pdf",
+      "bytes": 1081187,
+      "pages": 6,
+      "preview": "Modified String Class:"
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Lecture_21.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_21_Lecture_21.pdf",
+      "bytes": 1073462,
+      "pages": 8,
+      "preview": "21.1.Behavior of ++ and -- for pre-defined types:"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_Lecture_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_22_Lecture_22.pdf",
+      "bytes": 1162400,
+      "pages": 9,
+      "preview": "22.1.Practical implementation of Inheritance in c++"
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_Lecture_23.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_23_Lecture_23.pdf",
+      "bytes": 1112146,
+      "pages": 9,
+      "preview": "• Protected Access Specifier in Inheritance"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_Lecture_24.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_24_Lecture_24.pdf",
+      "bytes": 1224279,
+      "pages": 17,
+      "preview": "Protected Access Specifier"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_Lecture_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_25_Lecture_25.pdf",
+      "bytes": 1046709,
+      "pages": 7,
+      "preview": "Overriding Member Functions of Base Class in Derived Class (Function"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Lecture_26.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_26_Lecture_26.pdf",
+      "bytes": 1067138,
+      "pages": 6,
+      "preview": "26.1.Base Initialization"
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_Lecture_27.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_27_Lecture_27.pdf",
+      "bytes": 1069072,
+      "pages": 8,
+      "preview": "Previous Lecture Review:"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Lecture_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_28_Lecture_28.pdf",
+      "bytes": 1109458,
+      "pages": 9,
+      "preview": "28.1.Virtual Functions"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_Lecture_29.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_29_Lecture_29.pdf",
+      "bytes": 1127325,
+      "pages": 12,
+      "preview": "Previous Lecture Review:"
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Lecture_30.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_30_Lecture_30.pdf",
+      "bytes": 1134868,
+      "pages": 8,
+      "preview": "30.1.Polymorphism – Case Study: A Simple Payroll Application"
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Lecture_31.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_31_Lecture_31.pdf",
+      "bytes": 1067295,
+      "pages": 9,
+      "preview": "31.1.Multiple Inheritance"
+    },
+    {
+      "n": 32,
+      "lecture": 32,
+      "file": "chapters/Chapter_32_Lecture_32.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_32_Lecture_32.pdf",
+      "bytes": 1077754,
+      "pages": 7,
+      "preview": "Following function prints an array of integer elements:"
+    },
+    {
+      "n": 33,
+      "lecture": 33,
+      "file": "chapters/Chapter_33_Lecture_33.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_33_Lecture_33.pdf",
+      "bytes": 1077897,
+      "pages": 7,
+      "preview": "• Templates are generic abstractions"
+    },
+    {
+      "n": 34,
+      "lecture": 34,
+      "file": "chapters/Chapter_34_Lecture_34.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_34_Lecture_34.pdf",
+      "bytes": 1071764,
+      "pages": 7,
+      "preview": "Generic Algorithms - A Case Study"
+    },
+    {
+      "n": 35,
+      "lecture": 35,
+      "file": "chapters/Chapter_35_Lecture_35.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_35_Lecture_35.pdf",
+      "bytes": 1049186,
+      "pages": 7,
+      "preview": "35.1.Member Templates:"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_Lecture_36.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_36_Lecture_36.pdf",
+      "bytes": 1062060,
+      "pages": 7,
+      "preview": "We saw in previous lecture that how we can implement our programming problems"
+    },
+    {
+      "n": 37,
+      "lecture": 37,
+      "file": "chapters/Chapter_37_Lecture_37.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_37_Lecture_37.pdf",
+      "bytes": 1128398,
+      "pages": 8,
+      "preview": "Now default value will be used if we will not pass any value for array size,"
+    },
+    {
+      "n": 38,
+      "lecture": 38,
+      "file": "chapters/Chapter_38_Lecture_38.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_38_Lecture_38.pdf",
+      "bytes": 1027873,
+      "pages": 8,
+      "preview": "38.1.Templates and Friends"
+    },
+    {
+      "n": 39,
+      "lecture": 39,
+      "file": "chapters/Chapter_39_Lecture_39.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_39_Lecture_39.pdf",
+      "bytes": 1057772,
+      "pages": 7,
+      "preview": "39.1.Templates & Static Members"
+    },
+    {
+      "n": 40,
+      "lecture": 40,
+      "file": "chapters/Chapter_40_Lecture_40.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_40_Lecture_40.pdf",
+      "bytes": 1101861,
+      "pages": 8,
+      "preview": "In previous lecture we studied that we can apply Generic Algorithms on any"
+    },
+    {
+      "n": 41,
+      "lecture": 41,
+      "file": "chapters/Chapter_41_Lecture_41.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_41_Lecture_41.pdf",
+      "bytes": 1084380,
+      "pages": 9,
+      "preview": "41.1.Standard Template Library:"
+    },
+    {
+      "n": 42,
+      "lecture": 42,
+      "file": "chapters/Chapter_42_Lecture_42.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_42_Lecture_42.pdf",
+      "bytes": 1119037,
+      "pages": 10,
+      "preview": "We have studied about Iterators before; they are used to traverse Containers"
+    },
+    {
+      "n": 43,
+      "lecture": 43,
+      "file": "chapters/Chapter_43_Lecture_43.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_43_Lecture_43.pdf",
+      "bytes": 1091619,
+      "pages": 8,
+      "preview": "Techniques for Error Handling:"
+    },
+    {
+      "n": 44,
+      "lecture": 44,
+      "file": "chapters/Chapter_44_Lecture_44.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_44_Lecture_44.pdf",
+      "bytes": 1057977,
+      "pages": 8,
+      "preview": "Previous Lecture Example of Exception Handling:"
+    },
+    {
+      "n": 45,
+      "lecture": 45,
+      "file": "chapters/Chapter_45_Lecture_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/chapters/Chapter_45_Lecture_45.pdf",
+      "bytes": 1075259,
+      "pages": 8,
+      "preview": "45.1.Resource Management"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "data_and_object_serialization_using_object_streams",
+      "kind": "missing_topics",
+      "title": "Data and Object Serialization Using Object Streams",
+      "path": "/content/courses/CORE02/notes/missing_topics/data_and_object_serialization_using_object_streams.md",
+      "sourceRef": "missing_topics/data_and_object_serialization_using_object_streams.md",
+      "bytes": 5940,
+      "priority": "high"
+    },
+    {
+      "slug": "object_streams",
+      "kind": "missing_topics",
+      "title": "Object Streams (C++ Stream Class Hierarchy and File Streams)",
+      "path": "/content/courses/CORE02/notes/missing_topics/object_streams.md",
+      "sourceRef": "missing_topics/object_streams.md",
+      "bytes": 5541,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS304 Object Oriented Programming — Official VU Lecture Playlists",
+      "path": "/content/courses/CORE02/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 214,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS304_CURRENT_PAPERS_FALL_2021_SOLVED_BY_ADIL_ALVI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/past-papers/CS304_CURRENT_PAPERS_FALL_2021_SOLVED_BY_ADIL_ALVI.pdf",
+      "bytes": 184814,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS304_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/past-papers/CS304_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 2394578,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS304_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/past-papers/CS304_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 2408602,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS304_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/past-papers/CS304_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1927114,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS304_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/past-papers/CS304_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1655842,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS304_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/past-papers/CS304_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1792879,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS304_Object_Oriented_Programming_Solved_MID_Term_Paper_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/past-papers/CS304_Object_Oriented_Programming_Solved_MID_Term_Paper_02.pdf",
+      "bytes": 214808,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS304_Objective_and_Subjective_Midterm_Past_Papers.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/past-papers/CS304_Objective_and_Subjective_Midterm_Past_Papers.pdf",
+      "bytes": 1336140,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/Cs304_Midterm_current_paper_2023.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/past-papers/Cs304_Midterm_current_paper_2023.pdf",
+      "bytes": 351904,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS304_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/quizzes-mcqs/CS304_GQ2020_SOLVED_BY_SONU_ILYAS_MUGHAL.pdf",
+      "bytes": 14443297,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS304_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughall.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/quizzes-mcqs/CS304_Grand_Quiz_Spring_2021_Solved_by_Riz_Mughall.pdf",
+      "bytes": 942762,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS304_Mid_Term_Quiz_No_1_2_100_Correct_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/quizzes-mcqs/CS304_Mid_Term_Quiz_No_1_2_100_Correct_By_LGWT.pdf",
+      "bytes": 1594678,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS304_QUIZ_1_SOLVED_2021_by_aa_Alon_musk_a_aEaE.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/quizzes-mcqs/CS304_QUIZ_1_SOLVED_2021_by_aa_Alon_musk_a_aEaE.pdf",
+      "bytes": 1711676,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS304_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/quizzes-mcqs/CS304_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 1745404,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS304_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/quizzes-mcqs/CS304_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 568085,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS304_Quiz_2025_12_30.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/quizzes-mcqs/CS304_Quiz_2025_12_30.pdf",
+      "bytes": 15698,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS304_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/quizzes-mcqs/CS304_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 1501552,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS304_Solved_Grand_Quiz_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/quizzes-mcqs/CS304_Solved_Grand_Quiz_2020.pdf",
+      "bytes": 156107,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/Cs304_Quiz_solved_by_riz_mughalquiz_master_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/quizzes-mcqs/Cs304_Quiz_solved_by_riz_mughalquiz_master_1.pdf",
+      "bytes": 2102053,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS304_IMP_Short_Notes_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/short-notes/CS304_IMP_Short_Notes_VUAnswer_com.pdf",
+      "bytes": 1695050,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS304_MIDTERM_SHORT_NOTES_By_Syed_Abdul_Ahad_1.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/short-notes/CS304_MIDTERM_SHORT_NOTES_By_Syed_Abdul_Ahad_1.docx",
+      "bytes": 44245,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS304_MIDTERM_SUBJECTIVE_SOLVED_WITH_REFERENCES_BY_MOAAZ_IRFAN.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/short-notes/CS304_MIDTERM_SUBJECTIVE_SOLVED_WITH_REFERENCES_BY_MOAAZ_IRFAN.pdf",
+      "bytes": 297435,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS304_MIDTERM_subjectives_solved_with_references_by_EducationGator.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/short-notes/CS304_MIDTERM_subjectives_solved_with_references_by_EducationGator.docx",
+      "bytes": 3812401,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS304_MIDTERM_subjectives_solved_with_references_by_EducationGator.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/short-notes/CS304_MIDTERM_subjectives_solved_with_references_by_EducationGator.pdf",
+      "bytes": 1670574,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS304_MIDTERM_subjectives_solved_with_references_by_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/short-notes/CS304_MIDTERM_subjectives_solved_with_references_by_Moaaz.pdf",
+      "bytes": 309192,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS304_MID_subjectives_solvedwithreferencesbyMoaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/short-notes/CS304_MID_subjectives_solvedwithreferencesbyMoaaz.pdf",
+      "bytes": 297459,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS304_Mid_term_notes_1_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/short-notes/CS304_Mid_term_notes_1_22.pdf",
+      "bytes": 3427809,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS304_mid_term_notes.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/short-notes/CS304_mid_term_notes.pdf",
+      "bytes": 583077,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/cs304_midterm_short_notes_by_syed_abdul_ahad.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/midterm/short-notes/cs304_midterm_short_notes_by_syed_abdul_ahad.pdf",
+      "bytes": 737044,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8623883,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 7929596,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8287330,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8318375,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_5_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 9133633,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_6_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 9192410,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_7_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 8218272,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_8_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/past-papers/CS304_FINAL_TERM_FILE_8_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 512335,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS304_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/past-papers/CS304_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_1.pdf",
+      "bytes": 2527289,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS304_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/past-papers/CS304_Orignal_Solved_Final_Term_Papers_Made_By_Waqar_Siddhu_2.pdf",
+      "bytes": 2575560,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS304_17july2023_final_quizes_bySANA_SHEIKH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/quizzes-mcqs/CS304_17july2023_final_quizes_bySANA_SHEIKH.pdf",
+      "bytes": 590008,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS304_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/quizzes-mcqs/CS304_Final_Quiz_3_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 2175388,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS304_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/quizzes-mcqs/CS304_Final_Quiz_4_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 1957543,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS304_Final_Quiz_By_Pin2_pdf.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/quizzes-mcqs/CS304_Final_Quiz_By_Pin2_pdf.pdf",
+      "bytes": 979312,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS304_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/quizzes-mcqs/CS304_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "bytes": 2020676,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS304_Final_term_MCQS_Solved_With_References_By_Moaaz_vustudy_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/quizzes-mcqs/CS304_Final_term_MCQS_Solved_With_References_By_Moaaz_vustudy_com.pdf",
+      "bytes": 433177,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS304_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/quizzes-mcqs/CS304_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "bytes": 2276412,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS_304_Solved_Mcq_s_Final_Term_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/quizzes-mcqs/CS_304_Solved_Mcq_s_Final_Term_By_Vu_Topper_RM.pdf",
+      "bytes": 1961556,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Quiz_CS304_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/quizzes-mcqs/Quiz_CS304_3.pdf",
+      "bytes": 846027,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Quiz_CS304_4.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/quizzes-mcqs/Quiz_CS304_4.pdf",
+      "bytes": 877698,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS304FinalTermSolved_Subjective_byVirtualians.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/short-notes/CS304FinalTermSolved_Subjective_byVirtualians.pdf",
+      "bytes": 251976,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS304FinalTerm_ShortNotes_VUAnswer_com_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/short-notes/CS304FinalTerm_ShortNotes_VUAnswer_com_1.pdf",
+      "bytes": 847228,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS304_FINALTERM_SOLVED_SUBJECTIVE_WITH_REFERENCES_BY_MOAAZ.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/short-notes/CS304_FINALTERM_SOLVED_SUBJECTIVE_WITH_REFERENCES_BY_MOAAZ.pdf",
+      "bytes": 245130,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS304_FINAL_TERM_SUBJECTIVE_SOLVED.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/short-notes/CS304_FINAL_TERM_SUBJECTIVE_SOLVED.pdf",
+      "bytes": 1775320,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS304_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/short-notes/CS304_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "bytes": 1147643,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS304_Final_term_Short_notes_By_Qalb_e_Momin.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/short-notes/CS304_Final_term_Short_notes_By_Qalb_e_Momin.pdf",
+      "bytes": 18368541,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS304_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/short-notes/CS304_SOLVED_SUBJECTIVE_FINAL_TERM_BY_JUNAID_1.pdf",
+      "bytes": 789214,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS304_Short_Notes_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/short-notes/CS304_Short_Notes_VUAnswer_com.pdf",
+      "bytes": 283021,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS304_Subjective_FinalTerm_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS304_Object_Oriented_Programming/supplements/final-term/short-notes/CS304_Subjective_FinalTerm_By_Vu_Topper_RM.pdf",
+      "bytes": 68989,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 45,
+    "notes": 3,
+    "supplements": 58,
+    "mcqs": 403,
+    "mcqsWithAnswer": 78,
+    "chunks": 1422
+  }
+}

@@ -1,0 +1,1948 @@
+{
+  "courseId": "BI03",
+  "nsctTitle": "Fundamentals Of Genetics",
+  "programme": "BS Bioinformatics",
+  "section": "II",
+  "appendix": "G",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain Mendelian and non-Mendelian inheritance"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Solve problems in transmission and population genetics"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Describe gene structure, expression and regulation"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Interpret the use of genetic data in modern biology"
+    }
+  ],
+  "outline": "Mendelian genetics and extensions, chromosomes and linkage, pedigree analysis, DNA structure and replication, gene expression and regulation, mutation and DNA repair, population and quantitative genetics, genetic technologies (PCR, cloning, sequencing), genomes and genetic variation, applications in medicine and agriculture.",
+  "outlineTopics": [
+    "Mendelian genetics and extensions",
+    "chromosomes and linkage",
+    "pedigree analysis",
+    "DNA structure and replication",
+    "gene expression and regulation",
+    "mutation and DNA repair",
+    "population and quantitative genetics",
+    "genetic technologies (PCR",
+    "cloning",
+    "sequencing)",
+    "genomes and genetic variation",
+    "applications in medicine and agriculture"
+  ],
+  "vuCode": "BIO301",
+  "vuTitle": "Essentials of Genetics",
+  "folder": "BIO301_Fundamentals_Of_Genetics",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/full_handout.pdf",
+    "bytes": 13693913,
+    "pages": 513
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lesson_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_01_Lesson_01.pdf",
+      "bytes": 150624,
+      "pages": 3,
+      "preview": "Genetics is the study of genes, heredity and variation."
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Lesson_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_02_Lesson_02.pdf",
+      "bytes": 193165,
+      "pages": 3,
+      "preview": "Sub Types of Genetics"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Lesson_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_03_Lesson_03.pdf",
+      "bytes": 142214,
+      "pages": 3,
+      "preview": "Common Genetics Terminologies"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Lesson_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_04_Lesson_04.pdf",
+      "bytes": 178095,
+      "pages": 3,
+      "preview": "Mendel s’ law of dominance"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Lesson_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_05_Lesson_05.pdf",
+      "bytes": 192214,
+      "pages": 3,
+      "preview": "Monohybrid cross and Dihybrid cross"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Lesson_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_06_Lesson_06.pdf",
+      "bytes": 189926,
+      "pages": 3,
+      "preview": "During the formation of gametes, the two alleles responsible for a trait separate from each other."
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Lesson_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_07_Lesson_07.pdf",
+      "bytes": 193802,
+      "pages": 4,
+      "preview": "Modern Concept of Segregation states that every gene has two alleles that can code for a trait."
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Lesson_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_08_Lesson_08.pdf",
+      "bytes": 463429,
+      "pages": 3,
+      "preview": "Modern Genetics Concepts"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Lesson_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_09_Lesson_09.pdf",
+      "bytes": 301512,
+      "pages": 2,
+      "preview": "Non-Mendelian genetics: Patterns of inheritance that deviate from a Mendelian pattern. Linkage"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Lesson_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_10_Lesson_10.pdf",
+      "bytes": 375677,
+      "pages": 4,
+      "preview": "Importance of Genetics: Genetics is important to everyone"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Lesson_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_11_Lesson_11.pdf",
+      "bytes": 589726,
+      "pages": 4,
+      "preview": "Concept of variation"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Lesson_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_12_Lesson_12.pdf",
+      "bytes": 230407,
+      "pages": 3,
+      "preview": "Genetic and acquired variation"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Lesson_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_13_Lesson_13.pdf",
+      "bytes": 513983,
+      "pages": 4,
+      "preview": "Types of variation: Two types of Variation"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Lesson_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_14_Lesson_14.pdf",
+      "bytes": 120226,
+      "pages": 3,
+      "preview": " Genetic causes of variation"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Lesson_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_15_Lesson_15.pdf",
+      "bytes": 359279,
+      "pages": 2,
+      "preview": "Heredity and variation in Mendel s’ work"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Lesson_16.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_16_Lesson_16.pdf",
+      "bytes": 164694,
+      "pages": 2,
+      "preview": "Mendelian and Non-Mendelian inheritance"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Lesson_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_17_Lesson_17.pdf",
+      "bytes": 164227,
+      "pages": 2,
+      "preview": "Conclusions of Mendelian inheritance"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Lesson_18.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_18_Lesson_18.pdf",
+      "bytes": 140131,
+      "pages": 2,
+      "preview": "Exceptions to Mendelian inheritance"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_Lesson_19.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_19_Lesson_19.pdf",
+      "bytes": 435698,
+      "pages": 3,
+      "preview": "Incomplete dominance"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Lesson_20.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_20_Lesson_20.pdf",
+      "bytes": 394879,
+      "pages": 3,
+      "preview": " A situation, when both alleles appear in the phenotype."
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Lesson_21.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_21_Lesson_21.pdf",
+      "bytes": 274042,
+      "pages": 4,
+      "preview": " Most traits are not controlled by a single gene locus, but by the combined"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_Lesson_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_22_Lesson_22.pdf",
+      "bytes": 452677,
+      "pages": 3,
+      "preview": " Alleles at one gene locus can hide or prevent expression of alleles at"
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_Lesson_23.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_23_Lesson_23.pdf",
+      "bytes": 432485,
+      "pages": 4,
+      "preview": "Pleiotropy Lesson 23"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_Lesson_24.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_24_Lesson_24.pdf",
+      "bytes": 346417,
+      "pages": 4,
+      "preview": "Environmental effects"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_Lesson_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_25_Lesson_25.pdf",
+      "bytes": 195498,
+      "pages": 2,
+      "preview": "What are Chromosomes:"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Lesson_26.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_26_Lesson_26.pdf",
+      "bytes": 257921,
+      "pages": 4,
+      "preview": "Chromosome Structure: Living organisms are made up of cells. Within cell, there is nucleus or"
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_Lesson_27.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_27_Lesson_27.pdf",
+      "bytes": 169436,
+      "pages": 3,
+      "preview": "Variation in number of chromosomes:"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Lesson_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_28_Lesson_28.pdf",
+      "bytes": 269845,
+      "pages": 3,
+      "preview": "Chromosomes in prokaryotes and eukaryotes: Chromosomes are present in both kinds of"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_Lesson_29.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_29_Lesson_29.pdf",
+      "bytes": 214766,
+      "pages": 3,
+      "preview": "Salient features of Chromosomes: Followings are the salient features of chromosomes."
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Lesson_30.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_30_Lesson_30.pdf",
+      "bytes": 75612,
+      "pages": 2,
+      "preview": "Size of chromosomes: The size of the chromosomes varies between 0.5 µ to 32 µ in length."
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Lesson_31.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_31_Lesson_31.pdf",
+      "bytes": 357748,
+      "pages": 4,
+      "preview": "Types of Chromosomes: There are two types of eukaryotic chromosomes:"
+    },
+    {
+      "n": 32,
+      "lecture": 32,
+      "file": "chapters/Chapter_32_Lesson_32.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_32_Lesson_32.pdf",
+      "bytes": 464533,
+      "pages": 3,
+      "preview": "What are telomeres: The two ends of a chromosome are known as telomeres. These are"
+    },
+    {
+      "n": 33,
+      "lecture": 33,
+      "file": "chapters/Chapter_33_Lesson_33.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_33_Lesson_33.pdf",
+      "bytes": 241670,
+      "pages": 3,
+      "preview": "Euchromatin and Heterochromatin: Chromosomes may be identified by regions that stain in"
+    },
+    {
+      "n": 34,
+      "lecture": 34,
+      "file": "chapters/Chapter_34_Lesson_34.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_34_Lesson_34.pdf",
+      "bytes": 308705,
+      "pages": 3,
+      "preview": "Staining and banding chromosomes"
+    },
+    {
+      "n": 35,
+      "lecture": 35,
+      "file": "chapters/Chapter_35_Lesson_35.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_35_Lesson_35.pdf",
+      "bytes": 283472,
+      "pages": 2,
+      "preview": " The nucleosome is composed of a core of eight histone proteins and DNA (147 bp) wrapped"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_Lesson_36.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_36_Lesson_36.pdf",
+      "bytes": 479518,
+      "pages": 4,
+      "preview": "Chromatin and chromosomes"
+    },
+    {
+      "n": 37,
+      "lecture": 38,
+      "file": "chapters/Chapter_37_Lesson_38.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_37_Lesson_38.pdf",
+      "bytes": 255294,
+      "pages": 6,
+      "preview": "Higher order chromatin folding"
+    },
+    {
+      "n": 38,
+      "lecture": 39,
+      "file": "chapters/Chapter_38_Lesson_39.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_38_Lesson_39.pdf",
+      "bytes": 251093,
+      "pages": 3,
+      "preview": " Within the centromere region, …locations where spindle fibers attach which consist of DNA"
+    },
+    {
+      "n": 39,
+      "lecture": 40,
+      "file": "chapters/Chapter_39_Lesson_40.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_39_Lesson_40.pdf",
+      "bytes": 224446,
+      "pages": 4,
+      "preview": " Chromosomes identified by:"
+    },
+    {
+      "n": 40,
+      "lecture": 41,
+      "file": "chapters/Chapter_40_Lesson_41.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_40_Lesson_41.pdf",
+      "bytes": 246651,
+      "pages": 4,
+      "preview": "Prokaryotic Chromosomes"
+    },
+    {
+      "n": 41,
+      "lecture": 42,
+      "file": "chapters/Chapter_41_Lesson_42.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_41_Lesson_42.pdf",
+      "bytes": 371067,
+      "pages": 4,
+      "preview": "Sex chromosomes and sex determination"
+    },
+    {
+      "n": 42,
+      "lecture": 43,
+      "file": "chapters/Chapter_42_Lesson_43.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_42_Lesson_43.pdf",
+      "bytes": 120206,
+      "pages": 3,
+      "preview": "Salient features of DNA"
+    },
+    {
+      "n": 43,
+      "lecture": 44,
+      "file": "chapters/Chapter_43_Lesson_44.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_43_Lesson_44.pdf",
+      "bytes": 494436,
+      "pages": 6,
+      "preview": "Made of three components 5 carbon sugar (pentose) nitrogenous base phosphate group"
+    },
+    {
+      "n": 44,
+      "lecture": 45,
+      "file": "chapters/Chapter_44_Lesson_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_44_Lesson_45.pdf",
+      "bytes": 398492,
+      "pages": 6,
+      "preview": "Conformations of DNA"
+    },
+    {
+      "n": 45,
+      "lecture": 46,
+      "file": "chapters/Chapter_45_Lesson_46.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_45_Lesson_46.pdf",
+      "bytes": 340770,
+      "pages": 4,
+      "preview": "Chargaff rule of base ratios"
+    },
+    {
+      "n": 46,
+      "lecture": 47,
+      "file": "chapters/Chapter_46_Lesson_47.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_46_Lesson_47.pdf",
+      "bytes": 246964,
+      "pages": 4,
+      "preview": "Giant or Polytene chromosome"
+    },
+    {
+      "n": 47,
+      "lecture": 48,
+      "file": "chapters/Chapter_47_Lesson_48.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_47_Lesson_48.pdf",
+      "bytes": 159880,
+      "pages": 4,
+      "preview": "Lampbrush Chromosome"
+    },
+    {
+      "n": 48,
+      "lecture": 49,
+      "file": "chapters/Chapter_48_Lesson_49.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_48_Lesson_49.pdf",
+      "bytes": 222325,
+      "pages": 3,
+      "preview": "Cell division and reproduction: Cell division is a fundamental process which is required for"
+    },
+    {
+      "n": 49,
+      "lecture": 50,
+      "file": "chapters/Chapter_49_Lesson_50.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_49_Lesson_50.pdf",
+      "bytes": 358376,
+      "pages": 3,
+      "preview": "Cell cycle: The cell cycle consists of;"
+    },
+    {
+      "n": 50,
+      "lecture": 51,
+      "file": "chapters/Chapter_50_Lesson_51.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_50_Lesson_51.pdf",
+      "bytes": 354131,
+      "pages": 3,
+      "preview": "Mitosis: A single cell divides into two identical daughter cells. Some haploid & diploid cells"
+    },
+    {
+      "n": 51,
+      "lecture": 52,
+      "file": "chapters/Chapter_51_Lesson_52.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_51_Lesson_52.pdf",
+      "bytes": 166903,
+      "pages": 2,
+      "preview": "Un-replicated and replicated chromosome: before the cell division takes place; Chromosomes"
+    },
+    {
+      "n": 52,
+      "lecture": 53,
+      "file": "chapters/Chapter_52_Lesson_53.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_52_Lesson_53.pdf",
+      "bytes": 285794,
+      "pages": 2,
+      "preview": "Interphase: Interphase consists of"
+    },
+    {
+      "n": 53,
+      "lecture": 55,
+      "file": "chapters/Chapter_53_Lesson_55.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_53_Lesson_55.pdf",
+      "bytes": 272574,
+      "pages": 2,
+      "preview": "Metaphase During metaphase, two events occurs; Chromosomes line up across the middle of the"
+    },
+    {
+      "n": 54,
+      "lecture": 57,
+      "file": "chapters/Chapter_54_Lesson_57.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_54_Lesson_57.pdf",
+      "bytes": 244335,
+      "pages": 2,
+      "preview": "consists of four events: Chromosomes start to uncoil. Nuclear envelope forms around the"
+    },
+    {
+      "n": 55,
+      "lecture": 59,
+      "file": "chapters/Chapter_55_Lesson_59.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_55_Lesson_59.pdf",
+      "bytes": 259014,
+      "pages": 2,
+      "preview": "Mitotic apparatus/ spindles include"
+    },
+    {
+      "n": 56,
+      "lecture": 60,
+      "file": "chapters/Chapter_56_Lesson_60.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_56_Lesson_60.pdf",
+      "bytes": 320592,
+      "pages": 3,
+      "preview": "Diploid cells and haploid cells"
+    },
+    {
+      "n": 57,
+      "lecture": 61,
+      "file": "chapters/Chapter_57_Lesson_61.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_57_Lesson_61.pdf",
+      "bytes": 241299,
+      "pages": 3,
+      "preview": "Homologous chromosomes:"
+    },
+    {
+      "n": 58,
+      "lecture": 62,
+      "file": "chapters/Chapter_58_Lesson_62.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_58_Lesson_62.pdf",
+      "bytes": 211518,
+      "pages": 3,
+      "preview": "Meiosis: Meiosis - diploid cells are reduced to haploid cells. This is aprocess by which gametes"
+    },
+    {
+      "n": 59,
+      "lecture": 63,
+      "file": "chapters/Chapter_59_Lesson_63.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_59_Lesson_63.pdf",
+      "bytes": 263773,
+      "pages": 3,
+      "preview": "Stages of meiosis: There are two stages of meiosis"
+    },
+    {
+      "n": 60,
+      "lecture": 64,
+      "file": "chapters/Chapter_60_Lesson_64.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_60_Lesson_64.pdf",
+      "bytes": 342500,
+      "pages": 4,
+      "preview": "Prophase I of meiosis"
+    },
+    {
+      "n": 61,
+      "lecture": 65,
+      "file": "chapters/Chapter_61_Lesson_65.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_61_Lesson_65.pdf",
+      "bytes": 128298,
+      "pages": 2,
+      "preview": "Metaphase I of meiosis:"
+    },
+    {
+      "n": 62,
+      "lecture": 66,
+      "file": "chapters/Chapter_62_Lesson_66.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_62_Lesson_66.pdf",
+      "bytes": 250462,
+      "pages": 3,
+      "preview": "Anaphase I of meiosis Pairs of homologous chromosomes separate. One chromosome moves"
+    },
+    {
+      "n": 63,
+      "lecture": 67,
+      "file": "chapters/Chapter_63_Lesson_67.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_63_Lesson_67.pdf",
+      "bytes": 202032,
+      "pages": 2,
+      "preview": "Telophase I of meiosis:"
+    },
+    {
+      "n": 64,
+      "lecture": 68,
+      "file": "chapters/Chapter_64_Lesson_68.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_64_Lesson_68.pdf",
+      "bytes": 122824,
+      "pages": 2,
+      "preview": "Prophase II of meiosis"
+    },
+    {
+      "n": 65,
+      "lecture": 69,
+      "file": "chapters/Chapter_65_Lesson_69.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_65_Lesson_69.pdf",
+      "bytes": 117381,
+      "pages": 2,
+      "preview": "Metaphase II of meiosis: In metaphase II, sister chromatids are arranged at the metaphase plate."
+    },
+    {
+      "n": 66,
+      "lecture": 70,
+      "file": "chapters/Chapter_66_Lesson_70.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_66_Lesson_70.pdf",
+      "bytes": 241610,
+      "pages": 2,
+      "preview": "Anaphase II of meiosis: Centromere split – as a result sister chromatids are separated. Sister"
+    },
+    {
+      "n": 67,
+      "lecture": 71,
+      "file": "chapters/Chapter_67_Lesson_71.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_67_Lesson_71.pdf",
+      "bytes": 125202,
+      "pages": 2,
+      "preview": "Telophase II of meiosis: In Telophase II, the chromosomes arrive at opposite poles. Nuclear"
+    },
+    {
+      "n": 68,
+      "lecture": 72,
+      "file": "chapters/Chapter_68_Lesson_72.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_68_Lesson_72.pdf",
+      "bytes": 241832,
+      "pages": 3,
+      "preview": "Mitosis: Mitosis conserves the number of chromosome sets, producing cells that are genetically"
+    },
+    {
+      "n": 69,
+      "lecture": 73,
+      "file": "chapters/Chapter_69_Lesson_73.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_69_Lesson_73.pdf",
+      "bytes": 142742,
+      "pages": 2,
+      "preview": "Summary - Mitosis and meiosis"
+    },
+    {
+      "n": 70,
+      "lecture": 74,
+      "file": "chapters/Chapter_70_Lesson_74.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_70_Lesson_74.pdf",
+      "bytes": 296393,
+      "pages": 3,
+      "preview": "Chromosomal theory of inheritance: The chromosomal theory of inheritance states that genes"
+    },
+    {
+      "n": 71,
+      "lecture": 75,
+      "file": "chapters/Chapter_71_Lesson_75.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_71_Lesson_75.pdf",
+      "bytes": 303260,
+      "pages": 4,
+      "preview": "Experiment of T. H. Morgan"
+    },
+    {
+      "n": 72,
+      "lecture": 76,
+      "file": "chapters/Chapter_72_Lesson_76.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_72_Lesson_76.pdf",
+      "bytes": 269759,
+      "pages": 5,
+      "preview": "Effect of linkage on inheritance"
+    },
+    {
+      "n": 73,
+      "lecture": 77,
+      "file": "chapters/Chapter_73_Lesson_77.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_73_Lesson_77.pdf",
+      "bytes": 87809,
+      "pages": 2,
+      "preview": " Linkage map is an ordered list of the genetic loci along a particular chromosome."
+    },
+    {
+      "n": 74,
+      "lecture": 78,
+      "file": "chapters/Chapter_74_Lesson_78.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_74_Lesson_78.pdf",
+      "bytes": 380673,
+      "pages": 4,
+      "preview": "Linkage map of drosophila chromosome"
+    },
+    {
+      "n": 75,
+      "lecture": 79,
+      "file": "chapters/Chapter_75_Lesson_79.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_75_Lesson_79.pdf",
+      "bytes": 164732,
+      "pages": 3,
+      "preview": "Sex determination and chromosomes role"
+    },
+    {
+      "n": 76,
+      "lecture": 80,
+      "file": "chapters/Chapter_76_Lesson_80.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_76_Lesson_80.pdf",
+      "bytes": 122634,
+      "pages": 3,
+      "preview": "Sex determination systems"
+    },
+    {
+      "n": 77,
+      "lecture": 81,
+      "file": "chapters/Chapter_77_Lesson_81.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_77_Lesson_81.pdf",
+      "bytes": 228022,
+      "pages": 5,
+      "preview": "Inheritance of sex linked genes"
+    },
+    {
+      "n": 78,
+      "lecture": 82,
+      "file": "chapters/Chapter_78_Lesson_82.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_78_Lesson_82.pdf",
+      "bytes": 138387,
+      "pages": 3,
+      "preview": "Genetic mapping in humans"
+    },
+    {
+      "n": 79,
+      "lecture": 83,
+      "file": "chapters/Chapter_79_Lesson_83.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_79_Lesson_83.pdf",
+      "bytes": 115096,
+      "pages": 3,
+      "preview": " Three or more alternative forms of a gene (alleles) that can occupy the same"
+    },
+    {
+      "n": 80,
+      "lecture": 84,
+      "file": "chapters/Chapter_80_Lesson_84.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_80_Lesson_84.pdf",
+      "bytes": 284403,
+      "pages": 5,
+      "preview": "Multiple alleles - blood groups"
+    },
+    {
+      "n": 81,
+      "lecture": 85,
+      "file": "chapters/Chapter_81_Lesson_85.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_81_Lesson_85.pdf",
+      "bytes": 276959,
+      "pages": 4,
+      "preview": "Blood groups and Transfusions"
+    },
+    {
+      "n": 82,
+      "lecture": 86,
+      "file": "chapters/Chapter_82_Lesson_86.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_82_Lesson_86.pdf",
+      "bytes": 333155,
+      "pages": 3,
+      "preview": "Multiple alleles- rabbits"
+    },
+    {
+      "n": 83,
+      "lecture": 87,
+      "file": "chapters/Chapter_83_Lesson_87.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_83_Lesson_87.pdf",
+      "bytes": 95872,
+      "pages": 3,
+      "preview": "Alleles and genotypes"
+    },
+    {
+      "n": 84,
+      "lecture": 88,
+      "file": "chapters/Chapter_84_Lesson_88.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_84_Lesson_88.pdf",
+      "bytes": 366060,
+      "pages": 5,
+      "preview": "Linkage and crossing over"
+    },
+    {
+      "n": 85,
+      "lecture": 89,
+      "file": "chapters/Chapter_85_Lesson_89.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_85_Lesson_89.pdf",
+      "bytes": 211163,
+      "pages": 3,
+      "preview": " Genes that are found on the same chromosome are said to be linked genes."
+    },
+    {
+      "n": 86,
+      "lecture": 90,
+      "file": "chapters/Chapter_86_Lesson_90.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_86_Lesson_90.pdf",
+      "bytes": 608753,
+      "pages": 6,
+      "preview": " A physical map is primarily based on the locations of landmarks along a DNA molecule."
+    },
+    {
+      "n": 87,
+      "lecture": 91,
+      "file": "chapters/Chapter_87_Lesson_91.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_87_Lesson_91.pdf",
+      "bytes": 89973,
+      "pages": 3,
+      "preview": "Mapping diseased genes in Humans"
+    },
+    {
+      "n": 88,
+      "lecture": 92,
+      "file": "chapters/Chapter_88_Lesson_92.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_88_Lesson_92.pdf",
+      "bytes": 322320,
+      "pages": 4,
+      "preview": "Polygenic inheritance: Condition when two or more genes influence the expression of one trait."
+    },
+    {
+      "n": 89,
+      "lecture": 93,
+      "file": "chapters/Chapter_89_Lesson_93.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_89_Lesson_93.pdf",
+      "bytes": 491920,
+      "pages": 3,
+      "preview": "Examples of polygenic traits Eye color, height, body shape and intelligence. Many of these"
+    },
+    {
+      "n": 90,
+      "lecture": 94,
+      "file": "chapters/Chapter_90_Lesson_94.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_90_Lesson_94.pdf",
+      "bytes": 159225,
+      "pages": 2,
+      "preview": "Epistasis and modifier genes Epistasis is a phenomenon that consists of the effect of one gene"
+    },
+    {
+      "n": 91,
+      "lecture": 95,
+      "file": "chapters/Chapter_91_Lesson_95.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_91_Lesson_95.pdf",
+      "bytes": 377174,
+      "pages": 3,
+      "preview": "Recessive Epistasis Epistatic gene exerts its affect with homozygous recessive genotype."
+    },
+    {
+      "n": 92,
+      "lecture": 96,
+      "file": "chapters/Chapter_92_Lesson_96.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_92_Lesson_96.pdf",
+      "bytes": 211198,
+      "pages": 3,
+      "preview": " Epistatic gene exerts its affect with the presence of a dominant allele."
+    },
+    {
+      "n": 93,
+      "lecture": 97,
+      "file": "chapters/Chapter_93_Lesson_97.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_93_Lesson_97.pdf",
+      "bytes": 290194,
+      "pages": 3,
+      "preview": "Example of Epistasis"
+    },
+    {
+      "n": 94,
+      "lecture": 98,
+      "file": "chapters/Chapter_94_Lesson_98.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_94_Lesson_98.pdf",
+      "bytes": 521939,
+      "pages": 4,
+      "preview": "Epigenetics literally means ‘above’ the genetics. Epigenetic trait is a stable and heritable"
+    },
+    {
+      "n": 95,
+      "lecture": 99,
+      "file": "chapters/Chapter_95_Lesson_99.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_95_Lesson_99.pdf",
+      "bytes": 592680,
+      "pages": 6,
+      "preview": "Epigenetic Modifications: Followings are the steps of epigenetics modifications"
+    },
+    {
+      "n": 96,
+      "lecture": 100,
+      "file": "chapters/Chapter_96_Lesson_100.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_96_Lesson_100.pdf",
+      "bytes": 217665,
+      "pages": 3,
+      "preview": "Common Epigenetics regulated phenomena"
+    },
+    {
+      "n": 97,
+      "lecture": 101,
+      "file": "chapters/Chapter_97_Lesson_101.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_97_Lesson_101.pdf",
+      "bytes": 331734,
+      "pages": 3,
+      "preview": "Therapies for epigenetics In contrast to mutations, epigenetic changes can be reversed. Are"
+    },
+    {
+      "n": 98,
+      "lecture": 102,
+      "file": "chapters/Chapter_98_Lesson_102.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_98_Lesson_102.pdf",
+      "bytes": 97911,
+      "pages": 2,
+      "preview": "Environmental factors and Epigenetics"
+    },
+    {
+      "n": 99,
+      "lecture": 103,
+      "file": "chapters/Chapter_99_Lesson_103.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_99_Lesson_103.pdf",
+      "bytes": 104102,
+      "pages": 2,
+      "preview": "Epigenetics- conclusions: Epigenetic traits are heritable phenotypes resulting from changes in"
+    },
+    {
+      "n": 100,
+      "lecture": 104,
+      "file": "chapters/Chapter_100_Lesson_104.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_100_Lesson_104.pdf",
+      "bytes": 412770,
+      "pages": 3,
+      "preview": "Penetrance and Expressivity"
+    },
+    {
+      "n": 101,
+      "lecture": 105,
+      "file": "chapters/Chapter_101_Lesson_105.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_101_Lesson_105.pdf",
+      "bytes": 299140,
+      "pages": 3,
+      "preview": "Complete Penetrance The allele is said to have complete penetrance if all individuals who have"
+    },
+    {
+      "n": 102,
+      "lecture": 106,
+      "file": "chapters/Chapter_102_Lesson_106.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_102_Lesson_106.pdf",
+      "bytes": 134197,
+      "pages": 3,
+      "preview": "Chromosomal Aberrations: any change in normal number or structure of chromosomes."
+    },
+    {
+      "n": 103,
+      "lecture": 107,
+      "file": "chapters/Chapter_103_Lesson_107.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_103_Lesson_107.pdf",
+      "bytes": 128256,
+      "pages": 2,
+      "preview": "Karyotyping- Nomenclature"
+    },
+    {
+      "n": 104,
+      "lecture": 108,
+      "file": "chapters/Chapter_104_Lesson_108.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_104_Lesson_108.pdf",
+      "bytes": 167042,
+      "pages": 4,
+      "preview": "Defining chromosome regions"
+    },
+    {
+      "n": 105,
+      "lecture": 109,
+      "file": "chapters/Chapter_105_Lesson_109.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_105_Lesson_109.pdf",
+      "bytes": 382045,
+      "pages": 7,
+      "preview": "Common numerical abnormalities"
+    },
+    {
+      "n": 106,
+      "lecture": 110,
+      "file": "chapters/Chapter_106_Lesson_110.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_106_Lesson_110.pdf",
+      "bytes": 393594,
+      "pages": 3,
+      "preview": "Structural Abnormalities"
+    },
+    {
+      "n": 107,
+      "lecture": 111,
+      "file": "chapters/Chapter_107_Lesson_111.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_107_Lesson_111.pdf",
+      "bytes": 157088,
+      "pages": 4,
+      "preview": "Definition Transfer of genetic material from one chromosome to another. There are two types of"
+    },
+    {
+      "n": 108,
+      "lecture": 112,
+      "file": "chapters/Chapter_108_Lesson_112.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_108_Lesson_112.pdf",
+      "bytes": 263615,
+      "pages": 3,
+      "preview": "When two homologous chromosomes or sister chromatids fail to separate during cell division,"
+    },
+    {
+      "n": 109,
+      "lecture": 113,
+      "file": "chapters/Chapter_109_Lesson_113.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_109_Lesson_113.pdf",
+      "bytes": 373802,
+      "pages": 4,
+      "preview": "Trisomy is a type of polysomy in which there are three copies of a particular chromosome,"
+    },
+    {
+      "n": 110,
+      "lecture": 114,
+      "file": "chapters/Chapter_110_Lesson_114.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_110_Lesson_114.pdf",
+      "bytes": 338100,
+      "pages": 3,
+      "preview": "Monosomy: Loss of a single chromosome"
+    },
+    {
+      "n": 111,
+      "lecture": 115,
+      "file": "chapters/Chapter_111_Lesson_115.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_111_Lesson_115.pdf",
+      "bytes": 402903,
+      "pages": 3,
+      "preview": "Polyploidy: Multiples of haploid number"
+    },
+    {
+      "n": 112,
+      "lecture": 116,
+      "file": "chapters/Chapter_112_Lesson_116.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_112_Lesson_116.pdf",
+      "bytes": 233303,
+      "pages": 4,
+      "preview": "Types of Polyploidy:"
+    },
+    {
+      "n": 113,
+      "lecture": 117,
+      "file": "chapters/Chapter_113_Lesson_117.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_113_Lesson_117.pdf",
+      "bytes": 138375,
+      "pages": 3,
+      "preview": "Aneuploidy: Change in chromosomes number can occur by the addition/deletion of"
+    },
+    {
+      "n": 114,
+      "lecture": 118,
+      "file": "chapters/Chapter_114_Lesson_118.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_114_Lesson_118.pdf",
+      "bytes": 362085,
+      "pages": 5,
+      "preview": "Chromosomal deletions: Deletions of larger portions are usually incompatible with life. 10-"
+    },
+    {
+      "n": 115,
+      "lecture": 119,
+      "file": "chapters/Chapter_115_Lesson_119.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_115_Lesson_119.pdf",
+      "bytes": 365978,
+      "pages": 3,
+      "preview": "Chromosomal duplication: Gene duplication (or chromosomal duplication) is a major"
+    },
+    {
+      "n": 116,
+      "lecture": 120,
+      "file": "chapters/Chapter_116_Lesson_120.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_116_Lesson_120.pdf",
+      "bytes": 241057,
+      "pages": 3,
+      "preview": "Chromosomal Inversions"
+    },
+    {
+      "n": 117,
+      "lecture": 121,
+      "file": "chapters/Chapter_117_Lesson_121.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_117_Lesson_121.pdf",
+      "bytes": 360993,
+      "pages": 4,
+      "preview": "Ring chromosome: A ring chromosome is a chromosome whose arms have fused together to"
+    },
+    {
+      "n": 118,
+      "lecture": 122,
+      "file": "chapters/Chapter_118_Lesson_122.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_118_Lesson_122.pdf",
+      "bytes": 226371,
+      "pages": 3,
+      "preview": "Mutation: In some disciplines the term \"mutation\" is used to indicate \"a change\" while in other"
+    },
+    {
+      "n": 119,
+      "lecture": 123,
+      "file": "chapters/Chapter_119_Lesson_123.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_119_Lesson_123.pdf",
+      "bytes": 135192,
+      "pages": 3,
+      "preview": "Types of mutation: Followings are the types of mutations."
+    },
+    {
+      "n": 120,
+      "lecture": 124,
+      "file": "chapters/Chapter_120_Lesson_124.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_120_Lesson_124.pdf",
+      "bytes": 114579,
+      "pages": 2,
+      "preview": "Somatic and Germline mutation"
+    },
+    {
+      "n": 121,
+      "lecture": 125,
+      "file": "chapters/Chapter_121_Lesson_125.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_121_Lesson_125.pdf",
+      "bytes": 74970,
+      "pages": 2,
+      "preview": "Mutation - Forward, Reverse and Neutral"
+    },
+    {
+      "n": 122,
+      "lecture": 126,
+      "file": "chapters/Chapter_122_Lesson_126.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_122_Lesson_126.pdf",
+      "bytes": 98004,
+      "pages": 2,
+      "preview": "Loss of function, Gain of function"
+    },
+    {
+      "n": 123,
+      "lecture": 127,
+      "file": "chapters/Chapter_123_Lesson_127.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_123_Lesson_127.pdf",
+      "bytes": 259866,
+      "pages": 3,
+      "preview": "Spontaneous and Induced mutation"
+    },
+    {
+      "n": 124,
+      "lecture": 128,
+      "file": "chapters/Chapter_124_Lesson_128.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_124_Lesson_128.pdf",
+      "bytes": 75304,
+      "pages": 2,
+      "preview": "Suppressor mutation: Suppresses the effect of other mutation. Suppressor mutation occurs at a"
+    },
+    {
+      "n": 125,
+      "lecture": 129,
+      "file": "chapters/Chapter_125_Lesson_129.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_125_Lesson_129.pdf",
+      "bytes": 127167,
+      "pages": 2,
+      "preview": " Point mutations affect single sites on DNA."
+    },
+    {
+      "n": 126,
+      "lecture": 130,
+      "file": "chapters/Chapter_126_Lesson_130.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_126_Lesson_130.pdf",
+      "bytes": 221979,
+      "pages": 3,
+      "preview": "Silent Mutation: These types of mutations have affected the DNA sequence but not the protein."
+    },
+    {
+      "n": 127,
+      "lecture": 131,
+      "file": "chapters/Chapter_127_Lesson_131.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_127_Lesson_131.pdf",
+      "bytes": 202595,
+      "pages": 2,
+      "preview": "Missense mutation: Missense mutations substitute one amino acid for another. Some missense"
+    },
+    {
+      "n": 128,
+      "lecture": 132,
+      "file": "chapters/Chapter_128_Lesson_132.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_128_Lesson_132.pdf",
+      "bytes": 274634,
+      "pages": 3,
+      "preview": "Nonsense mutation: Nonsense mutations convert an amino acid into a stop codon. The effect is"
+    },
+    {
+      "n": 129,
+      "lecture": 133,
+      "file": "chapters/Chapter_129_Lesson_133.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_129_Lesson_133.pdf",
+      "bytes": 109186,
+      "pages": 2,
+      "preview": "Additions mutation: Addition mutation is actually results in a frame shift mutation. Often, it has"
+    },
+    {
+      "n": 130,
+      "lecture": 134,
+      "file": "chapters/Chapter_130_Lesson_134.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_130_Lesson_134.pdf",
+      "bytes": 168640,
+      "pages": 2,
+      "preview": "Inversion mutation: Inversion mutations only affect a small part of the gene."
+    },
+    {
+      "n": 131,
+      "lecture": 135,
+      "file": "chapters/Chapter_131_Lesson_135.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_131_Lesson_135.pdf",
+      "bytes": 139426,
+      "pages": 3,
+      "preview": "Deletions Mutation: Frameshift mutations result in all amino acids downstream from the"
+    },
+    {
+      "n": 132,
+      "lecture": 136,
+      "file": "chapters/Chapter_132_Lesson_136.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_132_Lesson_136.pdf",
+      "bytes": 232011,
+      "pages": 2,
+      "preview": "How mutations alter gene function"
+    },
+    {
+      "n": 133,
+      "lecture": 137,
+      "file": "chapters/Chapter_133_Lesson_137.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_133_Lesson_137.pdf",
+      "bytes": 101602,
+      "pages": 3,
+      "preview": "Mutation nomenclature"
+    },
+    {
+      "n": 134,
+      "lecture": 138,
+      "file": "chapters/Chapter_134_Lesson_138.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_134_Lesson_138.pdf",
+      "bytes": 177548,
+      "pages": 2,
+      "preview": "Salient feature of Mutation nomenclature"
+    },
+    {
+      "n": 135,
+      "lecture": 139,
+      "file": "chapters/Chapter_135_Lesson_139.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_135_Lesson_139.pdf",
+      "bytes": 99526,
+      "pages": 2,
+      "preview": "Mutation at DNA, RNA and protein level"
+    },
+    {
+      "n": 136,
+      "lecture": 140,
+      "file": "chapters/Chapter_136_Lesson_140.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_136_Lesson_140.pdf",
+      "bytes": 108653,
+      "pages": 3,
+      "preview": "Mutation in intronic sequence"
+    },
+    {
+      "n": 137,
+      "lecture": 141,
+      "file": "chapters/Chapter_137_Lesson_141.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_137_Lesson_141.pdf",
+      "bytes": 87022,
+      "pages": 2,
+      "preview": "Specific changes in sequence"
+    },
+    {
+      "n": 138,
+      "lecture": 142,
+      "file": "chapters/Chapter_138_Lesson_142.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_138_Lesson_142.pdf",
+      "bytes": 278829,
+      "pages": 2,
+      "preview": "Normal THE BIG RED DOG RAN OUT."
+    },
+    {
+      "n": 139,
+      "lecture": 143,
+      "file": "chapters/Chapter_139_Lesson_143.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_139_Lesson_143.pdf",
+      "bytes": 288030,
+      "pages": 3,
+      "preview": "Genetic Disorders: A genetic disease or disorder appears as a result of mutations in an"
+    },
+    {
+      "n": 140,
+      "lecture": 144,
+      "file": "chapters/Chapter_140_Lesson_144.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_140_Lesson_144.pdf",
+      "bytes": 130485,
+      "pages": 2,
+      "preview": "Inheritance patterns of genetic disorders"
+    },
+    {
+      "n": 141,
+      "lecture": 145,
+      "file": "chapters/Chapter_141_Lesson_145.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_141_Lesson_145.pdf",
+      "bytes": 236372,
+      "pages": 4,
+      "preview": "Autosomal recessive inheritance / diseases"
+    },
+    {
+      "n": 142,
+      "lecture": 146,
+      "file": "chapters/Chapter_142_Lesson_146.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_142_Lesson_146.pdf",
+      "bytes": 75365,
+      "pages": 2,
+      "preview": "Properties of Autosomal recessive inheritance"
+    },
+    {
+      "n": 143,
+      "lecture": 147,
+      "file": "chapters/Chapter_143_Lesson_147.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_143_Lesson_147.pdf",
+      "bytes": 173009,
+      "pages": 3,
+      "preview": "Autosomal dominant inheritance/ disorders"
+    },
+    {
+      "n": 144,
+      "lecture": 148,
+      "file": "chapters/Chapter_144_Lesson_148.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_144_Lesson_148.pdf",
+      "bytes": 145927,
+      "pages": 2,
+      "preview": "Variations in Autosomal dominant inheritance"
+    },
+    {
+      "n": 145,
+      "lecture": 149,
+      "file": "chapters/Chapter_145_Lesson_149.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_145_Lesson_149.pdf",
+      "bytes": 123040,
+      "pages": 3,
+      "preview": "Dominance and Recessiveness Dominance and recessiveness are the properties of"
+    },
+    {
+      "n": 146,
+      "lecture": 150,
+      "file": "chapters/Chapter_146_Lesson_150.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_146_Lesson_150.pdf",
+      "bytes": 172850,
+      "pages": 4,
+      "preview": "X-linked recessive inheritance and disorders"
+    },
+    {
+      "n": 147,
+      "lecture": 151,
+      "file": "chapters/Chapter_147_Lesson_151.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_147_Lesson_151.pdf",
+      "bytes": 154560,
+      "pages": 3,
+      "preview": "X-linked dominant inheritance and disorders"
+    },
+    {
+      "n": 148,
+      "lecture": 152,
+      "file": "chapters/Chapter_148_Lesson_152.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_148_Lesson_152.pdf",
+      "bytes": 368121,
+      "pages": 6,
+      "preview": "Maternal inheritance of mitochondrial DNA"
+    },
+    {
+      "n": 149,
+      "lecture": 153,
+      "file": "chapters/Chapter_149_Lesson_153.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_149_Lesson_153.pdf",
+      "bytes": 115638,
+      "pages": 2,
+      "preview": "Multifactorial inheritance and disorders"
+    },
+    {
+      "n": 150,
+      "lecture": 154,
+      "file": "chapters/Chapter_150_Lesson_154.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_150_Lesson_154.pdf",
+      "bytes": 152019,
+      "pages": 2,
+      "preview": "Frequency of genetic disorders"
+    },
+    {
+      "n": 151,
+      "lecture": 155,
+      "file": "chapters/Chapter_151_Lesson_155.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_151_Lesson_155.pdf",
+      "bytes": 74889,
+      "pages": 2,
+      "preview": "Diagnostic tests for genetic disorders"
+    },
+    {
+      "n": 152,
+      "lecture": 156,
+      "file": "chapters/Chapter_152_Lesson_156.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_152_Lesson_156.pdf",
+      "bytes": 75335,
+      "pages": 2,
+      "preview": "Genetic counseling and background history of parents"
+    },
+    {
+      "n": 153,
+      "lecture": 157,
+      "file": "chapters/Chapter_153_Lesson_157.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_153_Lesson_157.pdf",
+      "bytes": 135247,
+      "pages": 3,
+      "preview": "Complications in basic inheritance pattern"
+    },
+    {
+      "n": 154,
+      "lecture": 158,
+      "file": "chapters/Chapter_154_Lesson_158.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_154_Lesson_158.pdf",
+      "bytes": 248839,
+      "pages": 4,
+      "preview": "Generations of a pedigree as roman numerals"
+    },
+    {
+      "n": 155,
+      "lecture": 159,
+      "file": "chapters/Chapter_155_Lesson_159.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_155_Lesson_159.pdf",
+      "bytes": 139381,
+      "pages": 3,
+      "preview": "Goals of pedigree analysis"
+    },
+    {
+      "n": 156,
+      "lecture": 160,
+      "file": "chapters/Chapter_156_Lesson_160.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_156_Lesson_160.pdf",
+      "bytes": 223570,
+      "pages": 3,
+      "preview": " DNA polymorphism is a sequence difference compared to a reference standard present in"
+    },
+    {
+      "n": 157,
+      "lecture": 161,
+      "file": "chapters/Chapter_157_Lesson_161.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_157_Lesson_161.pdf",
+      "bytes": 263340,
+      "pages": 3,
+      "preview": "Types of Polymorphic DNA Sequences"
+    },
+    {
+      "n": 158,
+      "lecture": 162,
+      "file": "chapters/Chapter_158_Lesson_162.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_158_Lesson_162.pdf",
+      "bytes": 241985,
+      "pages": 6,
+      "preview": "Restriction Fragment Length Polymorphism"
+    },
+    {
+      "n": 159,
+      "lecture": 163,
+      "file": "chapters/Chapter_159_Lesson_163.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_159_Lesson_163.pdf",
+      "bytes": 252554,
+      "pages": 4,
+      "preview": "Variable Number Tandem Repeats"
+    },
+    {
+      "n": 160,
+      "lecture": 164,
+      "file": "chapters/Chapter_160_Lesson_164.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_160_Lesson_164.pdf",
+      "bytes": 254813,
+      "pages": 4,
+      "preview": "Short Tandem Repeat Polymorphism"
+    },
+    {
+      "n": 161,
+      "lecture": 165,
+      "file": "chapters/Chapter_161_Lesson_165.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_161_Lesson_165.pdf",
+      "bytes": 202091,
+      "pages": 3,
+      "preview": "Random Amplified Polymorphic DNA"
+    },
+    {
+      "n": 162,
+      "lecture": 166,
+      "file": "chapters/Chapter_162_Lesson_166.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_162_Lesson_166.pdf",
+      "bytes": 174342,
+      "pages": 5,
+      "preview": "SNP: Genetic variations in a DNA sequence when a single nucleotide in a genome is altered."
+    },
+    {
+      "n": 163,
+      "lecture": 167,
+      "file": "chapters/Chapter_163_Lesson_167.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/chapters/Chapter_163_Lesson_167.pdf",
+      "bytes": 287667,
+      "pages": 3,
+      "preview": "SNP- Screening and importance"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "Applications_In_Medicine_And_Agriculture",
+      "kind": "missing_topics",
+      "title": "Applications of Genetics in Medicine and Agriculture",
+      "path": "/content/courses/BI03/notes/missing_topics/Applications_In_Medicine_And_Agriculture.md",
+      "sourceRef": "missing_topics/Applications_In_Medicine_And_Agriculture.md",
+      "bytes": 4289,
+      "priority": "high"
+    },
+    {
+      "slug": "PCR",
+      "kind": "missing_topics",
+      "title": "Polymerase Chain Reaction (PCR)",
+      "path": "/content/courses/BI03/notes/missing_topics/PCR.md",
+      "sourceRef": "missing_topics/PCR.md",
+      "bytes": 3199,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "BIO301 Essentials of Genetics — Official VU Lecture Playlists",
+      "path": "/content/courses/BI03/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 224,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/All_Past_papers_BIO_301_mid_term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/past-papers/All_Past_papers_BIO_301_mid_term.pdf",
+      "bytes": 752330,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/BIO301_MID_TERM_PAST_PAPER_SOLVED_BY_VURANK_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/past-papers/BIO301_MID_TERM_PAST_PAPER_SOLVED_BY_VURANK_1.pdf",
+      "bytes": 238202,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/BIO301_Mid_Term_Past_Paper_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/past-papers/BIO301_Mid_Term_Past_Paper_1.pdf",
+      "bytes": 552173,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/BIO301_Solved_Midterm_Past_Papers.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/past-papers/BIO301_Solved_Midterm_Past_Papers.pdf",
+      "bytes": 391400,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/BIO_301_PAST_PAPERS_1_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/past-papers/BIO_301_PAST_PAPERS_1_1.pdf",
+      "bytes": 4124871,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/Past_Current_Midterm_papers_BIO301.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/past-papers/Past_Current_Midterm_papers_BIO301.docx",
+      "bytes": 69636,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/bio_301_past_solved_paper_mid_term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/past-papers/bio_301_past_solved_paper_mid_term.pdf",
+      "bytes": 6945917,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIO301_GRAND_QUIZ_MEGA_FILE_BY_ASMAT_KHAN_NIAZI_updated_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/BIO301_GRAND_QUIZ_MEGA_FILE_BY_ASMAT_KHAN_NIAZI_updated_1.pdf",
+      "bytes": 1631055,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIO301_MIDTERM_MCQs_GUESS_PAPER_2023_BY_SULMAN_ALI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/BIO301_MIDTERM_MCQs_GUESS_PAPER_2023_BY_SULMAN_ALI.pdf",
+      "bytes": 478127,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIO301_Midterm_MCQs_2020_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/BIO301_Midterm_MCQs_2020_VUAnswer_com.pdf",
+      "bytes": 21613556,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIO301_Quiz_1_Fall_21_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/BIO301_Quiz_1_Fall_21_22.pdf",
+      "bytes": 3542930,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIO301_Quiz_1_Spring_23_by_M_Kashif.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/BIO301_Quiz_1_Spring_23_by_M_Kashif.pdf",
+      "bytes": 1247247,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIO301_Quiz_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/BIO301_Quiz_2.pdf",
+      "bytes": 290848,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIO301_Quiz_2_Spring_2022_by_Aiman_Rasheed.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/BIO301_Quiz_2_Spring_2022_by_Aiman_Rasheed.pdf",
+      "bytes": 14485490,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIO_301_Quiz_1_Spring_2021_By_Amaan_Khan.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/BIO_301_Quiz_1_Spring_2021_By_Amaan_Khan.pdf",
+      "bytes": 1825995,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIO_301_Quiz_2_Spring_2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/BIO_301_Quiz_2_Spring_2021.pdf",
+      "bytes": 1746663,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/BIO_301_Quiz_no_2_Fall_2020.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/BIO_301_Quiz_no_2_Fall_2020.pdf",
+      "bytes": 3303769,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/Bio301MCQs.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/Bio301MCQs.doc",
+      "bytes": 32768,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/Bio301_quiz_1_by_SAFDAR_RIND_edit.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/Bio301_quiz_1_by_SAFDAR_RIND_edit.pdf",
+      "bytes": 1321115,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/Bio_301_Quiz_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/Bio_301_Quiz_2.pdf",
+      "bytes": 180342,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/bio301_quiz_2nd_2021.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/bio301_quiz_2nd_2021.pdf",
+      "bytes": 3937721,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/bio301_quiz_no_1_2_compressed.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/bio301_quiz_no_1_2_compressed.pdf",
+      "bytes": 372902,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/bio301_quiz_no_1_june_2022.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/bio301_quiz_no_1_june_2022.pdf",
+      "bytes": 638760,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/bio_301_mcq_mid_term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/bio_301_mcq_mid_term.pdf",
+      "bytes": 366888,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/BIO301_Midterm_subjective.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/short-notes/BIO301_Midterm_subjective.pdf",
+      "bytes": 336263,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/BIO_301_Midterm_Subjective_Amaan_Khan.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/short-notes/BIO_301_Midterm_Subjective_Amaan_Khan.pdf",
+      "bytes": 288882,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/bio301_Objective_subjective_notes_for_mid_term.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/short-notes/bio301_Objective_subjective_notes_for_mid_term.pdf",
+      "bytes": 17516525,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/bio301_Objective_subjective_notes_for_mid_term2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/short-notes/bio301_Objective_subjective_notes_for_mid_term2.pdf",
+      "bytes": 1673535,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/bio301_Objectivesubjective_notes_for_mid_term_1_compressed.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/short-notes/bio301_Objectivesubjective_notes_for_mid_term_1_compressed.pdf",
+      "bytes": 4536885,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/BIO301_Final_Term_Past_Paper_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/past-papers/BIO301_Final_Term_Past_Paper_1.pdf",
+      "bytes": 571464,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/BIO_301_Current_Solved.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/past-papers/BIO_301_Current_Solved.pdf",
+      "bytes": 80800,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/BIO_301_Current_Solved_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/past-papers/BIO_301_Current_Solved_2.pdf",
+      "bytes": 171903,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/bio301_past_ppr.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/past-papers/bio301_past_ppr.pdf",
+      "bytes": 7969698,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/BIO301_GRAND_QUIZ_MEGA_FILE_BY_ASMAT_KHAN_NIAZI_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/quizzes-mcqs/BIO301_GRAND_QUIZ_MEGA_FILE_BY_ASMAT_KHAN_NIAZI_1.pdf",
+      "bytes": 1271983,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/BIO301_Quiz_4_Spring_2022_by_Aiman_Rasheed.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/quizzes-mcqs/BIO301_Quiz_4_Spring_2022_by_Aiman_Rasheed.pdf",
+      "bytes": 1005556,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/BIO_301_MCQs_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/quizzes-mcqs/BIO_301_MCQs_1.pdf",
+      "bytes": 1894717,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/Bio301_quiz_no_4_effort_by_Aswiiii.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/quizzes-mcqs/Bio301_quiz_no_4_effort_by_Aswiiii.pdf",
+      "bytes": 599626,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/BIO301_CURRENT_SUBJECTIVE_BY_ASMAT_KHAN_NIAZI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/short-notes/BIO301_CURRENT_SUBJECTIVE_BY_ASMAT_KHAN_NIAZI.pdf",
+      "bytes": 280215,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/BIO301_FINALTERM_SUBJECTIVE_NOTES.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/short-notes/BIO301_FINALTERM_SUBJECTIVE_NOTES.pdf",
+      "bytes": 2479698,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/BIO301_FINALTERM_SUBJECTIVE_NOTES_protected.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/short-notes/BIO301_FINALTERM_SUBJECTIVE_NOTES_protected.pdf",
+      "bytes": 2474559,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/BIO301_Final_NOTES_Hand_written_By_Mehwish_Mughal_122_167.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/short-notes/BIO301_Final_NOTES_Hand_written_By_Mehwish_Mughal_122_167.pdf",
+      "bytes": 11863966,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/Bio301_Final_Handwritten_Notes_by_Mehwish_Mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/short-notes/Bio301_Final_Handwritten_Notes_by_Mehwish_Mughal.pdf",
+      "bytes": 7998349,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/bio301_notes_for_final_termTalha_Waraich_s_drive.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/BIO301_Fundamentals_Of_Genetics/supplements/final-term/short-notes/bio301_notes_for_final_termTalha_Waraich_s_drive.pdf",
+      "bytes": 2477254,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 163,
+    "notes": 3,
+    "supplements": 43,
+    "mcqs": 10,
+    "mcqsWithAnswer": 1,
+    "chunks": 664
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "courseId": "CY03",
+  "nsctTitle": "Digital Forensics",
+  "programme": "BS Cyber Security",
+  "section": "II",
+  "appendix": "D",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Introduction to Cyber Security",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Develop knowledge about forensic law, standards, regulations and ethical values"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Conduct digital forensics for multiple platforms and applications by various tools"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Generate reports based on digital forensic tools for security systems and platforms"
+    }
+  ],
+  "outline": "An introduction to Digital Forensics; use of digital forensics; Key technical concepts; Challenges in Digital Forensics; The Difference between Computer Experts and Digital Forensics Experts; Investigative Process Methodologies; Education, Training, and Awareness; Laws, Standards, and Regulations; Ethics and Professional Conduct; Digital Evidence Management; Collecting evidence; Antiforensics; Network forensics; Mobile and Embedded Forensics; Cloud forensics; Internet Forensics; social media forensics; Investigation Methods for Collecting Digital Evidence; Digital Forensic Readiness; Digital forensics tools; Discovery of Computers and Storage Media; Discovery of Audio/ Video Evidence; Data Visualization; Data Sources; Graphing and Charting; Analyzing Data; Data Distributions; Analysis Scenarios; Data Visualization Tools.",
+  "outlineTopics": [
+    "An introduction to Digital Forensics",
+    "use of digital forensics",
+    "Key technical concepts",
+    "Challenges in Digital Forensics",
+    "The Difference between Computer Experts and Digital Forensics Experts",
+    "Investigative Process Methodologies",
+    "Education",
+    "Training",
+    "and Awareness",
+    "Laws",
+    "Standards",
+    "and Regulations",
+    "Ethics and Professional Conduct",
+    "Digital Evidence Management",
+    "Collecting evidence",
+    "Antiforensics",
+    "Network forensics",
+    "Mobile and Embedded Forensics",
+    "Cloud forensics",
+    "Internet Forensics",
+    "social media forensics",
+    "Investigation Methods for Collecting Digital Evidence",
+    "Digital Forensic Readiness",
+    "Digital forensics tools",
+    "Discovery of Computers and Storage Media",
+    "Discovery of Audio/ Video Evidence",
+    "Data Visualization",
+    "Data Sources",
+    "Graphing and Charting",
+    "Analyzing Data",
+    "Data Distributions",
+    "Analysis Scenarios",
+    "Data Visualization Tools"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "CY03_Digital_Forensics",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "audio_video_and_data_source_forensics",
+      "kind": "missing_topics",
+      "title": "Audio, Video and Data Source Forensics",
+      "path": "/content/courses/CY03/notes/missing_topics/audio_video_and_data_source_forensics.md",
+      "sourceRef": "missing_topics/audio_video_and_data_source_forensics.md",
+      "bytes": 3507,
+      "priority": "high"
+    },
+    {
+      "slug": "digital_forensics_foundations_and_process",
+      "kind": "missing_topics",
+      "title": "Digital Forensics Foundations and Process",
+      "path": "/content/courses/CY03/notes/missing_topics/digital_forensics_foundations_and_process.md",
+      "sourceRef": "missing_topics/digital_forensics_foundations_and_process.md",
+      "bytes": 3523,
+      "priority": "high"
+    },
+    {
+      "slug": "evidence_management_collection_and_readiness",
+      "kind": "missing_topics",
+      "title": "Evidence Management, Collection and Readiness",
+      "path": "/content/courses/CY03/notes/missing_topics/evidence_management_collection_and_readiness.md",
+      "sourceRef": "missing_topics/evidence_management_collection_and_readiness.md",
+      "bytes": 3766,
+      "priority": "high"
+    },
+    {
+      "slug": "forensic_data_analysis_and_visualization",
+      "kind": "missing_topics",
+      "title": "Forensic Data Analysis and Visualisation",
+      "path": "/content/courses/CY03/notes/missing_topics/forensic_data_analysis_and_visualization.md",
+      "sourceRef": "missing_topics/forensic_data_analysis_and_visualization.md",
+      "bytes": 3167,
+      "priority": "high"
+    },
+    {
+      "slug": "forensic_tools_and_storage_discovery",
+      "kind": "missing_topics",
+      "title": "Forensic Tools and Storage Discovery",
+      "path": "/content/courses/CY03/notes/missing_topics/forensic_tools_and_storage_discovery.md",
+      "sourceRef": "missing_topics/forensic_tools_and_storage_discovery.md",
+      "bytes": 3630,
+      "priority": "high"
+    },
+    {
+      "slug": "legal_ethical_and_professional_practice",
+      "kind": "missing_topics",
+      "title": "Legal, Ethical and Professional Practice",
+      "path": "/content/courses/CY03/notes/missing_topics/legal_ethical_and_professional_practice.md",
+      "sourceRef": "missing_topics/legal_ethical_and_professional_practice.md",
+      "bytes": 3735,
+      "priority": "high"
+    },
+    {
+      "slug": "network_cloud_mobile_and_internet_forensics",
+      "kind": "missing_topics",
+      "title": "Network, Cloud, Mobile and Internet Forensics",
+      "path": "/content/courses/CY03/notes/missing_topics/network_cloud_mobile_and_internet_forensics.md",
+      "sourceRef": "missing_topics/network_cloud_mobile_and_internet_forensics.md",
+      "bytes": 3354,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CY03 Digital Forensics — Official VU Lecture Playlists",
+      "path": "/content/courses/CY03/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 160,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 8,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 53
+  }
+}

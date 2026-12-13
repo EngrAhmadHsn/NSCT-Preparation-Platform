@@ -1,0 +1,115 @@
+{
+  "courseId": "ISY02",
+  "nsctTitle": "Enterprise Resource Planning Systems",
+  "programme": "BS Information Systems",
+  "section": "II",
+  "appendix": "H",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain ERP concepts, modules and architecture"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Map business processes to ERP functionality"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Describe ERP implementation methodologies and risks"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Configure basic business processes in an ERP system"
+    }
+  ],
+  "outline": "Evolution of enterprise systems and ERP, ERP modules (finance, HR, supply chain, sales, manufacturing), business process reengineering, ERP architecture, ERP selection and implementation life cycle, customization and integration, change management and training, ERP and e-business, post- implementation issues, hands-on with an ERP system (e.g., SAP or Odoo).",
+  "outlineTopics": [
+    "Evolution of enterprise systems and ERP",
+    "ERP modules (finance",
+    "supply chain",
+    "sales",
+    "manufacturing)",
+    "business process reengineering",
+    "ERP architecture",
+    "ERP selection and implementation life cycle",
+    "customization and integration",
+    "change management and training",
+    "ERP and e-business",
+    "post- implementation issues",
+    "hands-on with an ERP system (e.g",
+    "SAP or Odoo)"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "ISY02_Enterprise_Resource_Planning_Systems",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "business_process_reengineering_and_erp_architecture",
+      "kind": "missing_topics",
+      "title": "Business Process Reengineering and ERP Architecture",
+      "path": "/content/courses/ISY02/notes/missing_topics/business_process_reengineering_and_erp_architecture.md",
+      "sourceRef": "missing_topics/business_process_reengineering_and_erp_architecture.md",
+      "bytes": 3436,
+      "priority": "high"
+    },
+    {
+      "slug": "customization_integration_and_change_management",
+      "kind": "missing_topics",
+      "title": "Customisation, Integration and Change Management",
+      "path": "/content/courses/ISY02/notes/missing_topics/customization_integration_and_change_management.md",
+      "sourceRef": "missing_topics/customization_integration_and_change_management.md",
+      "bytes": 3596,
+      "priority": "high"
+    },
+    {
+      "slug": "enterprise_systems_and_erp_modules",
+      "kind": "missing_topics",
+      "title": "Enterprise Systems and ERP Modules",
+      "path": "/content/courses/ISY02/notes/missing_topics/enterprise_systems_and_erp_modules.md",
+      "sourceRef": "missing_topics/enterprise_systems_and_erp_modules.md",
+      "bytes": 3413,
+      "priority": "high"
+    },
+    {
+      "slug": "erp_ebusiness_postimplementation_and_odoo_practice",
+      "kind": "missing_topics",
+      "title": "ERP, E-Business, Post-Implementation and Odoo Practice",
+      "path": "/content/courses/ISY02/notes/missing_topics/erp_ebusiness_postimplementation_and_odoo_practice.md",
+      "sourceRef": "missing_topics/erp_ebusiness_postimplementation_and_odoo_practice.md",
+      "bytes": 3521,
+      "priority": "high"
+    },
+    {
+      "slug": "erp_selection_and_implementation_lifecycle",
+      "kind": "missing_topics",
+      "title": "ERP Selection and Implementation Life Cycle",
+      "path": "/content/courses/ISY02/notes/missing_topics/erp_selection_and_implementation_lifecycle.md",
+      "sourceRef": "missing_topics/erp_selection_and_implementation_lifecycle.md",
+      "bytes": 3485,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "ISY02 Enterprise Resource Planning Systems — Official VU Lecture Playlists",
+      "path": "/content/courses/ISY02/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 180,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 6,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 37
+  }
+}

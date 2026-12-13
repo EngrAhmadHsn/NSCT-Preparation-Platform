@@ -1,0 +1,140 @@
+{
+  "courseId": "AI03",
+  "nsctTitle": "Natural Language Processing",
+  "programme": "BS Artificial Intelligence",
+  "section": "II",
+  "appendix": "B",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Artificial Neural Networks & Deep Learning",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Understand techniques for information retrieval, language translation, and text classification."
+    },
+    {
+      "id": "CLO-2",
+      "text": "Understand the advantages of using standard corpora. Identify examples of current corpora for a variety of NLP tasks."
+    },
+    {
+      "id": "CLO-3",
+      "text": "Understand and contrast deterministic and stochastic grammars, providing examples to show the adequacy of each"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Solve classic and stochastic algorithms for parsing natural language."
+    }
+  ],
+  "outline": "Introduction & History of NLP, Parsing algorithms, Basic Text Processing, Minimum Edit Distance, Language Modeling, Spelling Correction, Text Classification, Deterministic and stochastic grammars, CFGs, Representing meaning /Semantics, Semantic roles, Semantics and Vector models, Sentiment Analysis, Temporal representations, Corpus-based methods, N-grams and HMMs, Smoothing and backoff, POS tagging and morphology, Information retrieval, Vector space model, Precision and recall, Information extraction, Relation Extraction (dependency, constituency grammar), Language translation, Text classification, categorization, Bag of words model, Question and Answering, Text Summarization",
+  "outlineTopics": [
+    "Introduction & History of NLP",
+    "Parsing algorithms",
+    "Basic Text Processing",
+    "Minimum Edit Distance",
+    "Language Modeling",
+    "Spelling Correction",
+    "Text Classification",
+    "Deterministic and stochastic grammars",
+    "CFGs",
+    "Representing meaning /Semantics",
+    "Semantic roles",
+    "Semantics and Vector models",
+    "Sentiment Analysis",
+    "Temporal representations",
+    "Corpus-based methods",
+    "N-grams and HMMs",
+    "Smoothing and backoff",
+    "POS tagging and morphology",
+    "Information retrieval",
+    "Vector space model",
+    "Precision and recall",
+    "Information extraction",
+    "Relation Extraction (dependency",
+    "constituency grammar)",
+    "Language translation",
+    "Text classification",
+    "categorization",
+    "Bag of words model",
+    "Question and Answering",
+    "Text Summarization"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "AI03_Natural_Language_Processing",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "grammars_parsing_and_semantics",
+      "kind": "missing_topics",
+      "title": "Grammars, Parsing, and Semantics",
+      "path": "/content/courses/AI03/notes/missing_topics/grammars_parsing_and_semantics.md",
+      "sourceRef": "missing_topics/grammars_parsing_and_semantics.md",
+      "bytes": 4443,
+      "priority": "high"
+    },
+    {
+      "slug": "information_retrieval_and_extraction",
+      "kind": "missing_topics",
+      "title": "Information Retrieval and Extraction",
+      "path": "/content/courses/AI03/notes/missing_topics/information_retrieval_and_extraction.md",
+      "sourceRef": "missing_topics/information_retrieval_and_extraction.md",
+      "bytes": 4725,
+      "priority": "high"
+    },
+    {
+      "slug": "language_modeling_and_sequence_models",
+      "kind": "missing_topics",
+      "title": "Language Modeling and Sequence Models",
+      "path": "/content/courses/AI03/notes/missing_topics/language_modeling_and_sequence_models.md",
+      "sourceRef": "missing_topics/language_modeling_and_sequence_models.md",
+      "bytes": 4125,
+      "priority": "high"
+    },
+    {
+      "slug": "machine_translation_and_modern_nlp",
+      "kind": "missing_topics",
+      "title": "Machine Translation and Modern NLP",
+      "path": "/content/courses/AI03/notes/missing_topics/machine_translation_and_modern_nlp.md",
+      "sourceRef": "missing_topics/machine_translation_and_modern_nlp.md",
+      "bytes": 4928,
+      "priority": "high"
+    },
+    {
+      "slug": "nlp_foundations_and_text_processing",
+      "kind": "missing_topics",
+      "title": "NLP Foundations and Text Processing",
+      "path": "/content/courses/AI03/notes/missing_topics/nlp_foundations_and_text_processing.md",
+      "sourceRef": "missing_topics/nlp_foundations_and_text_processing.md",
+      "bytes": 4083,
+      "priority": "high"
+    },
+    {
+      "slug": "text_classification_and_sentiment",
+      "kind": "missing_topics",
+      "title": "Text Classification and Sentiment",
+      "path": "/content/courses/AI03/notes/missing_topics/text_classification_and_sentiment.md",
+      "sourceRef": "missing_topics/text_classification_and_sentiment.md",
+      "bytes": 4416,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "AI03 Natural Language Processing — Official VU Lecture Playlists",
+      "path": "/content/courses/AI03/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 170,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 7,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 51
+  }
+}

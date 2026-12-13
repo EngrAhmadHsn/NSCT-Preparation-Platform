@@ -1,0 +1,737 @@
+{
+  "generatedAt": "2026-12-12T21:27:24.115Z",
+  "sourceRepo": "EngrAhmadHsn/NSCT-Course-Content",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "courseCount": 40,
+  "totals": {
+    "chapters": 997,
+    "notes": 217,
+    "supplements": 942,
+    "mcqs": 9241,
+    "mcqsWithAnswer": 3904,
+    "chunks": 36950,
+    "bytes": 3113375639
+  },
+  "courses": [
+    {
+      "courseId": "CORE01",
+      "nsctTitle": "Programming Fundamentals",
+      "programme": "Computing Core",
+      "section": "I",
+      "vuCode": "CS201",
+      "vuTitle": "Introduction to Programming",
+      "folder": "CS201_Programming_Fundamentals",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 45,
+        "notes": 5,
+        "supplements": 60,
+        "mcqs": 141,
+        "mcqsWithAnswer": 32,
+        "chunks": 2601
+      }
+    },
+    {
+      "courseId": "CORE02",
+      "nsctTitle": "Object Oriented Programming",
+      "programme": "Computing Core",
+      "section": "I",
+      "vuCode": "CS304",
+      "vuTitle": "Object Oriented Programming",
+      "folder": "CS304_Object_Oriented_Programming",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 45,
+        "notes": 3,
+        "supplements": 58,
+        "mcqs": 403,
+        "mcqsWithAnswer": 78,
+        "chunks": 1422
+      }
+    },
+    {
+      "courseId": "CORE03",
+      "nsctTitle": "Database Systems",
+      "programme": "Computing Core",
+      "section": "I",
+      "vuCode": "CS403",
+      "vuTitle": "Database Management System",
+      "folder": "CS403_Database_Systems",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 44,
+        "notes": 2,
+        "supplements": 59,
+        "mcqs": 587,
+        "mcqsWithAnswer": 198,
+        "chunks": 1836
+      }
+    },
+    {
+      "courseId": "CORE04",
+      "nsctTitle": "Data Structures",
+      "programme": "Computing Core",
+      "section": "I",
+      "vuCode": "CS301",
+      "vuTitle": "Data Structures",
+      "folder": "CS301_Data_Structures",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 45,
+        "notes": 12,
+        "supplements": 60,
+        "mcqs": 156,
+        "mcqsWithAnswer": 78,
+        "chunks": 2604
+      }
+    },
+    {
+      "courseId": "CORE05",
+      "nsctTitle": "Information Security",
+      "programme": "Computing Core",
+      "section": "I",
+      "vuCode": "CS205",
+      "vuTitle": "Information Security",
+      "folder": "CS205_Information_Security",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 234,
+        "notes": 3,
+        "supplements": 34,
+        "mcqs": 69,
+        "mcqsWithAnswer": 8,
+        "chunks": 3191
+      }
+    },
+    {
+      "courseId": "CORE06",
+      "nsctTitle": "Artificial Intelligence",
+      "programme": "Computing Core",
+      "section": "I",
+      "vuCode": "CS607",
+      "vuTitle": "Artificial Intelligence",
+      "folder": "CS607_Artificial_Intelligence",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 4,
+        "notes": 2,
+        "supplements": 36,
+        "mcqs": 401,
+        "mcqsWithAnswer": 160,
+        "chunks": 562
+      }
+    },
+    {
+      "courseId": "CORE07",
+      "nsctTitle": "Computer Networks",
+      "programme": "Computing Core",
+      "section": "I",
+      "vuCode": "CS610",
+      "vuTitle": "Computer Networks",
+      "folder": "CS610_Computer_Networks",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 45,
+        "notes": 4,
+        "supplements": 52,
+        "mcqs": 530,
+        "mcqsWithAnswer": 358,
+        "chunks": 1070
+      }
+    },
+    {
+      "courseId": "CORE08",
+      "nsctTitle": "Software Engineering",
+      "programme": "Computing Core",
+      "section": "I",
+      "vuCode": "CS504",
+      "vuTitle": "Software Engineering – I",
+      "folder": "CS504_Software_Engineering",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 35,
+        "notes": 2,
+        "supplements": 52,
+        "mcqs": 1039,
+        "mcqsWithAnswer": 543,
+        "chunks": 1529
+      }
+    },
+    {
+      "courseId": "CORE09",
+      "nsctTitle": "Operating Systems",
+      "programme": "Computing Core",
+      "section": "I",
+      "vuCode": "CS604",
+      "vuTitle": "Operating Systems",
+      "folder": "CS604_Operating_Systems",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 44,
+        "notes": 2,
+        "supplements": 51,
+        "mcqs": 637,
+        "mcqsWithAnswer": 191,
+        "chunks": 917
+      }
+    },
+    {
+      "courseId": "CORE10",
+      "nsctTitle": "Analysis Of Algorithms",
+      "programme": "Computing Core",
+      "section": "I",
+      "vuCode": "CS502",
+      "vuTitle": "Fundamentals of Algorithms",
+      "folder": "CS502_Analysis_Of_Algorithms",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 9,
+        "notes": 3,
+        "supplements": 81,
+        "mcqs": 1941,
+        "mcqsWithAnswer": 837,
+        "chunks": 790
+      }
+    },
+    {
+      "courseId": "AI01",
+      "nsctTitle": "Machine Learning",
+      "programme": "BS Artificial Intelligence",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "AI01_Machine_Learning",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 6,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 44
+      }
+    },
+    {
+      "courseId": "AI02",
+      "nsctTitle": "Artificial Neural Networks & Deep Learning",
+      "programme": "BS Artificial Intelligence",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "AI02_Artificial_Neural_Networks_Deep_Learning",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 7,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 58
+      }
+    },
+    {
+      "courseId": "AI03",
+      "nsctTitle": "Natural Language Processing",
+      "programme": "BS Artificial Intelligence",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "AI03_Natural_Language_Processing",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 7,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 51
+      }
+    },
+    {
+      "courseId": "BI01",
+      "nsctTitle": "Evolutionary Biology",
+      "programme": "BS Bioinformatics",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "BI01_Evolutionary_Biology",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 6,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 41
+      }
+    },
+    {
+      "courseId": "BI02",
+      "nsctTitle": "Intro To Bioinformatics & Computational Biology",
+      "programme": "BS Bioinformatics",
+      "section": "II",
+      "vuCode": "BIF101",
+      "vuTitle": "Introduction to Bioinformatics",
+      "folder": "BIF101_Intro_To_Bioinformatics_Computational_Biology",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 36,
+        "notes": 1,
+        "supplements": 25,
+        "mcqs": 4,
+        "mcqsWithAnswer": 0,
+        "chunks": 767
+      }
+    },
+    {
+      "courseId": "BI03",
+      "nsctTitle": "Fundamentals Of Genetics",
+      "programme": "BS Bioinformatics",
+      "section": "II",
+      "vuCode": "BIO301",
+      "vuTitle": "Essentials of Genetics",
+      "folder": "BIO301_Fundamentals_Of_Genetics",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 163,
+        "notes": 3,
+        "supplements": 43,
+        "mcqs": 10,
+        "mcqsWithAnswer": 1,
+        "chunks": 664
+      }
+    },
+    {
+      "courseId": "CE01",
+      "nsctTitle": "Digital Logic Design",
+      "programme": "BS Computer Engineering",
+      "section": "II",
+      "vuCode": "CS302",
+      "vuTitle": "Digital Logic Design",
+      "folder": "CS302_Digital_Logic_Design",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 9,
+        "notes": 3,
+        "supplements": 59,
+        "mcqs": 491,
+        "mcqsWithAnswer": 67,
+        "chunks": 3079
+      }
+    },
+    {
+      "courseId": "CE02",
+      "nsctTitle": "Computer Architecture",
+      "programme": "BS Computer Engineering",
+      "section": "II",
+      "vuCode": "CS401",
+      "vuTitle": "Computer Architecture & Assembly Language Programming",
+      "folder": "CS401_Computer_Architecture_CE02",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 17,
+        "notes": 15,
+        "supplements": 36,
+        "mcqs": 572,
+        "mcqsWithAnswer": 285,
+        "chunks": 1005
+      }
+    },
+    {
+      "courseId": "CE03",
+      "nsctTitle": "Signals & Systems",
+      "programme": "BS Computer Engineering",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "CE03_Signals_Systems",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 6,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 34
+      }
+    },
+    {
+      "courseId": "CS01",
+      "nsctTitle": "Theory Of Automata & Formal Languages",
+      "programme": "BS Computer Science",
+      "section": "II",
+      "vuCode": "CS402",
+      "vuTitle": "Theory of Automata",
+      "folder": "CS402_Theory_Of_Automata_Formal_Languages",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 45,
+        "notes": 4,
+        "supplements": 42,
+        "mcqs": 251,
+        "mcqsWithAnswer": 148,
+        "chunks": 1137
+      }
+    },
+    {
+      "courseId": "CS02",
+      "nsctTitle": "Computer Architecture",
+      "programme": "BS Computer Science",
+      "section": "II",
+      "vuCode": "CS401",
+      "vuTitle": "Computer Architecture & Assembly Language Programming",
+      "folder": "CS401_Computer_Architecture",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 17,
+        "notes": 15,
+        "supplements": 67,
+        "mcqs": 650,
+        "mcqsWithAnswer": 237,
+        "chunks": 2305
+      }
+    },
+    {
+      "courseId": "CS03",
+      "nsctTitle": "Parallel And Distributed Computing",
+      "programme": "BS Computer Science",
+      "section": "II",
+      "vuCode": "CS621",
+      "vuTitle": "Parallel and Distributed Computing",
+      "folder": "CS621_Parallel_And_Distributed_Computing",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 15,
+        "notes": 8,
+        "supplements": 2,
+        "mcqs": 70,
+        "mcqsWithAnswer": 0,
+        "chunks": 565
+      }
+    },
+    {
+      "courseId": "CY01",
+      "nsctTitle": "Network Security",
+      "programme": "BS Cyber Security",
+      "section": "II",
+      "vuCode": "CS315",
+      "vuTitle": "Network Security",
+      "folder": "CS315_Network_Security",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 0,
+        "notes": 5,
+        "supplements": 2,
+        "mcqs": 236,
+        "mcqsWithAnswer": 178,
+        "chunks": 3430
+      }
+    },
+    {
+      "courseId": "CY02",
+      "nsctTitle": "Secure Software Design And Development",
+      "programme": "BS Cyber Security",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "CY02_Secure_Software_Design_And_Development",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 15,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 121
+      }
+    },
+    {
+      "courseId": "CY03",
+      "nsctTitle": "Digital Forensics",
+      "programme": "BS Cyber Security",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "CY03_Digital_Forensics",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 8,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 53
+      }
+    },
+    {
+      "courseId": "DS01",
+      "nsctTitle": "Data Mining",
+      "programme": "BS Data Science",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "DS01_Data_Mining",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 5,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 39
+      }
+    },
+    {
+      "courseId": "DS02",
+      "nsctTitle": "Data Visualization",
+      "programme": "BS Data Science",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "DS02_Data_Visualization",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 8,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 62
+      }
+    },
+    {
+      "courseId": "DS03",
+      "nsctTitle": "Big Data Analytics",
+      "programme": "BS Data Science",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "DS03_Big_Data_Analytics",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 5,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 30
+      }
+    },
+    {
+      "courseId": "ISY01",
+      "nsctTitle": "System Analysis",
+      "programme": "BS Information Systems",
+      "section": "II",
+      "vuCode": "CS507",
+      "vuTitle": "Information System",
+      "folder": "CS507_System_Analysis",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 45,
+        "notes": 1,
+        "supplements": 50,
+        "mcqs": 406,
+        "mcqsWithAnswer": 143,
+        "chunks": 1411
+      }
+    },
+    {
+      "courseId": "ISY02",
+      "nsctTitle": "Enterprise Resource Planning Systems",
+      "programme": "BS Information Systems",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "ISY02_Enterprise_Resource_Planning_Systems",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 6,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 37
+      }
+    },
+    {
+      "courseId": "ISY03",
+      "nsctTitle": "Management Of Information Systems",
+      "programme": "BS Information Systems",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "ISY03_Management_Of_Information_Systems",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 6,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 38
+      }
+    },
+    {
+      "courseId": "IT01",
+      "nsctTitle": "Web Technologies",
+      "programme": "BS Information Technology",
+      "section": "II",
+      "vuCode": "CS506",
+      "vuTitle": "Web Design and Development",
+      "folder": "CS506_Web_Technologies",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 45,
+        "notes": 6,
+        "supplements": 54,
+        "mcqs": 361,
+        "mcqsWithAnswer": 131,
+        "chunks": 1379
+      }
+    },
+    {
+      "courseId": "IT02",
+      "nsctTitle": "Db Administration & Management",
+      "programme": "BS Information Technology",
+      "section": "II",
+      "vuCode": "CS409",
+      "vuTitle": "Introduction to Database Administration",
+      "folder": "CS409_Db_Administration_Management",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 0,
+        "notes": 4,
+        "supplements": 8,
+        "mcqs": 27,
+        "mcqsWithAnswer": 2,
+        "chunks": 2225
+      }
+    },
+    {
+      "courseId": "IT03",
+      "nsctTitle": "System & Network Administration",
+      "programme": "BS Information Technology",
+      "section": "II",
+      "vuCode": "IT601",
+      "vuTitle": "System and Network Administration",
+      "folder": "IT601_System_Network_Administration",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 0,
+        "notes": 3,
+        "supplements": 5,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 974
+      }
+    },
+    {
+      "courseId": "MG01",
+      "nsctTitle": "Mobile Multimedia",
+      "programme": "BS Multimedia & Gaming",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "MG01_Mobile_Multimedia",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 4,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 24
+      }
+    },
+    {
+      "courseId": "MG02",
+      "nsctTitle": "Game Design And Development",
+      "programme": "BS Multimedia & Gaming",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "MG02_Game_Design_And_Development",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 6,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 36
+      }
+    },
+    {
+      "courseId": "MG03",
+      "nsctTitle": "Video Production Techniques",
+      "programme": "BS Multimedia & Gaming",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "MG03_Video_Production_Techniques",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 5,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 37
+      }
+    },
+    {
+      "courseId": "SE01",
+      "nsctTitle": "Software Construction & Development",
+      "programme": "BS Software Engineering",
+      "section": "II",
+      "vuCode": null,
+      "vuTitle": null,
+      "folder": "SE01_Software_Construction_Development",
+      "hasHandout": false,
+      "counts": {
+        "chapters": 0,
+        "notes": 5,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 45
+      }
+    },
+    {
+      "courseId": "SE02",
+      "nsctTitle": "Software Quality Engineering",
+      "programme": "BS Software Engineering",
+      "section": "II",
+      "vuCode": "CS611",
+      "vuTitle": "Software Quality Engineering",
+      "folder": "CS611_Software_Quality_Engineering",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 10,
+        "notes": 4,
+        "supplements": 6,
+        "mcqs": 259,
+        "mcqsWithAnswer": 229,
+        "chunks": 296
+      }
+    },
+    {
+      "courseId": "SE03",
+      "nsctTitle": "Software Requirement Engineering",
+      "programme": "BS Software Engineering",
+      "section": "II",
+      "vuCode": "CS708",
+      "vuTitle": "Software Requirement Engineering",
+      "folder": "CS708_Software_Requirement_Engineering",
+      "hasHandout": true,
+      "counts": {
+        "chapters": 45,
+        "notes": 2,
+        "supplements": 0,
+        "mcqs": 0,
+        "mcqsWithAnswer": 0,
+        "chunks": 441
+      }
+    }
+  ]
+}

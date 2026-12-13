@@ -1,0 +1,114 @@
+{
+  "courseId": "CE03",
+  "nsctTitle": "Signals & Systems",
+  "programme": "BS Computer Engineering",
+  "section": "II",
+  "appendix": "K",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Classify and represent continuous- and discrete-time signals and systems"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Analyze LTI systems using convolution"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Apply Fourier and Laplace/Z transforms to signals and systems"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Simulate signals and systems using computational tools"
+    }
+  ],
+  "outline": "Signal classification and basic operations, system properties (linearity, time invariance, causality, stability), LTI systems and convolution, Fourier series and Fourier transform, Laplace transform, sampling theorem, discrete-time signals and systems, Z-transform, frequency response, simulation with MATLAB or Python.",
+  "outlineTopics": [
+    "Signal classification and basic operations",
+    "system properties (linearity",
+    "time invariance",
+    "causality",
+    "stability)",
+    "LTI systems and convolution",
+    "Fourier series and Fourier transform",
+    "Laplace transform",
+    "sampling theorem",
+    "discrete-time signals and systems",
+    "Z-transform",
+    "frequency response",
+    "simulation with MATLAB or Python"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "CE03_Signals_Systems",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "fourier_series_and_transform",
+      "kind": "missing_topics",
+      "title": "Fourier Series and Fourier Transform",
+      "path": "/content/courses/CE03/notes/missing_topics/fourier_series_and_transform.md",
+      "sourceRef": "missing_topics/fourier_series_and_transform.md",
+      "bytes": 3805,
+      "priority": "high"
+    },
+    {
+      "slug": "laplace_z_and_frequency_response",
+      "kind": "missing_topics",
+      "title": "Laplace, Z-Transform, and Frequency Response",
+      "path": "/content/courses/CE03/notes/missing_topics/laplace_z_and_frequency_response.md",
+      "sourceRef": "missing_topics/laplace_z_and_frequency_response.md",
+      "bytes": 4042,
+      "priority": "high"
+    },
+    {
+      "slug": "sampling_and_discrete_time_systems",
+      "kind": "missing_topics",
+      "title": "Sampling and Discrete-Time Systems",
+      "path": "/content/courses/CE03/notes/missing_topics/sampling_and_discrete_time_systems.md",
+      "sourceRef": "missing_topics/sampling_and_discrete_time_systems.md",
+      "bytes": 3200,
+      "priority": "high"
+    },
+    {
+      "slug": "signals_systems_and_lti_convolution",
+      "kind": "missing_topics",
+      "title": "Signals, Systems, and LTI Convolution",
+      "path": "/content/courses/CE03/notes/missing_topics/signals_systems_and_lti_convolution.md",
+      "sourceRef": "missing_topics/signals_systems_and_lti_convolution.md",
+      "bytes": 3650,
+      "priority": "high"
+    },
+    {
+      "slug": "simulation_with_matlab_python",
+      "kind": "missing_topics",
+      "title": "Simulation with MATLAB and Python",
+      "path": "/content/courses/CE03/notes/missing_topics/simulation_with_matlab_python.md",
+      "sourceRef": "missing_topics/simulation_with_matlab_python.md",
+      "bytes": 3387,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CE03 Signals Systems — Official VU Lecture Playlists",
+      "path": "/content/courses/CE03/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 158,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 6,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 34
+  }
+}

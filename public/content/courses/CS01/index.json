@@ -1,0 +1,897 @@
+{
+  "courseId": "CS01",
+  "nsctTitle": "Theory Of Automata & Formal Languages",
+  "programme": "BS Computer Science",
+  "section": "II",
+  "appendix": "E",
+  "creditHours": "3(3-0)",
+  "prerequisites": "None",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain and manipulate the different concepts in automata theory and formal languages such as formal proofs, automata, regular expressions, Turing machines etc."
+    },
+    {
+      "id": "CLO-2",
+      "text": "Prove properties of languages, grammars and automata with rigorously formal mathematical methods"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Design of automata, RE and CFG"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Transform between equivalent NFAs, DFAs and REs"
+    },
+    {
+      "id": "CLO-5",
+      "text": "Define Turing machines performing simple tasks"
+    },
+    {
+      "id": "CLO-6",
+      "text": "Differentiate and manipulate formal descriptions of languages, automata and grammars with focus on regular and context-free languages, finite automata and regular expressions."
+    }
+  ],
+  "outline": "Finite State Models: Language definitions preliminaries, Regular expressions/Regular languages, Finite automata Pumping lemma and non-regular language. Grammars and PDA: CFGs, Derivations, derivation trees and ambiguity, Simplifying CFLs, Normal form grammars and parsing, Decidability, Context sensitive languages, Turing machines, Post machine, Variations on TM, TM encoding, Universal Turing Machine, Defining Computers by TMs.",
+  "outlineTopics": [
+    "Finite State Models: Language definitions preliminaries",
+    "Regular expressions/Regular languages",
+    "Finite automata Pumping lemma and non-regular language. Grammars and PDA: CFGs",
+    "Derivations",
+    "derivation trees and ambiguity",
+    "Simplifying CFLs",
+    "Normal form grammars and parsing",
+    "Decidability",
+    "Context sensitive languages",
+    "Turing machines",
+    "Post machine",
+    "Variations on TM",
+    "TM encoding",
+    "Universal Turing Machine",
+    "Defining Computers by TMs"
+  ],
+  "vuCode": "CS402",
+  "vuTitle": "Theory of Automata",
+  "folder": "CS402_Theory_Of_Automata_Formal_Languages",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/full_handout.pdf",
+    "bytes": 2695469,
+    "pages": 187
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Lecture_01.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_01_Lecture_01.pdf",
+      "bytes": 1067898,
+      "pages": 5,
+      "preview": "Introduction to Computer Theory Chapter 2"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Lecture_02.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_02_Lecture_02.pdf",
+      "bytes": 1027326,
+      "pages": 3,
+      "preview": "Theory of Automata Chapter 3"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Lecture_03.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_03_Lecture_03.pdf",
+      "bytes": 1003288,
+      "pages": 2,
+      "preview": "Introduction to Computer Theory Chapter 4"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Lecture_04.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_04_Lecture_04.pdf",
+      "bytes": 1044342,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 4, 5"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Lecture_05.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_05_Lecture_05.pdf",
+      "bytes": 1050535,
+      "pages": 3,
+      "preview": "Introduction to Computer Theory Chapter 5"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Lecture_06.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_06_Lecture_06.pdf",
+      "bytes": 1052003,
+      "pages": 3,
+      "preview": "Lecture N0. 6 Chapter 5"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Lecture_07.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_07_Lecture_07.pdf",
+      "bytes": 1054040,
+      "pages": 3,
+      "preview": "Introduction to Computer Theory Chapter 5, 6"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Lecture_08.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_08_Lecture_08.pdf",
+      "bytes": 1040910,
+      "pages": 3,
+      "preview": "Lecture N0. 8 Chapter 6"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Lecture_09.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_09_Lecture_09.pdf",
+      "bytes": 1045182,
+      "pages": 4,
+      "preview": "Lecture N0. 9 Chapter 6"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Lecture_10.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_10_Lecture_10.pdf",
+      "bytes": 1044178,
+      "pages": 3,
+      "preview": "Introduction to Computer Theory Chapter 6, 7"
+    },
+    {
+      "n": 11,
+      "lecture": 11,
+      "file": "chapters/Chapter_11_Lecture_11.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_11_Lecture_11.pdf",
+      "bytes": 1055379,
+      "pages": 5,
+      "preview": "Introduction to Computer Theory Chapter 7"
+    },
+    {
+      "n": 12,
+      "lecture": 12,
+      "file": "chapters/Chapter_12_Lecture_12.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_12_Lecture_12.pdf",
+      "bytes": 1067391,
+      "pages": 5,
+      "preview": "Introduction to Computer Theory Chapter 7"
+    },
+    {
+      "n": 13,
+      "lecture": 13,
+      "file": "chapters/Chapter_13_Lecture_13.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_13_Lecture_13.pdf",
+      "bytes": 1080006,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 7"
+    },
+    {
+      "n": 14,
+      "lecture": 14,
+      "file": "chapters/Chapter_14_Lecture_14.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_14_Lecture_14.pdf",
+      "bytes": 1064375,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 7"
+    },
+    {
+      "n": 15,
+      "lecture": 15,
+      "file": "chapters/Chapter_15_Lecture_15.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_15_Lecture_15.pdf",
+      "bytes": 1048508,
+      "pages": 3,
+      "preview": "Theory of Automata Chapter 7"
+    },
+    {
+      "n": 16,
+      "lecture": 16,
+      "file": "chapters/Chapter_16_Lecture_16.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_16_Lecture_16.pdf",
+      "bytes": 1060951,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 7"
+    },
+    {
+      "n": 17,
+      "lecture": 17,
+      "file": "chapters/Chapter_17_Lecture_17.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_17_Lecture_17.pdf",
+      "bytes": 1056653,
+      "pages": 4,
+      "preview": "Theory of Automata Chapter 7"
+    },
+    {
+      "n": 18,
+      "lecture": 18,
+      "file": "chapters/Chapter_18_Lecture_18.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_18_Lecture_18.pdf",
+      "bytes": 1088101,
+      "pages": 5,
+      "preview": "Introduction to Computer Theory Chapter 7"
+    },
+    {
+      "n": 19,
+      "lecture": 19,
+      "file": "chapters/Chapter_19_Lecture_19.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_19_Lecture_19.pdf",
+      "bytes": 1055843,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 7"
+    },
+    {
+      "n": 20,
+      "lecture": 20,
+      "file": "chapters/Chapter_20_Lecture_20.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_20_Lecture_20.pdf",
+      "bytes": 1043441,
+      "pages": 3,
+      "preview": "Introduction to Computer Theory Chapter 8"
+    },
+    {
+      "n": 21,
+      "lecture": 21,
+      "file": "chapters/Chapter_21_Lecture_21.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_21_Lecture_21.pdf",
+      "bytes": 1058520,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 8"
+    },
+    {
+      "n": 22,
+      "lecture": 22,
+      "file": "chapters/Chapter_22_Lecture_22.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_22_Lecture_22.pdf",
+      "bytes": 1068545,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 8"
+    },
+    {
+      "n": 23,
+      "lecture": 23,
+      "file": "chapters/Chapter_23_Lecture_23.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_23_Lecture_23.pdf",
+      "bytes": 1050224,
+      "pages": 3,
+      "preview": "Theory of Automata Chapter 8"
+    },
+    {
+      "n": 24,
+      "lecture": 24,
+      "file": "chapters/Chapter_24_Lecture_24.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_24_Lecture_24.pdf",
+      "bytes": 1058184,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 9"
+    },
+    {
+      "n": 25,
+      "lecture": 25,
+      "file": "chapters/Chapter_25_Lecture_25.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_25_Lecture_25.pdf",
+      "bytes": 1076296,
+      "pages": 5,
+      "preview": "Introduction to Computer Theory Chapter 9,10"
+    },
+    {
+      "n": 26,
+      "lecture": 26,
+      "file": "chapters/Chapter_26_Lecture_26.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_26_Lecture_26.pdf",
+      "bytes": 1054049,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 10"
+    },
+    {
+      "n": 27,
+      "lecture": 27,
+      "file": "chapters/Chapter_27_Lecture_27.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_27_Lecture_27.pdf",
+      "bytes": 1040811,
+      "pages": 3,
+      "preview": "Introduction to Computer Theory Chapter 10"
+    },
+    {
+      "n": 28,
+      "lecture": 28,
+      "file": "chapters/Chapter_28_Lecture_28.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_28_Lecture_28.pdf",
+      "bytes": 1051008,
+      "pages": 3,
+      "preview": "Introduction to Computer Theory Chapter 10"
+    },
+    {
+      "n": 29,
+      "lecture": 29,
+      "file": "chapters/Chapter_29_Lecture_29.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_29_Lecture_29.pdf",
+      "bytes": 1084392,
+      "pages": 5,
+      "preview": "Introduction to Computer Theory Chapter 10, 11"
+    },
+    {
+      "n": 30,
+      "lecture": 30,
+      "file": "chapters/Chapter_30_Lecture_30.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_30_Lecture_30.pdf",
+      "bytes": 1078076,
+      "pages": 5,
+      "preview": "Introduction to Computer Theory Chapter 11,12"
+    },
+    {
+      "n": 31,
+      "lecture": 31,
+      "file": "chapters/Chapter_31_Lecture_31.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_31_Lecture_31.pdf",
+      "bytes": 1057163,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 12"
+    },
+    {
+      "n": 32,
+      "lecture": 32,
+      "file": "chapters/Chapter_32_Lecture_32.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_32_Lecture_32.pdf",
+      "bytes": 1039418,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 12"
+    },
+    {
+      "n": 33,
+      "lecture": 33,
+      "file": "chapters/Chapter_33_Lecture_33.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_33_Lecture_33.pdf",
+      "bytes": 1041183,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 12"
+    },
+    {
+      "n": 34,
+      "lecture": 34,
+      "file": "chapters/Chapter_34_Lecture_34.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_34_Lecture_34.pdf",
+      "bytes": 1045768,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 12,13"
+    },
+    {
+      "n": 35,
+      "lecture": 35,
+      "file": "chapters/Chapter_35_Lecture_35.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_35_Lecture_35.pdf",
+      "bytes": 1060342,
+      "pages": 4,
+      "preview": "Lecture N0. 35 Chapter 13"
+    },
+    {
+      "n": 36,
+      "lecture": 36,
+      "file": "chapters/Chapter_36_Lecture_36.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_36_Lecture_36.pdf",
+      "bytes": 1060023,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 13,14"
+    },
+    {
+      "n": 37,
+      "lecture": 37,
+      "file": "chapters/Chapter_37_Lecture_37.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_37_Lecture_37.pdf",
+      "bytes": 1067522,
+      "pages": 5,
+      "preview": "Introduction to Computer Theory Chapter 14"
+    },
+    {
+      "n": 38,
+      "lecture": 38,
+      "file": "chapters/Chapter_38_Lecture_38.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_38_Lecture_38.pdf",
+      "bytes": 1085733,
+      "pages": 6,
+      "preview": "Introduction to Computer Theory Chapter 14"
+    },
+    {
+      "n": 39,
+      "lecture": 39,
+      "file": "chapters/Chapter_39_Lecture_39.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_39_Lecture_39.pdf",
+      "bytes": 1062768,
+      "pages": 5,
+      "preview": "Introduction to Computer Theory Chapter 15"
+    },
+    {
+      "n": 40,
+      "lecture": 40,
+      "file": "chapters/Chapter_40_Lecture_40.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_40_Lecture_40.pdf",
+      "bytes": 1051975,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 15"
+    },
+    {
+      "n": 41,
+      "lecture": 41,
+      "file": "chapters/Chapter_41_Lecture_41.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_41_Lecture_41.pdf",
+      "bytes": 1053966,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 15"
+    },
+    {
+      "n": 42,
+      "lecture": 42,
+      "file": "chapters/Chapter_42_Lecture_42.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_42_Lecture_42.pdf",
+      "bytes": 1050675,
+      "pages": 4,
+      "preview": "Introduction to Computer Theory Chapter 15"
+    },
+    {
+      "n": 43,
+      "lecture": 43,
+      "file": "chapters/Chapter_43_Lecture_43.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_43_Lecture_43.pdf",
+      "bytes": 1070601,
+      "pages": 7,
+      "preview": "Introduction to Computer Theory Chapter 16"
+    },
+    {
+      "n": 44,
+      "lecture": 44,
+      "file": "chapters/Chapter_44_Lecture_44.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_44_Lecture_44.pdf",
+      "bytes": 1068076,
+      "pages": 8,
+      "preview": "Introduction to Computer Theory Chapter 18"
+    },
+    {
+      "n": 45,
+      "lecture": 45,
+      "file": "chapters/Chapter_45_Lecture_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/chapters/Chapter_45_Lecture_45.pdf",
+      "bytes": 1106793,
+      "pages": 6,
+      "preview": "Introduction to Computer Theory Chapter 19"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "Post_machine",
+      "kind": "missing_topics",
+      "title": "Post Machine (Post's Formulation 1 / Post-Turing Machine)",
+      "path": "/content/courses/CS01/notes/missing_topics/Post_machine.md",
+      "sourceRef": "missing_topics/Post_machine.md",
+      "bytes": 5209,
+      "priority": "high"
+    },
+    {
+      "slug": "TM_encoding",
+      "kind": "missing_topics",
+      "title": "Encoding of Turing Machines (Standard Description and Description Number)",
+      "path": "/content/courses/CS01/notes/missing_topics/TM_encoding.md",
+      "sourceRef": "missing_topics/TM_encoding.md",
+      "bytes": 5556,
+      "priority": "high"
+    },
+    {
+      "slug": "Variations_on_TM",
+      "kind": "missing_topics",
+      "title": "Variations on the Turing Machine",
+      "path": "/content/courses/CS01/notes/missing_topics/Variations_on_TM.md",
+      "sourceRef": "missing_topics/Variations_on_TM.md",
+      "bytes": 5134,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS402 Theory of Automata — Official VU Lecture Playlists",
+      "path": "/content/courses/CS01/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 420,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS402_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/past-papers/CS402_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 5650202,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS402_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/past-papers/CS402_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
+      "bytes": 5665265,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS402_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/past-papers/CS402_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1293085,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS402_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/past-papers/CS402_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
+      "bytes": 1508601,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS402_Mid_Term_Papers_Subjective_Solved_Questions.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/past-papers/CS402_Mid_Term_Papers_Subjective_Solved_Questions.pdf",
+      "bytes": 599051,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS402_Mid_Term_Past_Paper_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/past-papers/CS402_Mid_Term_Past_Paper_1.pdf",
+      "bytes": 685398,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS402_Mid_Term_Past_Papers_Mega_File.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/past-papers/CS402_Mid_Term_Past_Papers_Mega_File.pdf",
+      "bytes": 736528,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/cs402_past_papers_2021_latest.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/past-papers/cs402_past_papers_2021_latest.pdf",
+      "bytes": 5865616,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS402_2_Quiz_1_24May2023_MIDS_by_MISS_MEHWISH.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/quizzes-mcqs/CS402_2_Quiz_1_24May2023_MIDS_by_MISS_MEHWISH.docx",
+      "bytes": 21710,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS402_2_Quiz_1_24May2023_MIDS_by_MISS_MEHWISH.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/quizzes-mcqs/CS402_2_Quiz_1_24May2023_MIDS_by_MISS_MEHWISH.pdf",
+      "bytes": 425468,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS402_Midterm_MCQS_Solved_With_References_By_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/quizzes-mcqs/CS402_Midterm_MCQS_Solved_With_References_By_Moaaz.pdf",
+      "bytes": 3029296,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS402_Quiz_1_Solved_by_VU_Answer.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/quizzes-mcqs/CS402_Quiz_1_Solved_by_VU_Answer.pdf",
+      "bytes": 485997,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS402_Quiz_1_by_Attiq_Kundi_UPDATED_on_25_05_2023.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/quizzes-mcqs/CS402_Quiz_1_by_Attiq_Kundi_UPDATED_on_25_05_2023.pdf",
+      "bytes": 1452976,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS402_Quiz_1_by_Attiq_Kundi_updated_on_22_06_2022.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/quizzes-mcqs/CS402_Quiz_1_by_Attiq_Kundi_updated_on_22_06_2022.pdf",
+      "bytes": 739087,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS402_Solved_Grand_Quiz_Spring_2021_Solved_By_Riz_Mughal.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/quizzes-mcqs/CS402_Solved_Grand_Quiz_Spring_2021_Solved_By_Riz_Mughal.pdf",
+      "bytes": 940474,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS402_TODAY_GRAND_QUIZ_2021_BY_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/quizzes-mcqs/CS402_TODAY_GRAND_QUIZ_2021_BY_JUNAID.pdf",
+      "bytes": 194360,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs402_2nd_quiz_FOR_MIDSOLVED.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/quizzes-mcqs/cs402_2nd_quiz_FOR_MIDSOLVED.pdf",
+      "bytes": 302744,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/cs402_solved_quiz_n0_1_with_reference_1.docx",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/quizzes-mcqs/cs402_solved_quiz_n0_1_with_reference_1.docx",
+      "bytes": 469392,
+      "ext": "docx",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS402_Midterm_Solved_Subjective_papers.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/short-notes/CS402_Midterm_Solved_Subjective_papers.doc",
+      "bytes": 631343,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS402_Short_Notes_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/short-notes/CS402_Short_Notes_1.pdf",
+      "bytes": 828680,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/cs402_Mid_term_Solved_Subjectives_With_References_by_EDUCATION_GATOR.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/short-notes/cs402_Mid_term_Solved_Subjectives_With_References_by_EDUCATION_GATOR.pdf",
+      "bytes": 5428022,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/cs402_Mid_term_Solved_Subjectives_With_References_by_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/short-notes/cs402_Mid_term_Solved_Subjectives_With_References_by_Moaaz.pdf",
+      "bytes": 1882622,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS402FinalTermSolvedMcqswithreferences2013PaperByMoaazUpDated.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/quizzes-mcqs/CS402FinalTermSolvedMcqswithreferences2013PaperByMoaazUpDated.doc",
+      "bytes": 429056,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS402FinalTermSolvedMcqswithreferencesByMoaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/quizzes-mcqs/CS402FinalTermSolvedMcqswithreferencesByMoaaz.pdf",
+      "bytes": 306845,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS402_Final_Term_Solved_MCQs_By_Hina_VUAnswer_com.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/quizzes-mcqs/CS402_Final_Term_Solved_MCQs_By_Hina_VUAnswer_com.pdf",
+      "bytes": 6868762,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS402_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/quizzes-mcqs/CS402_Final_Term_Solved_MCQs_By_JUNAID.pdf",
+      "bytes": 1636686,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS402_Final_Term_Solved_Mcqs_with_references_2013_Paper_By_Moaaz_UpDated.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/quizzes-mcqs/CS402_Final_Term_Solved_Mcqs_with_references_2013_Paper_By_Moaaz_UpDated.pdf",
+      "bytes": 2124563,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS402_Final_Term_Solved_Mcqs_with_references_By_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/quizzes-mcqs/CS402_Final_Term_Solved_Mcqs_with_references_By_Moaaz.pdf",
+      "bytes": 1459025,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS402_Quiz_3_4_by_Attiq_Kundi_updated_on_30_01_2023.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/quizzes-mcqs/CS402_Quiz_3_4_by_Attiq_Kundi_updated_on_30_01_2023.pdf",
+      "bytes": 643959,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS402_SOLVED_MCQs_FINAL_TERM_BY_JUNAID_1_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/quizzes-mcqs/CS402_SOLVED_MCQs_FINAL_TERM_BY_JUNAID_1_1.pdf",
+      "bytes": 1586570,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS402_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/quizzes-mcqs/CS402_Solved_MCQs_Final_Term_By_JUNAID.pdf",
+      "bytes": 1480064,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS402_Solved_MCQs_Final_Term_By_JUNAID_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/quizzes-mcqs/CS402_Solved_MCQs_Final_Term_By_JUNAID_1.pdf",
+      "bytes": 1702309,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS402FinalTermMega_Subjective_file_bynissar.doc",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/short-notes/CS402FinalTermMega_Subjective_file_bynissar.doc",
+      "bytes": 350720,
+      "ext": "doc",
+      "indexed": false
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS402_Current_Solved_Subjective_Final_Term_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/short-notes/CS402_Current_Solved_Subjective_Final_Term_By_JUNAID.pdf",
+      "bytes": 1195603,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS402_FinalTermMega_Subjective_file_by_nissar.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/short-notes/CS402_FinalTermMega_Subjective_file_by_nissar.pdf",
+      "bytes": 266053,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS402_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/short-notes/CS402_Final_Term_Solved_SUBJECTIVE_By_JUNAID.pdf",
+      "bytes": 2356246,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS402_Final_Term_Solved_Subjective_with_references_By_Moaaz.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/short-notes/CS402_Final_Term_Solved_Subjective_with_references_By_Moaaz.pdf",
+      "bytes": 1580760,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS402_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/short-notes/CS402_Final_Term_Subjective_by_waqar_Siddhu.pdf",
+      "bytes": 2347566,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS402_Final_Term_Subjective_by_waqar_Siddhu_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/short-notes/CS402_Final_Term_Subjective_by_waqar_Siddhu_1.pdf",
+      "bytes": 1632579,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS402_Solved_Subjective_Final_Term_By_JUNAID.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/short-notes/CS402_Solved_Subjective_Final_Term_By_JUNAID.pdf",
+      "bytes": 1508851,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/CS402_finalterm_Short_Notes_23_to_45.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/short-notes/CS402_finalterm_Short_Notes_23_to_45.pdf",
+      "bytes": 1489679,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "short-notes",
+      "file": "supplements/final-term/short-notes/cs402_subjective_final_term_A_I_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/final-term/short-notes/cs402_subjective_final_term_A_I_1.pdf",
+      "bytes": 672974,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 45,
+    "notes": 4,
+    "supplements": 42,
+    "mcqs": 251,
+    "mcqsWithAnswer": 148,
+    "chunks": 1137
+  }
+}

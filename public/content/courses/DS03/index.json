@@ -1,0 +1,103 @@
+{
+  "courseId": "DS03",
+  "nsctTitle": "Big Data Analytics",
+  "programme": "BS Data Science",
+  "section": "II",
+  "appendix": "C",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Introduction to Data Science",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Understand the fundamental concepts of Big Data and its programming paradigm."
+    },
+    {
+      "id": "CLO-2",
+      "text": "Hadoop/MapReduce Programming, Framework, and Ecosystem"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Apache Spark Programming"
+    }
+  ],
+  "outline": "Introduction and Overview of Big Data Systems; Platforms for Big Data, Hadoop as a Platform, Hadoop Distributed File Systems (HDFS), MapReduce Framework, Resource Management in the cluster (YARN), Apache Scala Basic, Apache Scala Advances, Resilient Distributed Datasets (RDD), Apache Spark, Apache Spark SQL, Data analytics on Hadoop / Spark, Machine learning on Hadoop / Spark, Spark Streaming, Other Components of Hadoop Ecosystem",
+  "outlineTopics": [
+    "Introduction and Overview of Big Data Systems",
+    "Platforms for Big Data",
+    "Hadoop as a Platform",
+    "Hadoop Distributed File Systems (HDFS)",
+    "MapReduce Framework",
+    "Resource Management in the cluster (YARN)",
+    "Apache Scala Basic",
+    "Apache Scala Advances",
+    "Resilient Distributed Datasets (RDD)",
+    "Apache Spark",
+    "Apache Spark SQL",
+    "Data analytics on Hadoop / Spark",
+    "Machine learning on Hadoop / Spark",
+    "Spark Streaming",
+    "Other Components of Hadoop Ecosystem"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "DS03_Big_Data_Analytics",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "big_data_systems_and_hadoop_platform",
+      "kind": "missing_topics",
+      "title": "Big Data Systems and the Hadoop Platform",
+      "path": "/content/courses/DS03/notes/missing_topics/big_data_systems_and_hadoop_platform.md",
+      "sourceRef": "missing_topics/big_data_systems_and_hadoop_platform.md",
+      "bytes": 3855,
+      "priority": "high"
+    },
+    {
+      "slug": "hdfs_mapreduce_and_yarn",
+      "kind": "missing_topics",
+      "title": "HDFS, MapReduce, YARN, and the Hadoop Ecosystem",
+      "path": "/content/courses/DS03/notes/missing_topics/hdfs_mapreduce_and_yarn.md",
+      "sourceRef": "missing_topics/hdfs_mapreduce_and_yarn.md",
+      "bytes": 4544,
+      "priority": "high"
+    },
+    {
+      "slug": "scala_and_rdd_fundamentals",
+      "kind": "missing_topics",
+      "title": "Scala and RDD Fundamentals",
+      "path": "/content/courses/DS03/notes/missing_topics/scala_and_rdd_fundamentals.md",
+      "sourceRef": "missing_topics/scala_and_rdd_fundamentals.md",
+      "bytes": 4078,
+      "priority": "high"
+    },
+    {
+      "slug": "spark_sql_analytics_ml_and_streaming",
+      "kind": "missing_topics",
+      "title": "Spark SQL, Analytics, Machine Learning, and Streaming",
+      "path": "/content/courses/DS03/notes/missing_topics/spark_sql_analytics_ml_and_streaming.md",
+      "sourceRef": "missing_topics/spark_sql_analytics_ml_and_streaming.md",
+      "bytes": 4604,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "DS03 Big Data Analytics — Official VU Lecture Playlists",
+      "path": "/content/courses/DS03/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 161,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 5,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 30
+  }
+}

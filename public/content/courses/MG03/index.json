@@ -1,0 +1,103 @@
+{
+  "courseId": "MG03",
+  "nsctTitle": "Video Production Techniques",
+  "programme": "BS Multimedia & Gaming",
+  "section": "II",
+  "appendix": "I",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain the stages of video production"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Plan and script a video project"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Shoot and edit video using professional tools"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Produce a short video with sound, titles and effects"
+    }
+  ],
+  "outline": "Pre-production, production and post-production workflow, scripting and storyboarding, camera operation and composition, lighting and sound recording, video editing and transitions, color correction, titles and basic visual effects, audio mixing, export formats and compression, distribution and basic production ethics.",
+  "outlineTopics": [
+    "Pre-production",
+    "production and post-production workflow",
+    "scripting and storyboarding",
+    "camera operation and composition",
+    "lighting and sound recording",
+    "video editing and transitions",
+    "color correction",
+    "titles and basic visual effects",
+    "audio mixing",
+    "export formats and compression",
+    "distribution and basic production ethics"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "MG03_Video_Production_Techniques",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "camera_lighting_and_sound",
+      "kind": "missing_topics",
+      "title": "Camera, Lighting and Sound",
+      "path": "/content/courses/MG03/notes/missing_topics/camera_lighting_and_sound.md",
+      "sourceRef": "missing_topics/camera_lighting_and_sound.md",
+      "bytes": 4469,
+      "priority": "high"
+    },
+    {
+      "slug": "editing_and_post_production",
+      "kind": "missing_topics",
+      "title": "Editing and Post-Production",
+      "path": "/content/courses/MG03/notes/missing_topics/editing_and_post_production.md",
+      "sourceRef": "missing_topics/editing_and_post_production.md",
+      "bytes": 4789,
+      "priority": "high"
+    },
+    {
+      "slug": "export_distribution_and_production_ethics",
+      "kind": "missing_topics",
+      "title": "Export, Distribution and Production Ethics",
+      "path": "/content/courses/MG03/notes/missing_topics/export_distribution_and_production_ethics.md",
+      "sourceRef": "missing_topics/export_distribution_and_production_ethics.md",
+      "bytes": 5646,
+      "priority": "high"
+    },
+    {
+      "slug": "production_workflow_and_preproduction",
+      "kind": "missing_topics",
+      "title": "Production Workflow and Pre-Production",
+      "path": "/content/courses/MG03/notes/missing_topics/production_workflow_and_preproduction.md",
+      "sourceRef": "missing_topics/production_workflow_and_preproduction.md",
+      "bytes": 4023,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "MG03 Video Production Techniques — Official VU Lecture Playlists",
+      "path": "/content/courses/MG03/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 170,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 5,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 37
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "courseId": "AI02",
+  "nsctTitle": "Artificial Neural Networks & Deep Learning",
+  "programme": "BS Artificial Intelligence",
+  "section": "II",
+  "appendix": "B",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Programming for Artificial Intelligence",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Understand the fundamentals of neural networks in AI"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Explain how simple ANNs can be designed"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Apply ANN for classification Problems"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Apply deep learning algorithms to real-world problems"
+    },
+    {
+      "id": "CLO-5",
+      "text": "Analyze results from deep learning to select appropriate solutions"
+    }
+  ],
+  "outline": "Introduction and history of neural networks, Basic architecture of neural networks, Perceptron and Adaline (Minimum Error Learning) for classification. Basics of deep learning, learning networks, Shallow vs. Deep learning etc.; Machine learning theory training and test sets, evaluation, etc. Selected topics from: Gradient descent (Delta) rule, Hebbian, Neo-Hebbian and Differential Hebbian Learning, Drive Reinforcement Theory, Kohonen Self Organizing Maps, Associative memory, Bi-directional associative memory (BAM), Energy surfaces, The Boltzmann machines, Backpropagation Networks, Feedforward Networks; Theory of Generalization; Multi-layer perceptrons, error back-propagation; Deep convolutional networks, Computational complexity of feed forward and deep convolutional neural networks; Unsupervised deep learning including auto-encoders; Deep belief networks; Restricted Boltzman Machines; Deep Recurrent Neural Networks (BPTT, LSTM, etc.); GPU programming for deep learning CuDNN; Generative adversarial networks (GANs); Sparse coding and auto-encoders; Data augmentation, elastic distortions, data normalization; Mitigating overfitting with dropout, batch normalization, dropconnect; Novel architectures, ResNet, GoogleNet, etc",
+  "outlineTopics": [
+    "Introduction and history of neural networks",
+    "Basic architecture of neural networks",
+    "Perceptron and Adaline (Minimum Error Learning) for classification. Basics of deep learning",
+    "learning networks",
+    "Shallow vs. Deep learning etc",
+    "Machine learning theory training and test sets",
+    "evaluation",
+    "etc. Selected topics from: Gradient descent (Delta) rule",
+    "Hebbian",
+    "Neo-Hebbian and Differential Hebbian Learning",
+    "Drive Reinforcement Theory",
+    "Kohonen Self Organizing Maps",
+    "Associative memory",
+    "Bi-directional associative memory (BAM)",
+    "Energy surfaces",
+    "The Boltzmann machines",
+    "Backpropagation Networks",
+    "Feedforward Networks",
+    "Theory of Generalization",
+    "Multi-layer perceptrons",
+    "error back-propagation",
+    "Deep convolutional networks",
+    "Computational complexity of feed forward and deep convolutional neural networks",
+    "Unsupervised deep learning including auto-encoders",
+    "Deep belief networks",
+    "Restricted Boltzman Machines",
+    "Deep Recurrent Neural Networks (BPTT",
+    "LSTM",
+    "etc.)",
+    "GPU programming for deep learning CuDNN",
+    "Generative adversarial networks (GANs)",
+    "Sparse coding and auto-encoders",
+    "Data augmentation",
+    "elastic distortions",
+    "data normalization",
+    "Mitigating overfitting with dropout",
+    "batch normalization",
+    "dropconnect",
+    "Novel architectures",
+    "ResNet",
+    "GoogleNet"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "AI02_Artificial_Neural_Networks_Deep_Learning",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "associative_memory_som_and_boltzmann_machines",
+      "kind": "missing_topics",
+      "title": "Associative Memory, SOMs, and Boltzmann Machines",
+      "path": "/content/courses/AI02/notes/missing_topics/associative_memory_som_and_boltzmann_machines.md",
+      "sourceRef": "missing_topics/associative_memory_som_and_boltzmann_machines.md",
+      "bytes": 5025,
+      "priority": "high"
+    },
+    {
+      "slug": "backpropagation_and_feedforward_networks",
+      "kind": "missing_topics",
+      "title": "Backpropagation and Feedforward Networks",
+      "path": "/content/courses/AI02/notes/missing_topics/backpropagation_and_feedforward_networks.md",
+      "sourceRef": "missing_topics/backpropagation_and_feedforward_networks.md",
+      "bytes": 3618,
+      "priority": "high"
+    },
+    {
+      "slug": "convolutional_networks_and_architectures",
+      "kind": "missing_topics",
+      "title": "Convolutional Networks and Architectures",
+      "path": "/content/courses/AI02/notes/missing_topics/convolutional_networks_and_architectures.md",
+      "sourceRef": "missing_topics/convolutional_networks_and_architectures.md",
+      "bytes": 3670,
+      "priority": "high"
+    },
+    {
+      "slug": "deep_learning_practice_regularization_and_generative_models",
+      "kind": "missing_topics",
+      "title": "Deep Learning Practice, Regularization, and Generative Models",
+      "path": "/content/courses/AI02/notes/missing_topics/deep_learning_practice_regularization_and_generative_models.md",
+      "sourceRef": "missing_topics/deep_learning_practice_regularization_and_generative_models.md",
+      "bytes": 5621,
+      "priority": "high"
+    },
+    {
+      "slug": "neural_network_foundations_and_learning_rules",
+      "kind": "missing_topics",
+      "title": "Neural Network Foundations and Learning Rules",
+      "path": "/content/courses/AI02/notes/missing_topics/neural_network_foundations_and_learning_rules.md",
+      "sourceRef": "missing_topics/neural_network_foundations_and_learning_rules.md",
+      "bytes": 4810,
+      "priority": "high"
+    },
+    {
+      "slug": "recurrent_networks_and_sequence_learning",
+      "kind": "missing_topics",
+      "title": "Recurrent Networks and Sequence Learning",
+      "path": "/content/courses/AI02/notes/missing_topics/recurrent_networks_and_sequence_learning.md",
+      "sourceRef": "missing_topics/recurrent_networks_and_sequence_learning.md",
+      "bytes": 3733,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "AI02 Artificial Neural Networks Deep Learning — Official VU Lecture Playlists",
+      "path": "/content/courses/AI02/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 183,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 7,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 58
+  }
+}

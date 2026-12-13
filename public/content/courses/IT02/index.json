@@ -1,0 +1,175 @@
+{
+  "courseId": "IT02",
+  "nsctTitle": "Db Administration & Management",
+  "programme": "BS Information Technology",
+  "section": "II",
+  "appendix": "J",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Describe the roles and responsibilities of a database administrator"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Install, configure and secure a DBMS"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Perform backup, recovery and performance tuning"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Manage users, privileges and database objects"
+    }
+  ],
+  "outline": "DBA roles, DBMS architecture and installation, storage structures, user and privilege management, database security and auditing, backup and recovery strategies, monitoring and performance tuning, indexing and query optimization, high availability and replication, data migration, hands-on administration of a DBMS (e.g., Oracle, SQL Server or PostgreSQL).",
+  "outlineTopics": [
+    "DBA roles",
+    "DBMS architecture and installation",
+    "storage structures",
+    "user and privilege management",
+    "database security and auditing",
+    "backup and recovery strategies",
+    "monitoring and performance tuning",
+    "indexing and query optimization",
+    "high availability and replication",
+    "data migration",
+    "hands-on administration of a DBMS (e.g",
+    "Oracle",
+    "SQL Server or PostgreSQL)"
+  ],
+  "vuCode": "CS409",
+  "vuTitle": "Introduction to Database Administration",
+  "folder": "CS409_Db_Administration_Management",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "full",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS409_Db_Administration_Management/full_handout.pdf",
+    "bytes": 56958006,
+    "pages": 2099
+  },
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "hands_on_postgresql_administration",
+      "kind": "missing_topics",
+      "title": "Hands-On Database Administration with PostgreSQL",
+      "path": "/content/courses/IT02/notes/missing_topics/hands_on_postgresql_administration.md",
+      "sourceRef": "missing_topics/hands_on_postgresql_administration.md",
+      "bytes": 3665,
+      "priority": "high"
+    },
+    {
+      "slug": "high_availability_and_replication",
+      "kind": "missing_topics",
+      "title": "High Availability and Replication",
+      "path": "/content/courses/IT02/notes/missing_topics/high_availability_and_replication.md",
+      "sourceRef": "missing_topics/high_availability_and_replication.md",
+      "bytes": 3876,
+      "priority": "high"
+    },
+    {
+      "slug": "indexing_and_query_optimization",
+      "kind": "missing_topics",
+      "title": "Indexing and Query Optimization",
+      "path": "/content/courses/IT02/notes/missing_topics/indexing_and_query_optimization.md",
+      "sourceRef": "missing_topics/indexing_and_query_optimization.md",
+      "bytes": 3456,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS409 Introduction to Database Administration — Official VU Lecture Playlists",
+      "path": "/content/courses/IT02/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 256,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS409_Mid_Term_Past_Paper_Downloaded_from_vurank.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS409_Db_Administration_Management/supplements/midterm/past-papers/CS409_Mid_Term_Past_Paper_Downloaded_from_vurank.pdf",
+      "bytes": 197589,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS409_Mid_Term_Quiz_No_1_100_Correct_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS409_Db_Administration_Management/supplements/midterm/quizzes-mcqs/CS409_Mid_Term_Quiz_No_1_100_Correct_By_LGWT.pdf",
+      "bytes": 845467,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS409_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS409_Db_Administration_Management/supplements/midterm/quizzes-mcqs/CS409_Quiz_1_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 770050,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS409_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS409_Db_Administration_Management/supplements/midterm/quizzes-mcqs/CS409_Quiz_2_100_Correct_Solution_By_LGWT.pdf",
+      "bytes": 769148,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS409_quiz_1_2_Spring_2023_Important_MCQs_By_Learning4Help_Waqas_Qureshi.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS409_Db_Administration_Management/supplements/midterm/quizzes-mcqs/CS409_quiz_1_2_Spring_2023_Important_MCQs_By_Learning4Help_Waqas_Qureshi.pdf",
+      "bytes": 2222826,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS409_Subjective_MidTerm_By_Vu_Topper_RM.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS409_Db_Administration_Management/supplements/midterm/short-notes/CS409_Subjective_MidTerm_By_Vu_Topper_RM.pdf",
+      "bytes": 430705,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS409_Orignal_handsout_by_Mr_Burhan.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS409_Db_Administration_Management/supplements/final-term/past-papers/CS409_Orignal_handsout_by_Mr_Burhan.pdf",
+      "bytes": 3911000,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "quizzes-mcqs",
+      "file": "supplements/final-term/quizzes-mcqs/CS409_Semster_Quiz_No_3.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS409_Db_Administration_Management/supplements/final-term/quizzes-mcqs/CS409_Semster_Quiz_No_3.pdf",
+      "bytes": 1324326,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 0,
+    "notes": 4,
+    "supplements": 8,
+    "mcqs": 27,
+    "mcqsWithAnswer": 2,
+    "chunks": 2225
+  }
+}

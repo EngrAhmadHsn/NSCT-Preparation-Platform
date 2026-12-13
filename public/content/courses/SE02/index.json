@@ -1,0 +1,248 @@
+{
+  "courseId": "SE02",
+  "nsctTitle": "Software Quality Engineering",
+  "programme": "BS Software Engineering",
+  "section": "II",
+  "appendix": "F",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain software quality concepts, standards and models"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Apply software quality assurance activities in a project"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Design and execute test plans and test cases"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Analyze software metrics to assess product and process quality"
+    }
+  ],
+  "outline": "Software quality concepts and cost of quality, quality standards and models (ISO 9001, ISO/IEC 25010, CMMI), software quality assurance planning, reviews and inspections, verification and validation, testing levels and techniques (black box, white box), test automation, defect management, software metrics, process improvement.",
+  "outlineTopics": [
+    "Software quality concepts and cost of quality",
+    "quality standards and models (ISO 9001",
+    "ISO/IEC 25010",
+    "CMMI)",
+    "software quality assurance planning",
+    "reviews and inspections",
+    "verification and validation",
+    "testing levels and techniques (black box",
+    "white box)",
+    "test automation",
+    "defect management",
+    "software metrics",
+    "process improvement"
+  ],
+  "vuCode": "CS611",
+  "vuTitle": "Software Quality Engineering",
+  "folder": "CS611_Software_Quality_Engineering",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": {
+    "kind": "chapters",
+    "file": "full_handout.pdf",
+    "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/full_handout.pdf",
+    "bytes": 917799,
+    "pages": 95
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "lecture": 1,
+      "file": "chapters/Chapter_01_Software_Quality_Engineering_Discipline.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/chapters/Chapter_01_Software_Quality_Engineering_Discipline.pdf",
+      "bytes": 182279,
+      "pages": 8,
+      "preview": "Module-01: Software Quality Engineering Discipline 13"
+    },
+    {
+      "n": 2,
+      "lecture": 2,
+      "file": "chapters/Chapter_02_Cost_of_Software_Quality.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/chapters/Chapter_02_Cost_of_Software_Quality.pdf",
+      "bytes": 197862,
+      "pages": 5,
+      "preview": "Therefore, we need effective techniques to remove as many of the injected faults as possible"
+    },
+    {
+      "n": 3,
+      "lecture": 3,
+      "file": "chapters/Chapter_03_Standards_and_Models.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/chapters/Chapter_03_Standards_and_Models.pdf",
+      "bytes": 248046,
+      "pages": 10,
+      "preview": "o Disastrous economic or social impact"
+    },
+    {
+      "n": 4,
+      "lecture": 4,
+      "file": "chapters/Chapter_04_Engineering_Process_Area.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/chapters/Chapter_04_Engineering_Process_Area.pdf",
+      "bytes": 280971,
+      "pages": 14,
+      "preview": "Module 04: Engineering Process Area"
+    },
+    {
+      "n": 5,
+      "lecture": 5,
+      "file": "chapters/Chapter_05_Process_Management_Process_Area.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/chapters/Chapter_05_Process_Management_Process_Area.pdf",
+      "bytes": 214069,
+      "pages": 9,
+      "preview": "Module 05: Process Management Process Area"
+    },
+    {
+      "n": 6,
+      "lecture": 6,
+      "file": "chapters/Chapter_06_Software_Requirement_Engineering_vs_Software_Quality.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/chapters/Chapter_06_Software_Requirement_Engineering_vs_Software_Quality.pdf",
+      "bytes": 216009,
+      "pages": 12,
+      "preview": "Module 06: Software Requirement Engineering vs. Software Quality"
+    },
+    {
+      "n": 7,
+      "lecture": 7,
+      "file": "chapters/Chapter_07_Quality_Assurance_Basics.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/chapters/Chapter_07_Quality_Assurance_Basics.pdf",
+      "bytes": 185245,
+      "pages": 6,
+      "preview": "Module 07: Quality Assurance Basics"
+    },
+    {
+      "n": 8,
+      "lecture": 8,
+      "file": "chapters/Chapter_08_Software_Quality_Assurance_Defects.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/chapters/Chapter_08_Software_Quality_Assurance_Defects.pdf",
+      "bytes": 140682,
+      "pages": 7,
+      "preview": "Module 08: Software Quality Assurance & Defects"
+    },
+    {
+      "n": 9,
+      "lecture": 9,
+      "file": "chapters/Chapter_09_Software_Testing.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/chapters/Chapter_09_Software_Testing.pdf",
+      "bytes": 154358,
+      "pages": 8,
+      "preview": "M. Implementing Defect Lifecycle"
+    },
+    {
+      "n": 10,
+      "lecture": 10,
+      "file": "chapters/Chapter_10_Test_Activities_and_Management.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/chapters/Chapter_10_Test_Activities_and_Management.pdf",
+      "bytes": 223094,
+      "pages": 16,
+      "preview": "Module 10: Test Activities and Management"
+    }
+  ],
+  "notes": [
+    {
+      "slug": "ISO_IEC_25010",
+      "kind": "missing_topics",
+      "title": "ISO/IEC 25010 — System and Software Quality Models",
+      "path": "/content/courses/SE02/notes/missing_topics/ISO_IEC_25010.md",
+      "sourceRef": "missing_topics/ISO_IEC_25010.md",
+      "bytes": 4776,
+      "priority": "high"
+    },
+    {
+      "slug": "test_automation",
+      "kind": "missing_topics",
+      "title": "Test Automation",
+      "path": "/content/courses/SE02/notes/missing_topics/test_automation.md",
+      "sourceRef": "missing_topics/test_automation.md",
+      "bytes": 3416,
+      "priority": "high"
+    },
+    {
+      "slug": "ISO_9126_quality_model",
+      "kind": "updated_content",
+      "title": "ISO/IEC 9126 is Withdrawn — Use the 25010/25019 Quality Models",
+      "path": "/content/courses/SE02/notes/updated_content/ISO_9126_quality_model.md",
+      "sourceRef": "updated_content/ISO_9126_quality_model.md",
+      "bytes": 4428,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "CS611 Software Quality Engineering — Official VU Lecture Playlists",
+      "path": "/content/courses/SE02/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 232,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [
+    {
+      "term": "midterm",
+      "category": "past-papers",
+      "file": "supplements/midterm/past-papers/CS611_Current_Midterm_2022_Papers_1.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/supplements/midterm/past-papers/CS611_Current_Midterm_2022_Papers_1.pdf",
+      "bytes": 444709,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "quizzes-mcqs",
+      "file": "supplements/midterm/quizzes-mcqs/CS611_Spring_2026_MCQs_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/supplements/midterm/quizzes-mcqs/CS611_Spring_2026_MCQs_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "bytes": 2242026,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS611Mid_term_notes_by_SabahatSaad.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/supplements/midterm/short-notes/CS611Mid_term_notes_by_SabahatSaad.pdf",
+      "bytes": 14719344,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "midterm",
+      "category": "short-notes",
+      "file": "supplements/midterm/short-notes/CS611_Subjective_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/supplements/midterm/short-notes/CS611_Subjective_Mid_Term_Prepration_File_by_VU_Stars.pdf",
+      "bytes": 1402086,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/CS611_Final_Software_Quality_Engineering_By_Black_Vigo.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/supplements/final-term/past-papers/CS611_Final_Software_Quality_Engineering_By_Black_Vigo.pdf",
+      "bytes": 2474668,
+      "ext": "pdf",
+      "indexed": true
+    },
+    {
+      "term": "final-term",
+      "category": "past-papers",
+      "file": "supplements/final-term/past-papers/Cs611_current_final_term_2024_short_and_long_question_with_answer_by_Izhar_Ullah.pdf",
+      "url": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/courses/CS611_Software_Quality_Engineering/supplements/final-term/past-papers/Cs611_current_final_term_2024_short_and_long_question_with_answer_by_Izhar_Ullah.pdf",
+      "bytes": 235441,
+      "ext": "pdf",
+      "indexed": true
+    }
+  ],
+  "counts": {
+    "chapters": 10,
+    "notes": 4,
+    "supplements": 6,
+    "mcqs": 259,
+    "mcqsWithAnswer": 229,
+    "chunks": 296
+  }
+}

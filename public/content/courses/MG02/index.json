@@ -1,0 +1,115 @@
+{
+  "courseId": "MG02",
+  "nsctTitle": "Game Design And Development",
+  "programme": "BS Multimedia & Gaming",
+  "section": "II",
+  "appendix": "I",
+  "creditHours": "3(2-3)",
+  "prerequisites": "Not specified in curriculum",
+  "clos": [
+    {
+      "id": "CLO-1",
+      "text": "Explain game design principles and the game development process"
+    },
+    {
+      "id": "CLO-2",
+      "text": "Prepare a game design document"
+    },
+    {
+      "id": "CLO-3",
+      "text": "Develop a prototype game using a game engine"
+    },
+    {
+      "id": "CLO-4",
+      "text": "Evaluate a game through playtesting"
+    }
+  ],
+  "outline": "History and genres of games, elements of game design (mechanics, dynamics, aesthetics), game design document, level design and storytelling, game development life cycle and team roles, introduction to a game engine (e.g., Unity), game loop, asset pipeline, prototyping, playtesting and iteration, game monetization and publishing.",
+  "outlineTopics": [
+    "History and genres of games",
+    "elements of game design (mechanics",
+    "dynamics",
+    "aesthetics)",
+    "game design document",
+    "level design and storytelling",
+    "game development life cycle and team roles",
+    "introduction to a game engine (e.g",
+    "Unity)",
+    "game loop",
+    "asset pipeline",
+    "prototyping",
+    "playtesting and iteration",
+    "game monetization and publishing"
+  ],
+  "vuCode": null,
+  "vuTitle": null,
+  "folder": "MG02_Game_Design_And_Development",
+  "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
+  "handout": null,
+  "chapters": [],
+  "notes": [
+    {
+      "slug": "game_design_documents_levels_and_storytelling",
+      "kind": "missing_topics",
+      "title": "Game Design Documents, Levels and Storytelling",
+      "path": "/content/courses/MG02/notes/missing_topics/game_design_documents_levels_and_storytelling.md",
+      "sourceRef": "missing_topics/game_design_documents_levels_and_storytelling.md",
+      "bytes": 3217,
+      "priority": "high"
+    },
+    {
+      "slug": "game_development_lifecycle_and_team_roles",
+      "kind": "missing_topics",
+      "title": "Game Development Life Cycle and Team Roles",
+      "path": "/content/courses/MG02/notes/missing_topics/game_development_lifecycle_and_team_roles.md",
+      "sourceRef": "missing_topics/game_development_lifecycle_and_team_roles.md",
+      "bytes": 3710,
+      "priority": "high"
+    },
+    {
+      "slug": "game_engine_game_loop_and_asset_pipeline",
+      "kind": "missing_topics",
+      "title": "Game Engine, Game Loop and Asset Pipeline",
+      "path": "/content/courses/MG02/notes/missing_topics/game_engine_game_loop_and_asset_pipeline.md",
+      "sourceRef": "missing_topics/game_engine_game_loop_and_asset_pipeline.md",
+      "bytes": 3202,
+      "priority": "high"
+    },
+    {
+      "slug": "game_history_genres_and_design_elements",
+      "kind": "missing_topics",
+      "title": "Game History, Genres and Design Elements",
+      "path": "/content/courses/MG02/notes/missing_topics/game_history_genres_and_design_elements.md",
+      "sourceRef": "missing_topics/game_history_genres_and_design_elements.md",
+      "bytes": 3240,
+      "priority": "high"
+    },
+    {
+      "slug": "prototyping_playtesting_monetization_and_publishing",
+      "kind": "missing_topics",
+      "title": "Prototyping, Playtesting, Monetisation and Publishing",
+      "path": "/content/courses/MG02/notes/missing_topics/prototyping_playtesting_monetization_and_publishing.md",
+      "sourceRef": "missing_topics/prototyping_playtesting_monetization_and_publishing.md",
+      "bytes": 3385,
+      "priority": "high"
+    },
+    {
+      "slug": "youtube_playlists",
+      "kind": "playlists",
+      "title": "MG02 Game Design And Development — Official VU Lecture Playlists",
+      "path": "/content/courses/MG02/notes/playlists/youtube_playlists.md",
+      "sourceRef": "youtube_playlists.md",
+      "bytes": 170,
+      "priority": "normal"
+    }
+  ],
+  "supplements": [],
+  "counts": {
+    "chapters": 0,
+    "notes": 6,
+    "supplements": 0,
+    "mcqs": 0,
+    "mcqsWithAnswer": 0,
+    "chunks": 36
+  }
+}
