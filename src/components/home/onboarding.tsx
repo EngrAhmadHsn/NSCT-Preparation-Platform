@@ -4,14 +4,13 @@ import Link from 'next/link';
 import { KeyRound, MapPin } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { ByokDialog } from '@/components/settings/byok-dialog';
-import { isByokReady } from '@/lib/ai/client';
-import { useSettings } from '@/lib/settings/store';
+import { hasByok, useSettings } from '@/lib/settings/store';
 import { useDueReviewCount } from '@/lib/db/queries';
 
 export function Onboarding({ programmeCount }: { programmeCount: number }) {
   const settings = useSettings();
   const due = useDueReviewCount(null);
-  const hasKey = isByokReady();
+  const hasKey = hasByok(settings.byok);
   const hasProgramme = Boolean(settings.examProfile.programme);
 
   if (hasKey && hasProgramme && due === 0) return null;
@@ -22,7 +21,7 @@ export function Onboarding({ programmeCount }: { programmeCount: number }) {
       <ol className="grid gap-2 text-sm">
         <li className="flex flex-wrap items-center gap-2">
           <KeyRound className="size-4" aria-hidden />
-          <span><strong>1. Add your own API key.</strong> It stays in this browser; the server only forwards each request.</span>
+          <span><strong>1. Add your own API key.</strong> It stays in this browser; requests go directly from this browser to your endpoint.</span>
           {hasKey ? <Badge>Done</Badge> : <ByokDialog triggerLabel="Add key & pick model" />}
         </li>
         <li className="flex flex-wrap items-center gap-2">

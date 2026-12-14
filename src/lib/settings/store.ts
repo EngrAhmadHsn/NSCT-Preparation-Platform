@@ -87,6 +87,10 @@ export function useSettings(): Settings {
   return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 }
 
+export function hasByok({ baseUrl, apiKey, model }: Settings['byok']): boolean {
+  return Boolean(baseUrl.trim() && apiKey.trim() && model.trim());
+}
+
 export function readSettings(): Settings {
   return getSnapshot();
 }
