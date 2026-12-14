@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Loader2, Scale, Timer } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -28,7 +28,24 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
   judgeTemplate: string;
 }) {
   const ready = isByokReady();
-  const [draft, setDraft] = useState('');
+  const DRAFT_KEY = 'nsct-prep:partb-draft';
+  const [draft, setDraft] = useState(() => {
+    if (typeof window === 'undefined') return '';
+    try { return window.localStorage.getItem(DRAFT_KEY) ?? ''; } catch { return ''; }
+  });
+  const [draftRestored, setDraftRestored] = useState(false);
+  const draftRef = useRef(draft);
+
+  useEffect(() => {
+    draftRef.current = draft;
+    try {
+      if (draft) window.localStorage.setItem(DRAFT_KEY, draft);
+    } catch { /* private mode: draft stays in memory only */ }
+  }, [draft]);
+
+  useEffect(() => {
+    if (draftRef.current) setDraftRestored(true);
+  }, []);
   const [started, setStarted] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState(30 * 60);
   const [judging, setJudging] = useState(false);
@@ -36,6 +53,17 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
   const [result, setResult] = useState<{ judge: PartBJudge; recomputed: Recomputed } | null>(null);
   const words = wordCount(draft);
   const inRange = words >= framework.partB.wordRange[0] && words <= framework.partB.wordRange[1];
+
+  useEffect(() => {
+    function onBeforeUnload(e: BeforeUnloadEvent): void {
+      if (draftRef.current.trim()) {
+        e.preventDefault();
+        e.returnValue = '';
+      }
+    }
+    window.addEventListener('beforeunload', onBeforeUnload);
+    return () => window.removeEventListener('beforeunload', onBeforeUnload);
+  }, []);
 
   useEffect(() => {
     if (!started || result) return;
@@ -72,11 +100,11 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
       <div className="grid gap-4 lg:grid-cols-2">
         <article className="rounded-lg border border-border bg-card p-5">
           <h2 className="mb-2 font-semibold">Scenario — Sailaab Alert</h2>
-          <div className="max-h-[32rem] overflow-y-auto pr-1"><Markdown>{scenario}</Markdown></div>
+          <div><Markdown>{scenario}</Markdown></div>
         </article>
         <article className="rounded-lg border border-border bg-card p-5">
           <h2 className="mb-2 font-semibold">Your task</h2>
-          <div className="max-h-[32rem] overflow-y-auto pr-1"><Markdown>{task}</Markdown></div>
+          <div><Markdown>{task}</Markdown></div>
         </article>
       </div>
 
@@ -87,7 +115,7 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
             <p key={c.id} className="text-sm"><strong>{c.id} ({c.weight} marks, {c.ga}):</strong> {c.title} — {c.indicators.map((i) => i.id).join(', ')}</p>
           ))}
           <p className="text-sm text-muted-foreground">Level 0–4 per criterion. Marks = weight × level ÷ 4. A clear technical error caps that criterion at level 3. Bands: {framework.partB.bands.map((b) => `${b.min}–${b.max} ${b.name}`).join(' · ')}.</p>
-          <div className="max-h-80 overflow-y-auto pr-1"><Markdown>{rubric}</Markdown></div>
+          <div><Markdown>{rubric}</Markdown></div>
         </div>
       </details>
 
@@ -107,9 +135,17 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
           placeholder="I am a … graduate. You are my technical partner…"
           aria-describedby="partb-help"
         />
-        <p id="partb-help" className="text-xs text-muted-foreground">
+        <p id="partb-help" className="text-sm text-muted-foreground">
           Start by stating your discipline. Refer to the scenario instead of copying it. Address the assistant, never the examiner.
         </p>
+        {draftRestored ? (
+          <p role="status" className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+            Draft restored from this device — it autosaves as you type.
+            <Button size="sm" variant="ghost" onClick={() => { setDraft(''); setDraftRestored(false); try { window.localStorage.removeItem(DRAFT_KEY); } catch { /* ignore */ } }}>Clear draft</Button>
+          </p>
+        ) : (
+          <p className="text-sm text-muted-foreground">Your draft autosaves to this device as you type, so navigating away will not lose it.</p>
+        )}
         <div className="flex flex-wrap items-center gap-3">
           <Button onClick={() => void judge()} disabled={!ready || judging || words < 30}>
             {judging ? <Loader2 className="animate-spin" /> : <Scale />} Judge my prompt with my key
