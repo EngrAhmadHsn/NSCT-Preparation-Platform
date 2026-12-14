@@ -19,7 +19,7 @@ export function ProgrammePicker({ programmes }: { programmes: Array<{ name: stri
       <p className="text-sm text-muted-foreground">Used for Section II in mock exams. Saved on this device only.</p>
       <div className="grid max-w-xl gap-1">
         <Label htmlFor="syllabus-programme">Programme (Section II paper)</Label>
-        <select id="syllabus-programme" className="h-10 rounded-md border border-input bg-card px-2 text-sm" value={current} onChange={(e) => pick(e.target.value)}>
+        <select id="syllabus-programme" className="min-h-11 rounded-md border border-input bg-card px-2 text-base" value={current} onChange={(e) => pick(e.target.value)}>
           <option value="">Choose your programme…</option>
           {programmes.map((p) => <option key={p.name} value={p.name}>{p.name}</option>)}
         </select>
