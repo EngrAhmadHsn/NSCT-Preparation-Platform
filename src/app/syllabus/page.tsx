@@ -11,7 +11,7 @@ export default function SyllabusPage() {
   const byId = new Map(manifest.courses.map((c) => [c.courseId, c]));
 
   return (
-    <main id="main" className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8">
+    <main id="main" tabIndex={-1} className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8 outline-none">
       <div className="grid gap-2">
         <h1 className="text-3xl font-semibold tracking-tight">Exam blueprint</h1>
         <p className="max-w-3xl text-muted-foreground">

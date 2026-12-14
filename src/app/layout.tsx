@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { AppHeader } from '@/components/app-header';
 import { ThemeApplier } from '@/components/theme-applier';
+import { RouteFocus } from '@/components/route-focus';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -29,11 +30,19 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var s=JSON.parse(localStorage.getItem('nsct-prep:settings:v1')||'{}');var t=s&&s.ui&&s.ui.theme;var dark=t==='dark'||((t!=='light')&&window.matchMedia('(prefers-color-scheme: dark)').matches);if(dark){document.documentElement.classList.add('dark')}if(s&&s.ui&&s.ui.reduceMotion){document.documentElement.classList.add('reduce-motion')}}catch(e){}})();`,
+          }}
+        />
+      </head>
       <body className="min-h-dvh bg-background text-foreground antialiased">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-card focus:px-3 focus:py-2 focus:text-sm">
           Skip to main content
         </a>
         <ThemeApplier />
+        <RouteFocus />
         <AppHeader />
         {children}
       </body>

@@ -13,7 +13,7 @@ export default function HomePage() {
   const sectionII = manifest.courses.filter((c) => c.section === 'II');
 
   return (
-    <main id="main" className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8">
+    <main id="main" tabIndex={-1} className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8 outline-none">
       <div className="grid gap-3">
         <h1 className="text-3xl font-semibold tracking-tight">NSCT 2027 Prep</h1>
         <p className="max-w-3xl text-muted-foreground">
@@ -37,7 +37,7 @@ export default function HomePage() {
         <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {sectionI.map((c) => (
             <li key={c.courseId}>
-              <Link href={`/courses/${c.courseId}`} className="grid gap-1 rounded-lg border border-border bg-card p-4 hover:bg-accent">
+              <Link href={`/courses/${c.courseId}`} className="grid min-h-11 cursor-pointer gap-1 rounded-lg border border-border bg-card p-4 transition-colors hover:bg-accent active:bg-accent">
                 <span className="flex items-center gap-2 font-semibold">
                   <BookOpen className="size-4" aria-hidden /> {c.courseId} · {c.nsctTitle}
                 </span>
@@ -60,7 +60,7 @@ export default function HomePage() {
         <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {sectionII.map((c) => (
             <li key={c.courseId}>
-              <Link href={`/courses/${c.courseId}`} className="grid gap-1 rounded-lg border border-border bg-card p-4 hover:bg-accent">
+              <Link href={`/courses/${c.courseId}`} className="grid min-h-11 cursor-pointer gap-1 rounded-lg border border-border bg-card p-4 transition-colors hover:bg-accent active:bg-accent">
                 <span className="font-semibold">{c.courseId} · {c.nsctTitle}</span>
                 <span className="text-sm text-muted-foreground">{c.programme}{c.vuCode ? ` · ${c.vuCode} ${c.vuTitle}` : ''}</span>
                 <span className="text-xs text-muted-foreground tabular-nums">

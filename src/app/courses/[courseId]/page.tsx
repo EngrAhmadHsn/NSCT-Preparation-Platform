@@ -34,7 +34,7 @@ export default async function CoursePage({ params }: { params: Promise<{ courseI
   }
 
   return (
-    <main id="main" className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8">
+    <main id="main" tabIndex={-1} className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8 outline-none">
       <div className="grid gap-2">
         <p className="text-sm text-muted-foreground">
           <Link href="/" className="text-primary underline-offset-4 hover:underline">All courses</Link> · Section {course.section} · {course.programme}
