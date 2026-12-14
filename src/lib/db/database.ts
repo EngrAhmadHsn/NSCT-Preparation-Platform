@@ -1,5 +1,7 @@
 import Dexie, { type Table } from 'dexie';
 import type { UIMessage } from 'ai';
+import type { ScoreProfile } from '../quiz/score';
+import type { QuizQuestion } from '../quiz/types';
 
 export type QuizMode = 'practice' | 'ai' | 'mock' | 'review';
 export type UsageFeature = 'tutor' | 'quiz' | 'mock' | 'part-b' | 'test';
@@ -29,6 +31,15 @@ export interface QuizAttemptRecord {
   total: number;
   correct: number;
   items: QuizItemResult[];
+  profile?: ScoreProfile;
+}
+
+export interface ExposureRecord {
+  key: string;
+  courseId: string;
+  sourceRef: string | null;
+  sessionNonce: string;
+  question: QuizQuestion;
 }
 
 export interface ReviewCardRecord {
@@ -78,6 +89,7 @@ export class NsctDatabase extends Dexie {
   chatThreads!: Table<ChatThreadRecord, number>;
   bookmarks!: Table<BookmarkRecord, number>;
   usageLog!: Table<UsageRecord, number>;
+  exposures!: Table<ExposureRecord, string>;
 
   constructor() {
     super('nsct-prep');
@@ -89,6 +101,7 @@ export class NsctDatabase extends Dexie {
       bookmarks: '++id, kind, ref, courseId, createdAt',
       usageLog: '++id, startedAt, feature',
     });
+    this.version(2).stores({ exposures: 'key, courseId, &question.id' });
   }
 }
 

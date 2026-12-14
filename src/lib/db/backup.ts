@@ -2,6 +2,7 @@ import {
   db,
   type BookmarkRecord,
   type ChatThreadRecord,
+  type ExposureRecord,
   type ProgressRecord,
   type QuizAttemptRecord,
   type ReviewCardRecord,
@@ -21,6 +22,7 @@ export interface BackupFile {
   chatThreads: ChatThreadRecord[];
   bookmarks: BookmarkRecord[];
   usageLog: UsageRecord[];
+  exposures?: ExposureRecord[];
 }
 
 /** Exports study data. API keys are excluded so a backup file is safe to share. */
@@ -39,6 +41,7 @@ export async function exportBackup(): Promise<BackupFile> {
     chatThreads: await db.chatThreads.toArray(),
     bookmarks: await db.bookmarks.toArray(),
     usageLog: await db.usageLog.toArray(),
+    exposures: await db.exposures.toArray(),
   };
 }
 
@@ -54,7 +57,7 @@ export async function importBackup(raw: string): Promise<void> {
 
   await db.transaction(
     'rw',
-    [db.progress, db.quizAttempts, db.reviewDeck, db.chatThreads, db.bookmarks, db.usageLog],
+    [db.progress, db.quizAttempts, db.reviewDeck, db.chatThreads, db.bookmarks, db.usageLog, db.exposures],
     async () => {
       await Promise.all([
         db.progress.clear(),
@@ -63,6 +66,7 @@ export async function importBackup(raw: string): Promise<void> {
         db.chatThreads.clear(),
         db.bookmarks.clear(),
         db.usageLog.clear(),
+        db.exposures.clear(),
       ]);
       await Promise.all([
         db.progress.bulkPut(parsed.progress ?? []),
@@ -71,6 +75,7 @@ export async function importBackup(raw: string): Promise<void> {
         db.chatThreads.bulkPut(parsed.chatThreads ?? []),
         db.bookmarks.bulkPut(parsed.bookmarks ?? []),
         db.usageLog.bulkPut(parsed.usageLog ?? []),
+        db.exposures.bulkPut(parsed.exposures ?? []),
       ]);
     },
   );
@@ -85,7 +90,7 @@ export async function importBackup(raw: string): Promise<void> {
 export async function eraseAllData(): Promise<void> {
   await db.transaction(
     'rw',
-    [db.progress, db.quizAttempts, db.reviewDeck, db.chatThreads, db.bookmarks, db.usageLog],
+    [db.progress, db.quizAttempts, db.reviewDeck, db.chatThreads, db.bookmarks, db.usageLog, db.exposures],
     async () => {
       await Promise.all([
         db.progress.clear(),
@@ -94,6 +99,7 @@ export async function eraseAllData(): Promise<void> {
         db.chatThreads.clear(),
         db.bookmarks.clear(),
         db.usageLog.clear(),
+        db.exposures.clear(),
       ]);
     },
   );
