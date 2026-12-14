@@ -9,15 +9,18 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Understand basic problem solving steps and logic constructs"
+      "text": "Understand basic problem solving steps and logic constructs",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Apply basic programing concepts"
+      "text": "Apply basic programing concepts",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Design and implement algorithms to solve real world problems"
+      "text": "Design and implement algorithms to solve real world problems",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "Introduction to problem solving, a brief review of Von-Neumann architecture, Introduction to programming, role of compiler and linker, introduction to algorithms, basic data types and variables, input/output constructs, arithmetic, comparison and logical operators, conditional statements and execution flow for conditional statements, repetitive statements and execution flow for repetitive statements, lists and their memory organization, multi-dimensional lists, introduction to modular programming, function definition and calling, stack rolling and unrolling, string and string operations, pointers/references, static and dynamic memory allocation, File I/O operations.",

@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Explain key concepts of information security such as design principles, cryptography, risk management, and ethics"
+      "text": "Explain key concepts of information security such as design principles, cryptography, risk management, and ethics",
+      "taxonomy": "C2 (Explain)"
     },
     {
       "id": "CLO-2",
-      "text": "Discuss legal, ethical, and professional issues in information security"
+      "text": "Discuss legal, ethical, and professional issues in information security",
+      "taxonomy": "A2 (Discuss)"
     },
     {
       "id": "CLO-3",
-      "text": "Apply various security and risk management tools for achieving information security and privacy"
+      "text": "Apply various security and risk management tools for achieving information security and privacy",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Identify appropriate techniques to tackle and solve problems in the discipline of information security"
+      "text": "Identify appropriate techniques to tackle and solve problems in the discipline of information security",
+      "taxonomy": "C4 (Identify)"
     }
   ],
   "outline": "Information security foundations, security design principles; security mechanisms, symmetric and asymmetric cryptography, encryption, hash functions, digital signatures, key management, authentication and access control; software security, vulnerabilities and protections, malware, database security; network security, firewalls, intrusion detection; security policies, policy formation and enforcement, risk assessment, cybercrime, law and ethics in information security, privacy and anonymity of data.",

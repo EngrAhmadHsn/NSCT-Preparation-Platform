@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Explain multimedia data types, formats and compression techniques"
+      "text": "Explain multimedia data types, formats and compression techniques",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Describe the requirements of multimedia on mobile platforms"
+      "text": "Describe the requirements of multimedia on mobile platforms",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-3",
-      "text": "Develop a mobile application with multimedia content"
+      "text": "Develop a mobile application with multimedia content",
+      "taxonomy": "C6 (Create)"
     },
     {
       "id": "CLO-4",
-      "text": "Evaluate multimedia quality and performance on mobile devices"
+      "text": "Evaluate multimedia quality and performance on mobile devices",
+      "taxonomy": "C5 (Evaluate)"
     }
   ],
   "outline": "Multimedia fundamentals: text, images, audio, video and animation, digital representation and file formats, compression standards (JPEG, MP3, MPEG/H.264), multimedia streaming and delivery over mobile networks, mobile device capabilities and constraints, mobile multimedia APIs, authoring tools, mobile application development with multimedia, quality of service.",

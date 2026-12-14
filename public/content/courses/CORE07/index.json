@@ -9,23 +9,28 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Describe the key terminologies and technologies of computer networks"
+      "text": "Describe the key terminologies and technologies of computer networks",
+      "taxonomy": "C2 (Describe)"
     },
     {
       "id": "CLO-2",
-      "text": "Explain the services and functions provided by each layer in the Internet protocol stack."
+      "text": "Explain the services and functions provided by each layer in the Internet protocol stack.",
+      "taxonomy": "C2 (Explain)"
     },
     {
       "id": "CLO-3",
-      "text": "Identify various internetworking devices and protocols and their functions in a networking"
+      "text": "Identify various internetworking devices and protocols and their functions in a networking",
+      "taxonomy": "C4 (Identify)"
     },
     {
       "id": "CLO-4",
-      "text": "Analyze working and performance of key technologies, algorithms and protocols"
+      "text": "Analyze working and performance of key technologies, algorithms and protocols",
+      "taxonomy": "C4 (Analyze)"
     },
     {
       "id": "CLO-5",
-      "text": "Build Computer Network on various Topologies"
+      "text": "Build Computer Network on various Topologies",
+      "taxonomy": "P3 (Build)"
     }
   ],
   "outline": "Introduction and protocols architecture, basic concepts of networking, network topologies, layered architecture, physical layer functionality, data link layer functionality, multiple access techniques, circuit switching and packet switching, LAN technologies, wireless networks, MAC addressing, networking devices, network layer protocols, IPv4 and IPv6, IP addressing, sub netting, CIDR, routing protocols, transport layer protocols, ports and sockets, connection establishment, flow and congestion control, application layer protocols, latest trends in computer networks.",

@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Understand principles of object oriented paradigm."
+      "text": "Understand principles of object oriented paradigm.",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Identify the objects & their relationships to build object oriented solution"
+      "text": "Identify the objects & their relationships to build object oriented solution",
+      "taxonomy": "C3 (Identify)"
     },
     {
       "id": "CLO-3",
-      "text": "Model a solution for a given problem using object oriented principles"
+      "text": "Model a solution for a given problem using object oriented principles",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Examine an object oriented solution"
+      "text": "Examine an object oriented solution",
+      "taxonomy": "C4 (Examine)"
     }
   ],
   "outline": "Introduction to object oriented design, history and advantages of object oriented design, introduction to object oriented programming concepts, classes, objects, data encapsulation, constructors, destructors, access modifiers, const vs non-const functions, static data members & functions, function overloading, operator overloading, identification of classes and their relationships, composition, aggregation, inheritance, multiple inheritance, polymorphism, abstract classes and interfaces, generic programming concepts, function & class templates, standard template library, object streams, data and object serialization using object streams, exception handling.",

@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Classify and represent continuous- and discrete-time signals and systems"
+      "text": "Classify and represent continuous- and discrete-time signals and systems",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Analyze LTI systems using convolution"
+      "text": "Analyze LTI systems using convolution",
+      "taxonomy": "C4 (Analyze)"
     },
     {
       "id": "CLO-3",
-      "text": "Apply Fourier and Laplace/Z transforms to signals and systems"
+      "text": "Apply Fourier and Laplace/Z transforms to signals and systems",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Simulate signals and systems using computational tools"
+      "text": "Simulate signals and systems using computational tools",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "Signal classification and basic operations, system properties (linearity, time invariance, causality, stability), LTI systems and convolution, Fourier series and Fourier transform, Laplace transform, sampling theorem, discrete-time signals and systems, Z-transform, frequency response, simulation with MATLAB or Python.",

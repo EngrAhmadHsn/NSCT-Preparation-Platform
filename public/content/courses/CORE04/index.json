@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Implement various data structures and their algorithms and apply them in implementing simple applications"
+      "text": "Implement various data structures and their algorithms and apply them in implementing simple applications",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-2",
-      "text": "Analyze simple algorithms and determine their complexities."
+      "text": "Analyze simple algorithms and determine their complexities.",
+      "taxonomy": "C4 (Analyze)"
     },
     {
       "id": "CLO-3",
-      "text": "Apply the knowledge of data structure to other application domains."
+      "text": "Apply the knowledge of data structure to other application domains.",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Design new data structures and algorithms to solve problems."
+      "text": "Design new data structures and algorithms to solve problems.",
+      "taxonomy": "C6 (Design)"
     }
   ],
   "outline": "Abstract data types, complexity analysis, Big Oh notation, Stacks (linked lists and array implementations), Recursion and analyzing recursive algorithms, divide and conquer algorithms, Sorting algorithms (selection, insertion, merge, quick, bubble, heap, shell, radix, bucket), queue, dequeuer, priority queues (linked and array implementations of queues), linked list & its various types, sorted linked list, searching an unsorted array, binary search for sorted arrays, hashing and indexing, open addressing and chaining, trees and tree traversals, binary search trees, heaps, M-way tress, balanced trees, graphs, breadth-first and depth-first traversal, topological order, shortest path, adjacency matrix and adjacency list implementations, memory management and garbage collection.",

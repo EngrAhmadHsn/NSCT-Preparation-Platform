@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Describe various software engineering processes and activates"
+      "text": "Describe various software engineering processes and activates",
+      "taxonomy": "C1 (Describe)"
     },
     {
       "id": "CLO-2",
-      "text": "Apply the system modeling techniques to model a medium size software systems"
+      "text": "Apply the system modeling techniques to model a medium size software systems",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Apply software quality assurance and testing principles to medium size software systems"
+      "text": "Apply software quality assurance and testing principles to medium size software systems",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Discuss key principles and common methods for software project management such as scheduling, size estimation, cost estimation and risk analysis"
+      "text": "Discuss key principles and common methods for software project management such as scheduling, size estimation, cost estimation and risk analysis",
+      "taxonomy": "C2 (Discuss)"
     }
   ],
   "outline": "Nature of Software, Overview of Software Engineering, Professional software development, Software engineering practice, Software process structure, Software process models, Agile software Development, Agile process models, Agile development techniques, Requirements engineering process, Functional and non-functional requirements, Context models, Interaction models, Structural models, behavioral models, model driven engineering, Architectural design, Design and implementation, UML diagrams, Design patterns, Software testing and quality assurance, Software evolution, Project management and project planning, configuration management, Software Process improvement",

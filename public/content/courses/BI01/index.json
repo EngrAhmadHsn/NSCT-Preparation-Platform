@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Explain the mechanisms of evolution"
+      "text": "Explain the mechanisms of evolution",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Interpret phylogenetic trees and evolutionary relationships"
+      "text": "Interpret phylogenetic trees and evolutionary relationships",
+      "taxonomy": "C4 (Analyze)"
     },
     {
       "id": "CLO-3",
-      "text": "Apply population genetics concepts to simple problems"
+      "text": "Apply population genetics concepts to simple problems",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Use computational tools for basic evolutionary analysis"
+      "text": "Use computational tools for basic evolutionary analysis",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "Origin of life and history of evolutionary thought, natural selection, genetic drift, gene flow and mutation, population genetics and Hardy-Weinberg equilibrium, speciation, molecular evolution and molecular clocks, phylogenetics and tree construction, comparative genomics and human evolution, computational tools for evolutionary analysis.",

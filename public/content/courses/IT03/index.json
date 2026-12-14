@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Install and configure server operating systems"
+      "text": "Install and configure server operating systems",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-2",
-      "text": "Manage users, services and storage on servers"
+      "text": "Manage users, services and storage on servers",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Configure and troubleshoot network services"
+      "text": "Configure and troubleshoot network services",
+      "taxonomy": "C4 (Analyze)"
     },
     {
       "id": "CLO-4",
-      "text": "Apply backup, monitoring and basic security practices"
+      "text": "Apply backup, monitoring and basic security practices",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "Role of a system administrator, installing and configuring Linux and Windows servers, user and group management, file systems and storage, process and service management, scripting for automation, network configuration and services (DNS, DHCP, web, mail), directory services, monitoring and logging, backup and recovery, basic system hardening.",

@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Describe the roles and responsibilities of a database administrator"
+      "text": "Describe the roles and responsibilities of a database administrator",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Install, configure and secure a DBMS"
+      "text": "Install, configure and secure a DBMS",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Perform backup, recovery and performance tuning"
+      "text": "Perform backup, recovery and performance tuning",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Manage users, privileges and database objects"
+      "text": "Manage users, privileges and database objects",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "DBA roles, DBMS architecture and installation, storage structures, user and privilege management, database security and auditing, backup and recovery strategies, monitoring and performance tuning, indexing and query optimization, high availability and replication, data migration, hands-on administration of a DBMS (e.g., Oracle, SQL Server or PostgreSQL).",

@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Explain software quality concepts, standards and models"
+      "text": "Explain software quality concepts, standards and models",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Apply software quality assurance activities in a project"
+      "text": "Apply software quality assurance activities in a project",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Design and execute test plans and test cases"
+      "text": "Design and execute test plans and test cases",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Analyze software metrics to assess product and process quality"
+      "text": "Analyze software metrics to assess product and process quality",
+      "taxonomy": "C4 (Analyze)"
     }
   ],
   "outline": "Software quality concepts and cost of quality, quality standards and models (ISO 9001, ISO/IEC 25010, CMMI), software quality assurance planning, reviews and inspections, verification and validation, testing levels and techniques (black box, white box), test automation, defect management, software metrics, process improvement.",

@@ -9,15 +9,18 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Learn about parallel and distributed computers"
+      "text": "Learn about parallel and distributed computers",
+      "taxonomy": null
     },
     {
       "id": "CLO-2",
-      "text": "Write portable programs for parallel or distributed architectures using Message-Passing Interface (MPI) library"
+      "text": "Write portable programs for parallel or distributed architectures using Message-Passing Interface (MPI) library",
+      "taxonomy": null
     },
     {
       "id": "CLO-3",
-      "text": "Analyze complex problems with shared memory programming with openMP"
+      "text": "Analyze complex problems with shared memory programming with openMP",
+      "taxonomy": null
     }
   ],
   "outline": "Asynchronous/synchronous computation/communication, concurrency control, fault tolerance, GPU architecture and programming, heterogeneity, interconnection topologies, load balancing, memory consistency model, memory hierarchies, Message passing interface (MPI), MIMD/SIMD, multithreaded programming, parallel algorithms & architectures, parallel I/O, performance analysis and tuning, power, programming models (data parallel, task parallel, process-centric, shared/distributed memory), scalability and performance studies, scheduling, storage systems, synchronization, and tools (Cuda, Swift, Globus, Condor, Amazon AWS, OpenStack, Cilk, gdb, threads, MPICH, OpenMP, Hadoop, FUSE).",

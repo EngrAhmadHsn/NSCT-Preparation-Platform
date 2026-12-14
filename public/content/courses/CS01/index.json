@@ -9,27 +9,33 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Explain and manipulate the different concepts in automata theory and formal languages such as formal proofs, automata, regular expressions, Turing machines etc."
+      "text": "Explain and manipulate the different concepts in automata theory and formal languages such as formal proofs, automata, regular expressions, Turing machines etc.",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Prove properties of languages, grammars and automata with rigorously formal mathematical methods"
+      "text": "Prove properties of languages, grammars and automata with rigorously formal mathematical methods",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-3",
-      "text": "Design of automata, RE and CFG"
+      "text": "Design of automata, RE and CFG",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Transform between equivalent NFAs, DFAs and REs"
+      "text": "Transform between equivalent NFAs, DFAs and REs",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-5",
-      "text": "Define Turing machines performing simple tasks"
+      "text": "Define Turing machines performing simple tasks",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-6",
-      "text": "Differentiate and manipulate formal descriptions of languages, automata and grammars with focus on regular and context-free languages, finite automata and regular expressions."
+      "text": "Differentiate and manipulate formal descriptions of languages, automata and grammars with focus on regular and context-free languages, finite automata and regular expressions.",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "Finite State Models: Language definitions preliminaries, Regular expressions/Regular languages, Finite automata Pumping lemma and non-regular language. Grammars and PDA: CFGs, Derivations, derivation trees and ambiguity, Simplifying CFLs, Normal form grammars and parsing, Decidability, Context sensitive languages, Turing machines, Post machine, Variations on TM, TM encoding, Universal Turing Machine, Defining Computers by TMs.",

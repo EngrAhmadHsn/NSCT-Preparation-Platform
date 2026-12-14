@@ -9,15 +9,18 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Understand network security threats and methods for security networks"
+      "text": "Understand network security threats and methods for security networks",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Secure wired networks by deploying various methods"
+      "text": "Secure wired networks by deploying various methods",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Secure wireless networks by deploying various methods"
+      "text": "Secure wireless networks by deploying various methods",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "Introduction to network security, Networking Concepts and Protocols, Network Threats and Vulnerabilities, Network Security Planning and Policy, Access Control, Defense against Network Attacks, DOS and DDOS detection and prevention, Firewalls, Intrusion Detection and Prevention Systems, Antivirus Filtering, Naming and DNS Security, DNSSEC, IP security, Secure Sockets Layer, VPN, Packet Sniffing and spoofing, Honeypot, Ethernet Security, Wireless Security, Wireless Attacks, Wireless LAN Security with 802.11i, Wireless Security Protocols, Wireless Intrusion Detection, Physical access and Security, Tor Network, Network Forensics. Defense against Network Attacks.",

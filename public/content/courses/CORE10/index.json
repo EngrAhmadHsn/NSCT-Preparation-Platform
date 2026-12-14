@@ -9,35 +9,43 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "algorithm"
+      "text": "algorithm",
+      "taxonomy": null
     },
     {
       "id": "CLO-2",
-      "text": "Identify the characteristics of data and/or other conditions or assumptions that lead to different behaviors."
+      "text": "Identify the characteristics of data and/or other conditions or assumptions that lead to different behaviors.",
+      "taxonomy": null
     },
     {
       "id": "CLO-3",
-      "text": "Determine informally the time and space complexity of simple algorithms"
+      "text": "Determine informally the time and space complexity of simple algorithms",
+      "taxonomy": null
     },
     {
       "id": "CLO-4",
-      "text": "List and contrast standard complexity classes"
+      "text": "List and contrast standard complexity classes",
+      "taxonomy": null
     },
     {
       "id": "CLO-5",
-      "text": "Use big O, Omega, Theta notation formally to give asymptotic upper bounds on time and space complexity of algorithms"
+      "text": "Use big O, Omega, Theta notation formally to give asymptotic upper bounds on time and space complexity of algorithms",
+      "taxonomy": null
     },
     {
       "id": "CLO-6",
-      "text": "Use of the strategies (brute-force, greedy, divide-and-conquer, and dynamic programming) to solve an appropriate problem"
+      "text": "Use of the strategies (brute-force, greedy, divide-and-conquer, and dynamic programming) to solve an appropriate problem",
+      "taxonomy": null
     },
     {
       "id": "CLO-7",
-      "text": "Solve problems using graph algorithms, including single-source and all-pairs shortest paths, and at least one minimum spanning tree algorithm"
+      "text": "Solve problems using graph algorithms, including single-source and all-pairs shortest paths, and at least one minimum spanning tree algorithm",
+      "taxonomy": null
     },
     {
       "id": "CLO-8",
-      "text": "Trace and/or implement a string-matching algorithm"
+      "text": "Trace and/or implement a string-matching algorithm",
+      "taxonomy": null
     }
   ],
   "outline": "Introduction; role of algorithms in computing, Analysis on nature of input and size of input Asymptotic notations; Big- -o, little- recurrence relations; Algorithm Design Techniques, Brute Force Approach, Divide-and-conquer approach; Merge, Quick Sort, Greedy approach; Dynamic programming; Elements of Dynamic Programming, Search trees; Heaps; Hashing; Graph algorithms, shortest paths, sparse graphs, String matching; Introduction to complexity classes.",

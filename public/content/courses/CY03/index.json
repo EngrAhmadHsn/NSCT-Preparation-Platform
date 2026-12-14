@@ -9,15 +9,18 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Develop knowledge about forensic law, standards, regulations and ethical values"
+      "text": "Develop knowledge about forensic law, standards, regulations and ethical values",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Conduct digital forensics for multiple platforms and applications by various tools"
+      "text": "Conduct digital forensics for multiple platforms and applications by various tools",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Generate reports based on digital forensic tools for security systems and platforms"
+      "text": "Generate reports based on digital forensic tools for security systems and platforms",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "An introduction to Digital Forensics; use of digital forensics; Key technical concepts; Challenges in Digital Forensics; The Difference between Computer Experts and Digital Forensics Experts; Investigative Process Methodologies; Education, Training, and Awareness; Laws, Standards, and Regulations; Ethics and Professional Conduct; Digital Evidence Management; Collecting evidence; Antiforensics; Network forensics; Mobile and Embedded Forensics; Cloud forensics; Internet Forensics; social media forensics; Investigation Methods for Collecting Digital Evidence; Digital Forensic Readiness; Digital forensics tools; Discovery of Computers and Storage Media; Discovery of Audio/ Video Evidence; Data Visualization; Data Sources; Graphing and Charting; Analyzing Data; Data Distributions; Analysis Scenarios; Data Visualization Tools.",

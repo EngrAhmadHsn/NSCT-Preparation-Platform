@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Understand techniques for information retrieval, language translation, and text classification."
+      "text": "Understand techniques for information retrieval, language translation, and text classification.",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Understand the advantages of using standard corpora. Identify examples of current corpora for a variety of NLP tasks."
+      "text": "Understand the advantages of using standard corpora. Identify examples of current corpora for a variety of NLP tasks.",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-3",
-      "text": "Understand and contrast deterministic and stochastic grammars, providing examples to show the adequacy of each"
+      "text": "Understand and contrast deterministic and stochastic grammars, providing examples to show the adequacy of each",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-4",
-      "text": "Solve classic and stochastic algorithms for parsing natural language."
+      "text": "Solve classic and stochastic algorithms for parsing natural language.",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "Introduction & History of NLP, Parsing algorithms, Basic Text Processing, Minimum Edit Distance, Language Modeling, Spelling Correction, Text Classification, Deterministic and stochastic grammars, CFGs, Representing meaning /Semantics, Semantic roles, Semantics and Vector models, Sentiment Analysis, Temporal representations, Corpus-based methods, N-grams and HMMs, Smoothing and backoff, POS tagging and morphology, Information retrieval, Vector space model, Precision and recall, Information extraction, Relation Extraction (dependency, constituency grammar), Language translation, Text classification, categorization, Bag of words model, Question and Answering, Text Summarization",

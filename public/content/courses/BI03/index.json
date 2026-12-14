@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Explain Mendelian and non-Mendelian inheritance"
+      "text": "Explain Mendelian and non-Mendelian inheritance",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Solve problems in transmission and population genetics"
+      "text": "Solve problems in transmission and population genetics",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Describe gene structure, expression and regulation"
+      "text": "Describe gene structure, expression and regulation",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-4",
-      "text": "Interpret the use of genetic data in modern biology"
+      "text": "Interpret the use of genetic data in modern biology",
+      "taxonomy": "C4 (Analyze)"
     }
   ],
   "outline": "Mendelian genetics and extensions, chromosomes and linkage, pedigree analysis, DNA structure and replication, gene expression and regulation, mutation and DNA repair, population and quantitative genetics, genetic technologies (PCR, cloning, sequencing), genomes and genetic variation, applications in medicine and agriculture.",

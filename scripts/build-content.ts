@@ -27,7 +27,7 @@ interface SnapshotCourse {
   appendix: string;
   creditHours: string;
   prerequisites: string;
-  clos: Array<{ id: string; text: string }>;
+  clos: CourseIndex['clos'];
   outline: string;
   outlineTopics: string[];
   vuCode: string;

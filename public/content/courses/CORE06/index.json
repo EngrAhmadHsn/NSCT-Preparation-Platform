@@ -9,15 +9,18 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Understand the fundamental constructs of Python programming language."
+      "text": "Understand the fundamental constructs of Python programming language.",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Understand key concepts in the field of artificial intelligence"
+      "text": "Understand key concepts in the field of artificial intelligence",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-3",
-      "text": "Implement artificial intelligence techniques and case studies"
+      "text": "Implement artificial intelligence techniques and case studies",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "An Introduction to Artificial Intelligence and its applications towards Knowledge Based Systems; Introduction to Reasoning and Knowledge Representation, Problem Solving by Searching (Informed searching, Uninformed searching, Heuristics, Local searching, Min-max algorithm, Alpha beta pruning, Game-playing); Case Studies: General Problem Solver, Eliza, Student, Macsyma; Learning from examples; ANN and Natural Language Processing; Recent trends in AI and applications of AI algorithms. Python programming language will be used to explore and illustrate various issues and techniques in Artificial Intelligence.",

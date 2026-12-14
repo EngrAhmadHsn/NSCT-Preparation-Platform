@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Explain the requirements engineering process and its challenges"
+      "text": "Explain the requirements engineering process and its challenges",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Elicit and analyze requirements using appropriate techniques"
+      "text": "Elicit and analyze requirements using appropriate techniques",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Specify and model requirements using use cases, user stories and UML"
+      "text": "Specify and model requirements using use cases, user stories and UML",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Validate and manage changing requirements"
+      "text": "Validate and manage changing requirements",
+      "taxonomy": "C4 (Analyze)"
     }
   ],
   "outline": "Requirements engineering process, stakeholders and elicitation techniques (interviews, workshops, observation, prototyping), functional and non-functional requirements, requirements analysis and negotiation, use cases and user stories, requirements modeling with UML, writing an SRS, requirements validation and verification, traceability and requirements change management, requirements in agile projects.",

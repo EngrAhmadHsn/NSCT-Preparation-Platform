@@ -13,15 +13,18 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Understand basic problem solving steps and logic constructs"
+          "text": "Understand basic problem solving steps and logic constructs",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Apply basic programing concepts"
+          "text": "Apply basic programing concepts",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Design and implement algorithms to solve real world problems"
+          "text": "Design and implement algorithms to solve real world problems",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Introduction to problem solving, a brief review of Von-Neumann architecture, Introduction to programming, role of compiler and linker, introduction to algorithms, basic data types and variables, input/output constructs, arithmetic, comparison and logical operators, conditional statements and execution flow for conditional statements, repetitive statements and execution flow for repetitive statements, lists and their memory organization, multi-dimensional lists, introduction to modular programming, function definition and calling, stack rolling and unrolling, string and string operations, pointers/references, static and dynamic memory allocation, File I/O operations.",
@@ -67,19 +70,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Understand principles of object oriented paradigm."
+          "text": "Understand principles of object oriented paradigm.",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Identify the objects & their relationships to build object oriented solution"
+          "text": "Identify the objects & their relationships to build object oriented solution",
+          "taxonomy": "C3 (Identify)"
         },
         {
           "id": "CLO-3",
-          "text": "Model a solution for a given problem using object oriented principles"
+          "text": "Model a solution for a given problem using object oriented principles",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Examine an object oriented solution"
+          "text": "Examine an object oriented solution",
+          "taxonomy": "C4 (Examine)"
         }
       ],
       "outline": "Introduction to object oriented design, history and advantages of object oriented design, introduction to object oriented programming concepts, classes, objects, data encapsulation, constructors, destructors, access modifiers, const vs non-const functions, static data members & functions, function overloading, operator overloading, identification of classes and their relationships, composition, aggregation, inheritance, multiple inheritance, polymorphism, abstract classes and interfaces, generic programming concepts, function & class templates, standard template library, object streams, data and object serialization using object streams, exception handling.",
@@ -131,19 +138,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain fundamental database concepts."
+          "text": "Explain fundamental database concepts.",
+          "taxonomy": "C2 (Explain)"
         },
         {
           "id": "CLO-2",
-          "text": "Design conceptual, logical and physical database schemas using different data models."
+          "text": "Design conceptual, logical and physical database schemas using different data models.",
+          "taxonomy": "C5 (Design)"
         },
         {
           "id": "CLO-3",
-          "text": "Identify functional dependencies and resolve database anomalies by normalizing database tables."
+          "text": "Identify functional dependencies and resolve database anomalies by normalizing database tables.",
+          "taxonomy": "C2 (Identify)"
         },
         {
           "id": "CLO-4",
-          "text": "Use Structured Query Language (SQL) for database definition and manipulation in any DBMS"
+          "text": "Use Structured Query Language (SQL) for database definition and manipulation in any DBMS",
+          "taxonomy": "C4 (Use)"
         }
       ],
       "outline": "Basic database concepts, Database approach vs. file based system, database architecture, three level schema architecture, data independence, relational data model, attributes, schemas, tuples, domains, relation instances, keys of relations, integrity constraints, relational algebra, selection, projection, Cartesian product, types of joins, normalization, functional dependencies, normal forms, entity relationship model, entity sets, attributes, relationship, entity-relationship diagrams, Structured Query Language (SQL), Joins and sub-queries in SQL, Grouping and aggregation in SQL, concurrency control, database backup and recovery, indexes, NoSQL systems.",
@@ -202,19 +213,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Implement various data structures and their algorithms and apply them in implementing simple applications"
+          "text": "Implement various data structures and their algorithms and apply them in implementing simple applications",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-2",
-          "text": "Analyze simple algorithms and determine their complexities."
+          "text": "Analyze simple algorithms and determine their complexities.",
+          "taxonomy": "C4 (Analyze)"
         },
         {
           "id": "CLO-3",
-          "text": "Apply the knowledge of data structure to other application domains."
+          "text": "Apply the knowledge of data structure to other application domains.",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Design new data structures and algorithms to solve problems."
+          "text": "Design new data structures and algorithms to solve problems.",
+          "taxonomy": "C6 (Design)"
         }
       ],
       "outline": "Abstract data types, complexity analysis, Big Oh notation, Stacks (linked lists and array implementations), Recursion and analyzing recursive algorithms, divide and conquer algorithms, Sorting algorithms (selection, insertion, merge, quick, bubble, heap, shell, radix, bucket), queue, dequeuer, priority queues (linked and array implementations of queues), linked list & its various types, sorted linked list, searching an unsorted array, binary search for sorted arrays, hashing and indexing, open addressing and chaining, trees and tree traversals, binary search trees, heaps, M-way tress, balanced trees, graphs, breadth-first and depth-first traversal, topological order, shortest path, adjacency matrix and adjacency list implementations, memory management and garbage collection.",
@@ -275,19 +290,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain key concepts of information security such as design principles, cryptography, risk management, and ethics"
+          "text": "Explain key concepts of information security such as design principles, cryptography, risk management, and ethics",
+          "taxonomy": "C2 (Explain)"
         },
         {
           "id": "CLO-2",
-          "text": "Discuss legal, ethical, and professional issues in information security"
+          "text": "Discuss legal, ethical, and professional issues in information security",
+          "taxonomy": "A2 (Discuss)"
         },
         {
           "id": "CLO-3",
-          "text": "Apply various security and risk management tools for achieving information security and privacy"
+          "text": "Apply various security and risk management tools for achieving information security and privacy",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Identify appropriate techniques to tackle and solve problems in the discipline of information security"
+          "text": "Identify appropriate techniques to tackle and solve problems in the discipline of information security",
+          "taxonomy": "C4 (Identify)"
         }
       ],
       "outline": "Information security foundations, security design principles; security mechanisms, symmetric and asymmetric cryptography, encryption, hash functions, digital signatures, key management, authentication and access control; software security, vulnerabilities and protections, malware, database security; network security, firewalls, intrusion detection; security policies, policy formation and enforcement, risk assessment, cybercrime, law and ethics in information security, privacy and anonymity of data.",
@@ -335,15 +354,18 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Understand the fundamental constructs of Python programming language."
+          "text": "Understand the fundamental constructs of Python programming language.",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Understand key concepts in the field of artificial intelligence"
+          "text": "Understand key concepts in the field of artificial intelligence",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-3",
-          "text": "Implement artificial intelligence techniques and case studies"
+          "text": "Implement artificial intelligence techniques and case studies",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "An Introduction to Artificial Intelligence and its applications towards Knowledge Based Systems; Introduction to Reasoning and Knowledge Representation, Problem Solving by Searching (Informed searching, Uninformed searching, Heuristics, Local searching, Min-max algorithm, Alpha beta pruning, Game-playing); Case Studies: General Problem Solver, Eliza, Student, Macsyma; Learning from examples; ANN and Natural Language Processing; Recent trends in AI and applications of AI algorithms. Python programming language will be used to explore and illustrate various issues and techniques in Artificial Intelligence.",
@@ -385,23 +407,28 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Describe the key terminologies and technologies of computer networks"
+          "text": "Describe the key terminologies and technologies of computer networks",
+          "taxonomy": "C2 (Describe)"
         },
         {
           "id": "CLO-2",
-          "text": "Explain the services and functions provided by each layer in the Internet protocol stack."
+          "text": "Explain the services and functions provided by each layer in the Internet protocol stack.",
+          "taxonomy": "C2 (Explain)"
         },
         {
           "id": "CLO-3",
-          "text": "Identify various internetworking devices and protocols and their functions in a networking"
+          "text": "Identify various internetworking devices and protocols and their functions in a networking",
+          "taxonomy": "C4 (Identify)"
         },
         {
           "id": "CLO-4",
-          "text": "Analyze working and performance of key technologies, algorithms and protocols"
+          "text": "Analyze working and performance of key technologies, algorithms and protocols",
+          "taxonomy": "C4 (Analyze)"
         },
         {
           "id": "CLO-5",
-          "text": "Build Computer Network on various Topologies"
+          "text": "Build Computer Network on various Topologies",
+          "taxonomy": "P3 (Build)"
         }
       ],
       "outline": "Introduction and protocols architecture, basic concepts of networking, network topologies, layered architecture, physical layer functionality, data link layer functionality, multiple access techniques, circuit switching and packet switching, LAN technologies, wireless networks, MAC addressing, networking devices, network layer protocols, IPv4 and IPv6, IP addressing, sub netting, CIDR, routing protocols, transport layer protocols, ports and sockets, connection establishment, flow and congestion control, application layer protocols, latest trends in computer networks.",
@@ -451,19 +478,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Describe various software engineering processes and activates"
+          "text": "Describe various software engineering processes and activates",
+          "taxonomy": "C1 (Describe)"
         },
         {
           "id": "CLO-2",
-          "text": "Apply the system modeling techniques to model a medium size software systems"
+          "text": "Apply the system modeling techniques to model a medium size software systems",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Apply software quality assurance and testing principles to medium size software systems"
+          "text": "Apply software quality assurance and testing principles to medium size software systems",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Discuss key principles and common methods for software project management such as scheduling, size estimation, cost estimation and risk analysis"
+          "text": "Discuss key principles and common methods for software project management such as scheduling, size estimation, cost estimation and risk analysis",
+          "taxonomy": "C2 (Discuss)"
         }
       ],
       "outline": "Nature of Software, Overview of Software Engineering, Professional software development, Software engineering practice, Software process structure, Software process models, Agile software Development, Agile process models, Agile development techniques, Requirements engineering process, Functional and non-functional requirements, Context models, Interaction models, Structural models, behavioral models, model driven engineering, Architectural design, Design and implementation, UML diagrams, Design patterns, Software testing and quality assurance, Software evolution, Project management and project planning, configuration management, Software Process improvement",
@@ -514,15 +545,18 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Understand the characteristics of different structures of the Operating Systems and identify the core functions of the Operating Systems"
+          "text": "Understand the characteristics of different structures of the Operating Systems and identify the core functions of the Operating Systems",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Analyze and evaluate the algorithms of the core functions of the Operating Systems and explain the major performance issues with regard to the core functions"
+          "text": "Analyze and evaluate the algorithms of the core functions of the Operating Systems and explain the major performance issues with regard to the core functions",
+          "taxonomy": "C5 (Evaluate)"
         },
         {
           "id": "CLO-3",
-          "text": "Demonstrate the knowledge in applying system software and tools available in modern operating systems."
+          "text": "Demonstrate the knowledge in applying system software and tools available in modern operating systems.",
+          "taxonomy": "C3 (Demonstrate)"
         }
       ],
       "outline": "Operating systems basics, system calls, process concept and scheduling, inter-process communication, multithreaded programming, multithreading models, threading issues, process scheduling algorithms, thread scheduling, multiple-processor scheduling, synchronization, critical section, synchronization hardware, synchronization problems, deadlocks, detecting and recovering from deadlocks, memory management, swapping, contiguous memory allocation, segmentation & paging, virtual memory management, demand paging, thrashing, memory-mapped files, file systems, file concept, directory and disk structure, directory implementation, free space management, disk structure and scheduling, swap space management, system protection, virtual machines, operating system security",
@@ -582,35 +616,43 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "algorithm"
+          "text": "algorithm",
+          "taxonomy": null
         },
         {
           "id": "CLO-2",
-          "text": "Identify the characteristics of data and/or other conditions or assumptions that lead to different behaviors."
+          "text": "Identify the characteristics of data and/or other conditions or assumptions that lead to different behaviors.",
+          "taxonomy": null
         },
         {
           "id": "CLO-3",
-          "text": "Determine informally the time and space complexity of simple algorithms"
+          "text": "Determine informally the time and space complexity of simple algorithms",
+          "taxonomy": null
         },
         {
           "id": "CLO-4",
-          "text": "List and contrast standard complexity classes"
+          "text": "List and contrast standard complexity classes",
+          "taxonomy": null
         },
         {
           "id": "CLO-5",
-          "text": "Use big O, Omega, Theta notation formally to give asymptotic upper bounds on time and space complexity of algorithms"
+          "text": "Use big O, Omega, Theta notation formally to give asymptotic upper bounds on time and space complexity of algorithms",
+          "taxonomy": null
         },
         {
           "id": "CLO-6",
-          "text": "Use of the strategies (brute-force, greedy, divide-and-conquer, and dynamic programming) to solve an appropriate problem"
+          "text": "Use of the strategies (brute-force, greedy, divide-and-conquer, and dynamic programming) to solve an appropriate problem",
+          "taxonomy": null
         },
         {
           "id": "CLO-7",
-          "text": "Solve problems using graph algorithms, including single-source and all-pairs shortest paths, and at least one minimum spanning tree algorithm"
+          "text": "Solve problems using graph algorithms, including single-source and all-pairs shortest paths, and at least one minimum spanning tree algorithm",
+          "taxonomy": null
         },
         {
           "id": "CLO-8",
-          "text": "Trace and/or implement a string-matching algorithm"
+          "text": "Trace and/or implement a string-matching algorithm",
+          "taxonomy": null
         }
       ],
       "outline": "Introduction; role of algorithms in computing, Analysis on nature of input and size of input Asymptotic notations; Big- -o, little- recurrence relations; Algorithm Design Techniques, Brute Force Approach, Divide-and-conquer approach; Merge, Quick Sort, Greedy approach; Dynamic programming; Elements of Dynamic Programming, Search trees; Heaps; Hashing; Graph algorithms, shortest paths, sparse graphs, String matching; Introduction to complexity classes.",
@@ -657,23 +699,28 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Describe basic machine learning concepts, theories and applications."
+          "text": "Describe basic machine learning concepts, theories and applications.",
+          "taxonomy": "C1 (Knowledge)"
         },
         {
           "id": "CLO-2",
-          "text": "Apply supervised learning techniques to solve classification problems of moderate complexity."
+          "text": "Apply supervised learning techniques to solve classification problems of moderate complexity.",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Apply unsupervised learning techniques to solve clustering problems of moderate complexity"
+          "text": "Apply unsupervised learning techniques to solve clustering problems of moderate complexity",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Apply reinforcement learning algorithms to environments with complex dynamics."
+          "text": "Apply reinforcement learning algorithms to environments with complex dynamics.",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-5",
-          "text": "Develop a reasonable size project using suitable machine learning technique"
+          "text": "Develop a reasonable size project using suitable machine learning technique",
+          "taxonomy": "C6 (Create)"
         }
       ],
       "outline": "Introduction to machine learning; concept learning: General-to-specific ordering of hypotheses, Version spaces Algorithm, Candidate elimination algorithm; Supervised Learning: decision trees, Naive Bayes, Artificial Neural Networks, Support Vector Machines, Overfitting, noisy data, and pruning, Measuring Classifier Accuracy; Linear and Logistic regression; Unsupervised Learning: Hierarchical Agglomerative Clustering, k-means partitional clustering; Self-Organizing Maps (SOM), k-Nearest-neighbor algorithm; Semi-supervised learning with EM using labeled and unlabeled data; Reinforcement Learning: Hidden Markov models, Monte Carlo inference, Exploration vs. Exploitation Trade-off, Markov Decision Processes; Ensemble Learning: Using committees of multiple hypotheses, Bagging, boosting.",
@@ -724,23 +771,28 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Understand the fundamentals of neural networks in AI"
+          "text": "Understand the fundamentals of neural networks in AI",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Explain how simple ANNs can be designed"
+          "text": "Explain how simple ANNs can be designed",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-3",
-          "text": "Apply ANN for classification Problems"
+          "text": "Apply ANN for classification Problems",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Apply deep learning algorithms to real-world problems"
+          "text": "Apply deep learning algorithms to real-world problems",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-5",
-          "text": "Analyze results from deep learning to select appropriate solutions"
+          "text": "Analyze results from deep learning to select appropriate solutions",
+          "taxonomy": "C4 (Analyze)"
         }
       ],
       "outline": "Introduction and history of neural networks, Basic architecture of neural networks, Perceptron and Adaline (Minimum Error Learning) for classification. Basics of deep learning, learning networks, Shallow vs. Deep learning etc.; Machine learning theory training and test sets, evaluation, etc. Selected topics from: Gradient descent (Delta) rule, Hebbian, Neo-Hebbian and Differential Hebbian Learning, Drive Reinforcement Theory, Kohonen Self Organizing Maps, Associative memory, Bi-directional associative memory (BAM), Energy surfaces, The Boltzmann machines, Backpropagation Networks, Feedforward Networks; Theory of Generalization; Multi-layer perceptrons, error back-propagation; Deep convolutional networks, Computational complexity of feed forward and deep convolutional neural networks; Unsupervised deep learning including auto-encoders; Deep belief networks; Restricted Boltzman Machines; Deep Recurrent Neural Networks (BPTT, LSTM, etc.); GPU programming for deep learning CuDNN; Generative adversarial networks (GANs); Sparse coding and auto-encoders; Data augmentation, elastic distortions, data normalization; Mitigating overfitting with dropout, batch normalization, dropconnect; Novel architectures, ResNet, GoogleNet, etc",
@@ -807,19 +859,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Understand techniques for information retrieval, language translation, and text classification."
+          "text": "Understand techniques for information retrieval, language translation, and text classification.",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Understand the advantages of using standard corpora. Identify examples of current corpora for a variety of NLP tasks."
+          "text": "Understand the advantages of using standard corpora. Identify examples of current corpora for a variety of NLP tasks.",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-3",
-          "text": "Understand and contrast deterministic and stochastic grammars, providing examples to show the adequacy of each"
+          "text": "Understand and contrast deterministic and stochastic grammars, providing examples to show the adequacy of each",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-4",
-          "text": "Solve classic and stochastic algorithms for parsing natural language."
+          "text": "Solve classic and stochastic algorithms for parsing natural language.",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Introduction & History of NLP, Parsing algorithms, Basic Text Processing, Minimum Edit Distance, Language Modeling, Spelling Correction, Text Classification, Deterministic and stochastic grammars, CFGs, Representing meaning /Semantics, Semantic roles, Semantics and Vector models, Sentiment Analysis, Temporal representations, Corpus-based methods, N-grams and HMMs, Smoothing and backoff, POS tagging and morphology, Information retrieval, Vector space model, Precision and recall, Information extraction, Relation Extraction (dependency, constituency grammar), Language translation, Text classification, categorization, Bag of words model, Question and Answering, Text Summarization",
@@ -875,19 +931,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain the mechanisms of evolution"
+          "text": "Explain the mechanisms of evolution",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Interpret phylogenetic trees and evolutionary relationships"
+          "text": "Interpret phylogenetic trees and evolutionary relationships",
+          "taxonomy": "C4 (Analyze)"
         },
         {
           "id": "CLO-3",
-          "text": "Apply population genetics concepts to simple problems"
+          "text": "Apply population genetics concepts to simple problems",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Use computational tools for basic evolutionary analysis"
+          "text": "Use computational tools for basic evolutionary analysis",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Origin of life and history of evolutionary thought, natural selection, genetic drift, gene flow and mutation, population genetics and Hardy-Weinberg equilibrium, speciation, molecular evolution and molecular clocks, phylogenetics and tree construction, comparative genomics and human evolution, computational tools for evolutionary analysis.",
@@ -923,19 +983,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Describe the scope, databases and resources of bioinformatics"
+          "text": "Describe the scope, databases and resources of bioinformatics",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Perform sequence alignment and database searches"
+          "text": "Perform sequence alignment and database searches",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Explain algorithms used for sequence analysis and phylogenetics"
+          "text": "Explain algorithms used for sequence analysis and phylogenetics",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-4",
-          "text": "Develop simple scripts to process biological data"
+          "text": "Develop simple scripts to process biological data",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Introduction to bioinformatics and biological databases (GenBank, UniProt, PDB), sequence formats, pairwise alignment (dynamic programming), BLAST and database searching, multiple sequence alignment, phylogenetic analysis, gene and motif finding, introduction to protein structure prediction, introduction to microarray and sequencing data analysis, scripting for biological data (e.g., Python/BioPython).",
@@ -974,19 +1038,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain Mendelian and non-Mendelian inheritance"
+          "text": "Explain Mendelian and non-Mendelian inheritance",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Solve problems in transmission and population genetics"
+          "text": "Solve problems in transmission and population genetics",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Describe gene structure, expression and regulation"
+          "text": "Describe gene structure, expression and regulation",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-4",
-          "text": "Interpret the use of genetic data in modern biology"
+          "text": "Interpret the use of genetic data in modern biology",
+          "taxonomy": "C4 (Analyze)"
         }
       ],
       "outline": "Mendelian genetics and extensions, chromosomes and linkage, pedigree analysis, DNA structure and replication, gene expression and regulation, mutation and DNA repair, population and quantitative genetics, genetic technologies (PCR, cloning, sequencing), genomes and genetic variation, applications in medicine and agriculture.",
@@ -1024,19 +1092,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Acquire knowledge related to the concepts, tools and techniques for the design of digital electronic circuits"
+          "text": "Acquire knowledge related to the concepts, tools and techniques for the design of digital electronic circuits",
+          "taxonomy": null
         },
         {
           "id": "CLO-2",
-          "text": "Demonstrate the skills to design and analyze both combinational and sequential circuits using a variety of techniques"
+          "text": "Demonstrate the skills to design and analyze both combinational and sequential circuits using a variety of techniques",
+          "taxonomy": null
         },
         {
           "id": "CLO-3",
-          "text": "Apply the acquired knowledge to simulate and implement small-scale digital circuits"
+          "text": "Apply the acquired knowledge to simulate and implement small-scale digital circuits",
+          "taxonomy": null
         },
         {
           "id": "CLO-4",
-          "text": "Understand the relationship between abstract logic characterizations and practical electrical implementations."
+          "text": "Understand the relationship between abstract logic characterizations and practical electrical implementations.",
+          "taxonomy": null
         }
       ],
       "outline": "Number Systems, Logic Gates, Boolean Algebra, Combination logic circuits and designs, Simplification Methods (K-Map, Quinn Mc-Cluskey method), Flip Flops and Latches, Asynchronous and Synchronous circuits, Counters, Shift Registers, Counters, Triggered devices & its types. Mealy machines and Moore machines. Binary Arithmetic and Arithmetic Circuits, Memory Elements, State Machines. Introduction Programmable Logic Devices (CPLD, FPGA) Lab Assignments using tools such as Verilog HDL/VHDL, MultiSim.",
@@ -1078,23 +1150,28 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain instruction set architecture design and how high-level programs map to machine instructions"
+          "text": "Explain instruction set architecture design and how high-level programs map to machine instructions",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Analyze processor performance using execution time, CPI, clock rate and"
+          "text": "Analyze processor performance using execution time, CPI, clock rate and",
+          "taxonomy": "C4 (Analyze)"
         },
         {
           "id": "CLO-3",
-          "text": "Design the datapath and control of a pipelined processor and resolve pipeline hazards"
+          "text": "Design the datapath and control of a pipelined processor and resolve pipeline hazards",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Analyze the performance of a memory hierarchy, including caches and virtual memory"
+          "text": "Analyze the performance of a memory hierarchy, including caches and virtual memory",
+          "taxonomy": "C4 (Analyze)"
         },
         {
           "id": "CLO-5",
-          "text": "Explain instruction-, data- and thread-level parallelism in modern processors"
+          "text": "Explain instruction-, data- and thread-level parallelism in modern processors",
+          "taxonomy": "C2 (Understand)"
         }
       ],
       "outline": "energy; instruction set architecture (RISC-V or MIPS), instruction formats and addressing modes, RISC vs CISC; computer arithmetic, integer and IEEE 754 floating-point units; single-cycle and multi-cycle datapath and control; pipelining, structural, data and control hazards, forwarding, stalls and branch prediction; memory hierarchy, cache organization (direct-mapped and set-associative), replacement and write policies, cache performance; virtual memory, page tables and TLBs; instruction-level parallelism, superscalar and out-of-order execution; data-level parallelism, vector, SIMD and GPU architectures; thread- level parallelism, multicore processors and cache coherence; I/O, buses and storage. Lab work using a hardware description language (Verilog/VHDL) or an architecture simulator.",
@@ -1146,19 +1223,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Classify and represent continuous- and discrete-time signals and systems"
+          "text": "Classify and represent continuous- and discrete-time signals and systems",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Analyze LTI systems using convolution"
+          "text": "Analyze LTI systems using convolution",
+          "taxonomy": "C4 (Analyze)"
         },
         {
           "id": "CLO-3",
-          "text": "Apply Fourier and Laplace/Z transforms to signals and systems"
+          "text": "Apply Fourier and Laplace/Z transforms to signals and systems",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Simulate signals and systems using computational tools"
+          "text": "Simulate signals and systems using computational tools",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Signal classification and basic operations, system properties (linearity, time invariance, causality, stability), LTI systems and convolution, Fourier series and Fourier transform, Laplace transform, sampling theorem, discrete-time signals and systems, Z-transform, frequency response, simulation with MATLAB or Python.",
@@ -1197,27 +1278,33 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain and manipulate the different concepts in automata theory and formal languages such as formal proofs, automata, regular expressions, Turing machines etc."
+          "text": "Explain and manipulate the different concepts in automata theory and formal languages such as formal proofs, automata, regular expressions, Turing machines etc.",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Prove properties of languages, grammars and automata with rigorously formal mathematical methods"
+          "text": "Prove properties of languages, grammars and automata with rigorously formal mathematical methods",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-3",
-          "text": "Design of automata, RE and CFG"
+          "text": "Design of automata, RE and CFG",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Transform between equivalent NFAs, DFAs and REs"
+          "text": "Transform between equivalent NFAs, DFAs and REs",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-5",
-          "text": "Define Turing machines performing simple tasks"
+          "text": "Define Turing machines performing simple tasks",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-6",
-          "text": "Differentiate and manipulate formal descriptions of languages, automata and grammars with focus on regular and context-free languages, finite automata and regular expressions."
+          "text": "Differentiate and manipulate formal descriptions of languages, automata and grammars with focus on regular and context-free languages, finite automata and regular expressions.",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Finite State Models: Language definitions preliminaries, Regular expressions/Regular languages, Finite automata Pumping lemma and non-regular language. Grammars and PDA: CFGs, Derivations, derivation trees and ambiguity, Simplifying CFLs, Normal form grammars and parsing, Decidability, Context sensitive languages, Turing machines, Post machine, Variations on TM, TM encoding, Universal Turing Machine, Defining Computers by TMs.",
@@ -1258,23 +1345,28 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain instruction set architecture design and how high-level programs map to machine instructions"
+          "text": "Explain instruction set architecture design and how high-level programs map to machine instructions",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Analyze processor performance using execution time, CPI, clock rate and"
+          "text": "Analyze processor performance using execution time, CPI, clock rate and",
+          "taxonomy": "C4 (Analyze)"
         },
         {
           "id": "CLO-3",
-          "text": "Design the datapath and control of a pipelined processor and resolve pipeline hazards"
+          "text": "Design the datapath and control of a pipelined processor and resolve pipeline hazards",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Analyze the performance of a memory hierarchy, including caches and virtual memory"
+          "text": "Analyze the performance of a memory hierarchy, including caches and virtual memory",
+          "taxonomy": "C4 (Analyze)"
         },
         {
           "id": "CLO-5",
-          "text": "Explain instruction-, data- and thread-level parallelism in modern processors"
+          "text": "Explain instruction-, data- and thread-level parallelism in modern processors",
+          "taxonomy": "C2 (Understand)"
         }
       ],
       "outline": "energy; instruction set architecture (RISC-V or MIPS), instruction formats and addressing modes, RISC vs CISC; computer arithmetic, integer and IEEE 754 floating-point units; single-cycle and multi-cycle datapath and control; pipelining, structural, data and control hazards, forwarding, stalls and branch prediction; memory hierarchy, cache organization (direct-mapped and set-associative), replacement and write policies, cache performance; virtual memory, page tables and TLBs; instruction-level parallelism, superscalar and out-of-order execution; data-level parallelism, vector, SIMD and GPU architectures; thread- level parallelism, multicore processors and cache coherence; I/O, buses and storage. Lab work using a hardware description language (Verilog/VHDL) or an architecture simulator.",
@@ -1326,15 +1418,18 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Learn about parallel and distributed computers"
+          "text": "Learn about parallel and distributed computers",
+          "taxonomy": null
         },
         {
           "id": "CLO-2",
-          "text": "Write portable programs for parallel or distributed architectures using Message-Passing Interface (MPI) library"
+          "text": "Write portable programs for parallel or distributed architectures using Message-Passing Interface (MPI) library",
+          "taxonomy": null
         },
         {
           "id": "CLO-3",
-          "text": "Analyze complex problems with shared memory programming with openMP"
+          "text": "Analyze complex problems with shared memory programming with openMP",
+          "taxonomy": null
         }
       ],
       "outline": "Asynchronous/synchronous computation/communication, concurrency control, fault tolerance, GPU architecture and programming, heterogeneity, interconnection topologies, load balancing, memory consistency model, memory hierarchies, Message passing interface (MPI), MIMD/SIMD, multithreaded programming, parallel algorithms & architectures, parallel I/O, performance analysis and tuning, power, programming models (data parallel, task parallel, process-centric, shared/distributed memory), scalability and performance studies, scheduling, storage systems, synchronization, and tools (Cuda, Swift, Globus, Condor, Amazon AWS, OpenStack, Cilk, gdb, threads, MPICH, OpenMP, Hadoop, FUSE).",
@@ -1396,15 +1491,18 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Understand network security threats and methods for security networks"
+          "text": "Understand network security threats and methods for security networks",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Secure wired networks by deploying various methods"
+          "text": "Secure wired networks by deploying various methods",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Secure wireless networks by deploying various methods"
+          "text": "Secure wireless networks by deploying various methods",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Introduction to network security, Networking Concepts and Protocols, Network Threats and Vulnerabilities, Network Security Planning and Policy, Access Control, Defense against Network Attacks, DOS and DDOS detection and prevention, Firewalls, Intrusion Detection and Prevention Systems, Antivirus Filtering, Naming and DNS Security, DNSSEC, IP security, Secure Sockets Layer, VPN, Packet Sniffing and spoofing, Honeypot, Ethernet Security, Wireless Security, Wireless Attacks, Wireless LAN Security with 802.11i, Wireless Security Protocols, Wireless Intrusion Detection, Physical access and Security, Tor Network, Network Forensics. Defense against Network Attacks.",
@@ -1455,15 +1553,18 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Comprehend software security standards, models, processes and best practices that need to be incorporated throughout the software development lifecycle."
+          "text": "Comprehend software security standards, models, processes and best practices that need to be incorporated throughout the software development lifecycle.",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Identify insecure programming patterns and the ability to replace them with secure alternatives."
+          "text": "Identify insecure programming patterns and the ability to replace them with secure alternatives.",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-3",
-          "text": "Know tools for software security analysis and testing, and the ability to use them in practice and understand their capabilities and limitations."
+          "text": "Know tools for software security analysis and testing, and the ability to use them in practice and understand their capabilities and limitations.",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Secure software concepts; System issues; System properties; Software Project Time Management; Software Project Costing; Software Quality Assurance; Security Concepts in the SDLC; Risk management; Security standards (e.g., coding standards, NIST standards, Federal Information Processing Standards); Best practices (e.g., OWASP development guide, OWASP code review guide, OWASP testing guide); Security methodologies (e.g., Socratic Methodology, Operationally Critical Threat, Asset, and Vulnerability Evaluation, STRIDE and DREAD, Open Source Security Testing Methodology Manual); Security frameworks (e.g., Zachman Framework, Control Objectives for Information and Related Technology, Sherwood Applied Business Security Architecture (SABSA)); Regulations-Privacy and Compliance; Security Models (e.g., BLP Confidentiality Model, Clark and Wilson Model (Access Triple Model)); Trusted Computing; Secure Software Requirements (Sources for Security Requirements, Types of Security Requirements); Secure Software Design (Design consideration, Information Technology Security Principles and Secure Design, Designing Secure Design Principles); Design Processes; Secure Software Implementation/Coding; Software Development Methodologies; Common Software Vulnerabilities and Controls; Defensive Coding Practices Concepts and Techniques; Code Vulnerabilities and Avoiding Polymorphic Malware Attacks: Buffer overflow, Format string bug, Code vulnerabilities SQL Injection, Cross-site Scripting, Cross-site Request Forgery, Session management, Replication of vulnerabilities and exploitation; Secure Software Testing; Security Testing Methodologies; Software Security Testing; Software Acceptance; Legal Protection Mechanisms; Software Deployment- Operations- Maintenance and Disposal.",
@@ -1544,15 +1645,18 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Develop knowledge about forensic law, standards, regulations and ethical values"
+          "text": "Develop knowledge about forensic law, standards, regulations and ethical values",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Conduct digital forensics for multiple platforms and applications by various tools"
+          "text": "Conduct digital forensics for multiple platforms and applications by various tools",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Generate reports based on digital forensic tools for security systems and platforms"
+          "text": "Generate reports based on digital forensic tools for security systems and platforms",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "An introduction to Digital Forensics; use of digital forensics; Key technical concepts; Challenges in Digital Forensics; The Difference between Computer Experts and Digital Forensics Experts; Investigative Process Methodologies; Education, Training, and Awareness; Laws, Standards, and Regulations; Ethics and Professional Conduct; Digital Evidence Management; Collecting evidence; Antiforensics; Network forensics; Mobile and Embedded Forensics; Cloud forensics; Internet Forensics; social media forensics; Investigation Methods for Collecting Digital Evidence; Digital Forensic Readiness; Digital forensics tools; Discovery of Computers and Storage Media; Discovery of Audio/ Video Evidence; Data Visualization; Data Sources; Graphing and Charting; Analyzing Data; Data Distributions; Analysis Scenarios; Data Visualization Tools.",
@@ -1611,19 +1715,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Apply preprocessing techniques on any given raw data."
+          "text": "Apply preprocessing techniques on any given raw data.",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-2",
-          "text": "Select and apply proper data mining algorithm to discover interesting patterns"
+          "text": "Select and apply proper data mining algorithm to discover interesting patterns",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Analyze and extract patterns to solve problems and point out how to deploy solution"
+          "text": "Analyze and extract patterns to solve problems and point out how to deploy solution",
+          "taxonomy": "C4 (Analyze)"
         },
         {
           "id": "CLO-4",
-          "text": "Evaluate systematically supervised, semi supervised and unsupervised models and algorithms with respect to their accuracy"
+          "text": "Evaluate systematically supervised, semi supervised and unsupervised models and algorithms with respect to their accuracy",
+          "taxonomy": "C4 (Analyze)"
         }
       ],
       "outline": "Introduction to data mining and basic concepts, Pre-Processing Techniques & Summary Statistics, Association Rule mining using Apriori Algorithm and Frequent Pattern Trees, Introduction to Classification Types, Supervised Classification (Decision trees, Naïve Bayes Classification, K-Nearest Neighbors, Support Vector Machines etc.), Unsupervised Classification (K Means, K Median, Hierarchical and Divisive Clustering, Kohonen Self Organizing maps), outlier & anomaly detection, Web and Social Network Mining, Data Mining Trends and Research Frontiers. Implementing concepts using Python",
@@ -1664,19 +1772,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Provides knowledge about importance, necessity, and justification of performing exploratory data analysis and visualization"
+          "text": "Provides knowledge about importance, necessity, and justification of performing exploratory data analysis and visualization",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Introduce various type of charts along with their alternatives solution to show same data from versatile aspects."
+          "text": "Introduce various type of charts along with their alternatives solution to show same data from versatile aspects.",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-3",
-          "text": "Improving the competency of the students to analyze different problems and select the most appropriate solution."
+          "text": "Improving the competency of the students to analyze different problems and select the most appropriate solution.",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Use of R, various recent tools, and technologies to develop hands-on skills for exploratory data analysis and visualization."
+          "text": "Use of R, various recent tools, and technologies to develop hands-on skills for exploratory data analysis and visualization.",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Introduction of Exploratory Data Analysis and Visualization, Building Blocks and Basic Operations; Types of Exploratory Graphs, single and multi-dimensional summaries, five number summary, box plots, histogram, bar plot and others; Distributions, their representation using histograms, outliers, variance; Probability Mass Functions and their visualization; Cumulative distribution functions, percentile-based statistics, random numbers; Modelling distributions, exponential, normal, lognormal, pareto; Probability density functions, kernel density estimation; Relationship between variables, scatter plots, correlation, covariance; Estimation and Hypothesis Testing; Clustering using K-means and Hierarchical; Time series and survival analysis; Implementing concepts with R (or similar language)",
@@ -1733,15 +1845,18 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Understand the fundamental concepts of Big Data and its programming paradigm."
+          "text": "Understand the fundamental concepts of Big Data and its programming paradigm.",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Hadoop/MapReduce Programming, Framework, and Ecosystem"
+          "text": "Hadoop/MapReduce Programming, Framework, and Ecosystem",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Apache Spark Programming"
+          "text": "Apache Spark Programming",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Introduction and Overview of Big Data Systems; Platforms for Big Data, Hadoop as a Platform, Hadoop Distributed File Systems (HDFS), MapReduce Framework, Resource Management in the cluster (YARN), Apache Scala Basic, Apache Scala Advances, Resilient Distributed Datasets (RDD), Apache Spark, Apache Spark SQL, Data analytics on Hadoop / Spark, Machine learning on Hadoop / Spark, Spark Streaming, Other Components of Hadoop Ecosystem",
@@ -1782,19 +1897,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain system development life cycle approaches"
+          "text": "Explain system development life cycle approaches",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Gather and analyze requirements for an information system"
+          "text": "Gather and analyze requirements for an information system",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Model processes and data using DFDs, ERDs and UML"
+          "text": "Model processes and data using DFDs, ERDs and UML",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Prepare a system analysis document for a business problem"
+          "text": "Prepare a system analysis document for a business problem",
+          "taxonomy": "C6 (Create)"
         }
       ],
       "outline": "Information systems and the SDLC, development methodologies, project initiation and feasibility analysis, requirements elicitation, process modeling (DFDs), data modeling (ERDs), object-oriented analysis with UML, system proposal and documentation, introduction to design, implementation and maintenance considerations.",
@@ -1830,19 +1949,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain ERP concepts, modules and architecture"
+          "text": "Explain ERP concepts, modules and architecture",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Map business processes to ERP functionality"
+          "text": "Map business processes to ERP functionality",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Describe ERP implementation methodologies and risks"
+          "text": "Describe ERP implementation methodologies and risks",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-4",
-          "text": "Configure basic business processes in an ERP system"
+          "text": "Configure basic business processes in an ERP system",
+          "taxonomy": "P3 (Perform)"
         }
       ],
       "outline": "Evolution of enterprise systems and ERP, ERP modules (finance, HR, supply chain, sales, manufacturing), business process reengineering, ERP architecture, ERP selection and implementation life cycle, customization and integration, change management and training, ERP and e-business, post- implementation issues, hands-on with an ERP system (e.g., SAP or Odoo).",
@@ -1882,19 +2005,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain the role of information systems in organizations"
+          "text": "Explain the role of information systems in organizations",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Apply IS strategy and governance concepts to organizational cases"
+          "text": "Apply IS strategy and governance concepts to organizational cases",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Analyze IT investment and risk issues"
+          "text": "Analyze IT investment and risk issues",
+          "taxonomy": "C4 (Analyze)"
         },
         {
           "id": "CLO-4",
-          "text": "Discuss ethical, legal and security issues in IS management"
+          "text": "Discuss ethical, legal and security issues in IS management",
+          "taxonomy": "A2 (Discuss)"
         }
       ],
       "outline": "Information systems in organizations, IS strategy and alignment with business goals, IT governance, decision support and management information systems, data and knowledge management, IT investment and value, outsourcing and sourcing decisions, IS security and risk management, ethical and legal issues, managing IS projects and change.",
@@ -1930,19 +2057,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain web architecture and protocols"
+          "text": "Explain web architecture and protocols",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Develop interactive web pages using HTML, CSS and JavaScript"
+          "text": "Develop interactive web pages using HTML, CSS and JavaScript",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Build server-side web applications connected to a database"
+          "text": "Build server-side web applications connected to a database",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Apply basic web security and deployment practices"
+          "text": "Apply basic web security and deployment practices",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Internet and web architecture, HTTP, HTML5 and CSS3, responsive design, JavaScript and DOM, client-side frameworks, server-side programming (e.g., Node.js or PHP), RESTful services and APIs, database connectivity, sessions and authentication, web security basics, web hosting and deployment.",
@@ -1981,19 +2112,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Describe the roles and responsibilities of a database administrator"
+          "text": "Describe the roles and responsibilities of a database administrator",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Install, configure and secure a DBMS"
+          "text": "Install, configure and secure a DBMS",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Perform backup, recovery and performance tuning"
+          "text": "Perform backup, recovery and performance tuning",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Manage users, privileges and database objects"
+          "text": "Manage users, privileges and database objects",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "DBA roles, DBMS architecture and installation, storage structures, user and privilege management, database security and auditing, backup and recovery strategies, monitoring and performance tuning, indexing and query optimization, high availability and replication, data migration, hands-on administration of a DBMS (e.g., Oracle, SQL Server or PostgreSQL).",
@@ -2032,19 +2167,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Install and configure server operating systems"
+          "text": "Install and configure server operating systems",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-2",
-          "text": "Manage users, services and storage on servers"
+          "text": "Manage users, services and storage on servers",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Configure and troubleshoot network services"
+          "text": "Configure and troubleshoot network services",
+          "taxonomy": "C4 (Analyze)"
         },
         {
           "id": "CLO-4",
-          "text": "Apply backup, monitoring and basic security practices"
+          "text": "Apply backup, monitoring and basic security practices",
+          "taxonomy": "C3 (Apply)"
         }
       ],
       "outline": "Role of a system administrator, installing and configuring Linux and Windows servers, user and group management, file systems and storage, process and service management, scripting for automation, network configuration and services (DNS, DHCP, web, mail), directory services, monitoring and logging, backup and recovery, basic system hardening.",
@@ -2083,19 +2222,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain multimedia data types, formats and compression techniques"
+          "text": "Explain multimedia data types, formats and compression techniques",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Describe the requirements of multimedia on mobile platforms"
+          "text": "Describe the requirements of multimedia on mobile platforms",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-3",
-          "text": "Develop a mobile application with multimedia content"
+          "text": "Develop a mobile application with multimedia content",
+          "taxonomy": "C6 (Create)"
         },
         {
           "id": "CLO-4",
-          "text": "Evaluate multimedia quality and performance on mobile devices"
+          "text": "Evaluate multimedia quality and performance on mobile devices",
+          "taxonomy": "C5 (Evaluate)"
         }
       ],
       "outline": "Multimedia fundamentals: text, images, audio, video and animation, digital representation and file formats, compression standards (JPEG, MP3, MPEG/H.264), multimedia streaming and delivery over mobile networks, mobile device capabilities and constraints, mobile multimedia APIs, authoring tools, mobile application development with multimedia, quality of service.",
@@ -2134,19 +2277,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain game design principles and the game development process"
+          "text": "Explain game design principles and the game development process",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Prepare a game design document"
+          "text": "Prepare a game design document",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Develop a prototype game using a game engine"
+          "text": "Develop a prototype game using a game engine",
+          "taxonomy": "C6 (Create)"
         },
         {
           "id": "CLO-4",
-          "text": "Evaluate a game through playtesting"
+          "text": "Evaluate a game through playtesting",
+          "taxonomy": "C5 (Evaluate)"
         }
       ],
       "outline": "History and genres of games, elements of game design (mechanics, dynamics, aesthetics), game design document, level design and storytelling, game development life cycle and team roles, introduction to a game engine (e.g., Unity), game loop, asset pipeline, prototyping, playtesting and iteration, game monetization and publishing.",
@@ -2186,19 +2333,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain the stages of video production"
+          "text": "Explain the stages of video production",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Plan and script a video project"
+          "text": "Plan and script a video project",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Shoot and edit video using professional tools"
+          "text": "Shoot and edit video using professional tools",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Produce a short video with sound, titles and effects"
+          "text": "Produce a short video with sound, titles and effects",
+          "taxonomy": "C6 (Create)"
         }
       ],
       "outline": "Pre-production, production and post-production workflow, scripting and storyboarding, camera operation and composition, lighting and sound recording, video editing and transitions, color correction, titles and basic visual effects, audio mixing, export formats and compression, distribution and basic production ethics.",
@@ -2235,19 +2386,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Apply coding standards and best practices when constructing software"
+          "text": "Apply coding standards and best practices when constructing software",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-2",
-          "text": "Use version control and build tools in a team environment"
+          "text": "Use version control and build tools in a team environment",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Apply debugging, unit testing and refactoring techniques"
+          "text": "Apply debugging, unit testing and refactoring techniques",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Develop a working application using a modern framework"
+          "text": "Develop a working application using a modern framework",
+          "taxonomy": "C6 (Create)"
         }
       ],
       "outline": "Software construction fundamentals, coding standards and defensive programming, code review, version control and branching strategies, build automation and continuous integration, debugging, unit testing and test-driven development, refactoring, API and framework use, configuration management, deployment basics, working in agile teams.",
@@ -2285,19 +2440,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain software quality concepts, standards and models"
+          "text": "Explain software quality concepts, standards and models",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Apply software quality assurance activities in a project"
+          "text": "Apply software quality assurance activities in a project",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Design and execute test plans and test cases"
+          "text": "Design and execute test plans and test cases",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Analyze software metrics to assess product and process quality"
+          "text": "Analyze software metrics to assess product and process quality",
+          "taxonomy": "C4 (Analyze)"
         }
       ],
       "outline": "Software quality concepts and cost of quality, quality standards and models (ISO 9001, ISO/IEC 25010, CMMI), software quality assurance planning, reviews and inspections, verification and validation, testing levels and techniques (black box, white box), test automation, defect management, software metrics, process improvement.",
@@ -2336,19 +2495,23 @@
       "clos": [
         {
           "id": "CLO-1",
-          "text": "Explain the requirements engineering process and its challenges"
+          "text": "Explain the requirements engineering process and its challenges",
+          "taxonomy": "C2 (Understand)"
         },
         {
           "id": "CLO-2",
-          "text": "Elicit and analyze requirements using appropriate techniques"
+          "text": "Elicit and analyze requirements using appropriate techniques",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-3",
-          "text": "Specify and model requirements using use cases, user stories and UML"
+          "text": "Specify and model requirements using use cases, user stories and UML",
+          "taxonomy": "C3 (Apply)"
         },
         {
           "id": "CLO-4",
-          "text": "Validate and manage changing requirements"
+          "text": "Validate and manage changing requirements",
+          "taxonomy": "C4 (Analyze)"
         }
       ],
       "outline": "Requirements engineering process, stakeholders and elicitation techniques (interviews, workshops, observation, prototyping), functional and non-functional requirements, requirements analysis and negotiation, use cases and user stories, requirements modeling with UML, writing an SRS, requirements validation and verification, traceability and requirements change management, requirements in agile projects.",

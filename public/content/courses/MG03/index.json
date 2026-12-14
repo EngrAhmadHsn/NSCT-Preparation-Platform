@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Explain the stages of video production"
+      "text": "Explain the stages of video production",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Plan and script a video project"
+      "text": "Plan and script a video project",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Shoot and edit video using professional tools"
+      "text": "Shoot and edit video using professional tools",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Produce a short video with sound, titles and effects"
+      "text": "Produce a short video with sound, titles and effects",
+      "taxonomy": "C6 (Create)"
     }
   ],
   "outline": "Pre-production, production and post-production workflow, scripting and storyboarding, camera operation and composition, lighting and sound recording, video editing and transitions, color correction, titles and basic visual effects, audio mixing, export formats and compression, distribution and basic production ethics.",

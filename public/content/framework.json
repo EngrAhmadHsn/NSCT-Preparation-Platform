@@ -1,5 +1,34 @@
 {
   "source": "NSCT 2027 - Framework, Design and Specification.pdf",
+  "sourceDocument": {
+    "url": "https://www.hec.gov.pk/english/HECAnnouncements/Documents/NSCT/NSCT%202027%20-%20%20Framework%2C%20Design%20and%20Specification.pdf",
+    "sha256": "5b72c19b01d85ac9ba8dd15650a1fe5b1a7539195eec2087afaaeb671ffc4a52",
+    "pages": {
+      "industryReadiness": 4,
+      "format": [
+        6,
+        7
+      ],
+      "coursesAndWeights": [
+        8,
+        9
+      ],
+      "bloomGaMatrix": 10,
+      "competenciesAndWriting": [
+        10,
+        12
+      ],
+      "courseAppendices": [
+        26,
+        76
+      ]
+    }
+  },
+  "practiceDefaults": {
+    "partACount": 60,
+    "questionsPerArtifactReview": 8
+  },
+  "artifactReview": "Some questions present AI-generated code, a prompt, a query or a design and ask the candidate to check, correct or judge it. No fixed share is specified.",
   "exam": {
     "name": "National Skill Competency Test (NSCT) 2027",
     "totalMinutes": 150,

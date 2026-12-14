@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Describe the scope, databases and resources of bioinformatics"
+      "text": "Describe the scope, databases and resources of bioinformatics",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Perform sequence alignment and database searches"
+      "text": "Perform sequence alignment and database searches",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Explain algorithms used for sequence analysis and phylogenetics"
+      "text": "Explain algorithms used for sequence analysis and phylogenetics",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-4",
-      "text": "Develop simple scripts to process biological data"
+      "text": "Develop simple scripts to process biological data",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "Introduction to bioinformatics and biological databases (GenBank, UniProt, PDB), sequence formats, pairwise alignment (dynamic programming), BLAST and database searching, multiple sequence alignment, phylogenetic analysis, gene and motif finding, introduction to protein structure prediction, introduction to microarray and sequencing data analysis, scripting for biological data (e.g., Python/BioPython).",

@@ -9,15 +9,18 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Understand the fundamental concepts of Big Data and its programming paradigm."
+      "text": "Understand the fundamental concepts of Big Data and its programming paradigm.",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Hadoop/MapReduce Programming, Framework, and Ecosystem"
+      "text": "Hadoop/MapReduce Programming, Framework, and Ecosystem",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Apache Spark Programming"
+      "text": "Apache Spark Programming",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "Introduction and Overview of Big Data Systems; Platforms for Big Data, Hadoop as a Platform, Hadoop Distributed File Systems (HDFS), MapReduce Framework, Resource Management in the cluster (YARN), Apache Scala Basic, Apache Scala Advances, Resilient Distributed Datasets (RDD), Apache Spark, Apache Spark SQL, Data analytics on Hadoop / Spark, Machine learning on Hadoop / Spark, Spark Streaming, Other Components of Hadoop Ecosystem",

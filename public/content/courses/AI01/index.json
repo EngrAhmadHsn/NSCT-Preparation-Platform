@@ -9,23 +9,28 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Describe basic machine learning concepts, theories and applications."
+      "text": "Describe basic machine learning concepts, theories and applications.",
+      "taxonomy": "C1 (Knowledge)"
     },
     {
       "id": "CLO-2",
-      "text": "Apply supervised learning techniques to solve classification problems of moderate complexity."
+      "text": "Apply supervised learning techniques to solve classification problems of moderate complexity.",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Apply unsupervised learning techniques to solve clustering problems of moderate complexity"
+      "text": "Apply unsupervised learning techniques to solve clustering problems of moderate complexity",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Apply reinforcement learning algorithms to environments with complex dynamics."
+      "text": "Apply reinforcement learning algorithms to environments with complex dynamics.",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-5",
-      "text": "Develop a reasonable size project using suitable machine learning technique"
+      "text": "Develop a reasonable size project using suitable machine learning technique",
+      "taxonomy": "C6 (Create)"
     }
   ],
   "outline": "Introduction to machine learning; concept learning: General-to-specific ordering of hypotheses, Version spaces Algorithm, Candidate elimination algorithm; Supervised Learning: decision trees, Naive Bayes, Artificial Neural Networks, Support Vector Machines, Overfitting, noisy data, and pruning, Measuring Classifier Accuracy; Linear and Logistic regression; Unsupervised Learning: Hierarchical Agglomerative Clustering, k-means partitional clustering; Self-Organizing Maps (SOM), k-Nearest-neighbor algorithm; Semi-supervised learning with EM using labeled and unlabeled data; Reinforcement Learning: Hidden Markov models, Monte Carlo inference, Exploration vs. Exploitation Trade-off, Markov Decision Processes; Ensemble Learning: Using committees of multiple hypotheses, Bagging, boosting.",

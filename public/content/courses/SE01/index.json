@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Apply coding standards and best practices when constructing software"
+      "text": "Apply coding standards and best practices when constructing software",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-2",
-      "text": "Use version control and build tools in a team environment"
+      "text": "Use version control and build tools in a team environment",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Apply debugging, unit testing and refactoring techniques"
+      "text": "Apply debugging, unit testing and refactoring techniques",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Develop a working application using a modern framework"
+      "text": "Develop a working application using a modern framework",
+      "taxonomy": "C6 (Create)"
     }
   ],
   "outline": "Software construction fundamentals, coding standards and defensive programming, code review, version control and branching strategies, build automation and continuous integration, debugging, unit testing and test-driven development, refactoring, API and framework use, configuration management, deployment basics, working in agile teams.",

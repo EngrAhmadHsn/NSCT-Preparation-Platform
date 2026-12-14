@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Provides knowledge about importance, necessity, and justification of performing exploratory data analysis and visualization"
+      "text": "Provides knowledge about importance, necessity, and justification of performing exploratory data analysis and visualization",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Introduce various type of charts along with their alternatives solution to show same data from versatile aspects."
+      "text": "Introduce various type of charts along with their alternatives solution to show same data from versatile aspects.",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-3",
-      "text": "Improving the competency of the students to analyze different problems and select the most appropriate solution."
+      "text": "Improving the competency of the students to analyze different problems and select the most appropriate solution.",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Use of R, various recent tools, and technologies to develop hands-on skills for exploratory data analysis and visualization."
+      "text": "Use of R, various recent tools, and technologies to develop hands-on skills for exploratory data analysis and visualization.",
+      "taxonomy": "C3 (Apply)"
     }
   ],
   "outline": "Introduction of Exploratory Data Analysis and Visualization, Building Blocks and Basic Operations; Types of Exploratory Graphs, single and multi-dimensional summaries, five number summary, box plots, histogram, bar plot and others; Distributions, their representation using histograms, outliers, variance; Probability Mass Functions and their visualization; Cumulative distribution functions, percentile-based statistics, random numbers; Modelling distributions, exponential, normal, lognormal, pareto; Probability density functions, kernel density estimation; Relationship between variables, scatter plots, correlation, covariance; Estimation and Hypothesis Testing; Clustering using K-means and Hierarchical; Time series and survival analysis; Implementing concepts with R (or similar language)",

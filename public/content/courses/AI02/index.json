@@ -9,23 +9,28 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Understand the fundamentals of neural networks in AI"
+      "text": "Understand the fundamentals of neural networks in AI",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Explain how simple ANNs can be designed"
+      "text": "Explain how simple ANNs can be designed",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-3",
-      "text": "Apply ANN for classification Problems"
+      "text": "Apply ANN for classification Problems",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Apply deep learning algorithms to real-world problems"
+      "text": "Apply deep learning algorithms to real-world problems",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-5",
-      "text": "Analyze results from deep learning to select appropriate solutions"
+      "text": "Analyze results from deep learning to select appropriate solutions",
+      "taxonomy": "C4 (Analyze)"
     }
   ],
   "outline": "Introduction and history of neural networks, Basic architecture of neural networks, Perceptron and Adaline (Minimum Error Learning) for classification. Basics of deep learning, learning networks, Shallow vs. Deep learning etc.; Machine learning theory training and test sets, evaluation, etc. Selected topics from: Gradient descent (Delta) rule, Hebbian, Neo-Hebbian and Differential Hebbian Learning, Drive Reinforcement Theory, Kohonen Self Organizing Maps, Associative memory, Bi-directional associative memory (BAM), Energy surfaces, The Boltzmann machines, Backpropagation Networks, Feedforward Networks; Theory of Generalization; Multi-layer perceptrons, error back-propagation; Deep convolutional networks, Computational complexity of feed forward and deep convolutional neural networks; Unsupervised deep learning including auto-encoders; Deep belief networks; Restricted Boltzman Machines; Deep Recurrent Neural Networks (BPTT, LSTM, etc.); GPU programming for deep learning CuDNN; Generative adversarial networks (GANs); Sparse coding and auto-encoders; Data augmentation, elastic distortions, data normalization; Mitigating overfitting with dropout, batch normalization, dropconnect; Novel architectures, ResNet, GoogleNet, etc",

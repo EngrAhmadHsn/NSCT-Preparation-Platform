@@ -11,6 +11,7 @@ export type AnswerConfidence = 'marker' | 'answer-key' | 'page-ref' | 'unknown';
 export interface CourseClosingOutcome {
   id: string;
   text: string;
+  taxonomy: string | null;
 }
 
 export interface ChapterEntry {

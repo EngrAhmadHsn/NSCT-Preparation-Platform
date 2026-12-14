@@ -9,23 +9,28 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Explain instruction set architecture design and how high-level programs map to machine instructions"
+      "text": "Explain instruction set architecture design and how high-level programs map to machine instructions",
+      "taxonomy": "C2 (Understand)"
     },
     {
       "id": "CLO-2",
-      "text": "Analyze processor performance using execution time, CPI, clock rate and"
+      "text": "Analyze processor performance using execution time, CPI, clock rate and",
+      "taxonomy": "C4 (Analyze)"
     },
     {
       "id": "CLO-3",
-      "text": "Design the datapath and control of a pipelined processor and resolve pipeline hazards"
+      "text": "Design the datapath and control of a pipelined processor and resolve pipeline hazards",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-4",
-      "text": "Analyze the performance of a memory hierarchy, including caches and virtual memory"
+      "text": "Analyze the performance of a memory hierarchy, including caches and virtual memory",
+      "taxonomy": "C4 (Analyze)"
     },
     {
       "id": "CLO-5",
-      "text": "Explain instruction-, data- and thread-level parallelism in modern processors"
+      "text": "Explain instruction-, data- and thread-level parallelism in modern processors",
+      "taxonomy": "C2 (Understand)"
     }
   ],
   "outline": "energy; instruction set architecture (RISC-V or MIPS), instruction formats and addressing modes, RISC vs CISC; computer arithmetic, integer and IEEE 754 floating-point units; single-cycle and multi-cycle datapath and control; pipelining, structural, data and control hazards, forwarding, stalls and branch prediction; memory hierarchy, cache organization (direct-mapped and set-associative), replacement and write policies, cache performance; virtual memory, page tables and TLBs; instruction-level parallelism, superscalar and out-of-order execution; data-level parallelism, vector, SIMD and GPU architectures; thread- level parallelism, multicore processors and cache coherence; I/O, buses and storage. Lab work using a hardware description language (Verilog/VHDL) or an architecture simulator.",

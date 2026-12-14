@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Acquire knowledge related to the concepts, tools and techniques for the design of digital electronic circuits"
+      "text": "Acquire knowledge related to the concepts, tools and techniques for the design of digital electronic circuits",
+      "taxonomy": null
     },
     {
       "id": "CLO-2",
-      "text": "Demonstrate the skills to design and analyze both combinational and sequential circuits using a variety of techniques"
+      "text": "Demonstrate the skills to design and analyze both combinational and sequential circuits using a variety of techniques",
+      "taxonomy": null
     },
     {
       "id": "CLO-3",
-      "text": "Apply the acquired knowledge to simulate and implement small-scale digital circuits"
+      "text": "Apply the acquired knowledge to simulate and implement small-scale digital circuits",
+      "taxonomy": null
     },
     {
       "id": "CLO-4",
-      "text": "Understand the relationship between abstract logic characterizations and practical electrical implementations."
+      "text": "Understand the relationship between abstract logic characterizations and practical electrical implementations.",
+      "taxonomy": null
     }
   ],
   "outline": "Number Systems, Logic Gates, Boolean Algebra, Combination logic circuits and designs, Simplification Methods (K-Map, Quinn Mc-Cluskey method), Flip Flops and Latches, Asynchronous and Synchronous circuits, Counters, Shift Registers, Counters, Triggered devices & its types. Mealy machines and Moore machines. Binary Arithmetic and Arithmetic Circuits, Memory Elements, State Machines. Introduction Programmable Logic Devices (CPLD, FPGA) Lab Assignments using tools such as Verilog HDL/VHDL, MultiSim.",

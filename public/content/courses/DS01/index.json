@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Apply preprocessing techniques on any given raw data."
+      "text": "Apply preprocessing techniques on any given raw data.",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-2",
-      "text": "Select and apply proper data mining algorithm to discover interesting patterns"
+      "text": "Select and apply proper data mining algorithm to discover interesting patterns",
+      "taxonomy": "C3 (Apply)"
     },
     {
       "id": "CLO-3",
-      "text": "Analyze and extract patterns to solve problems and point out how to deploy solution"
+      "text": "Analyze and extract patterns to solve problems and point out how to deploy solution",
+      "taxonomy": "C4 (Analyze)"
     },
     {
       "id": "CLO-4",
-      "text": "Evaluate systematically supervised, semi supervised and unsupervised models and algorithms with respect to their accuracy"
+      "text": "Evaluate systematically supervised, semi supervised and unsupervised models and algorithms with respect to their accuracy",
+      "taxonomy": "C4 (Analyze)"
     }
   ],
   "outline": "Introduction to data mining and basic concepts, Pre-Processing Techniques & Summary Statistics, Association Rule mining using Apriori Algorithm and Frequent Pattern Trees, Introduction to Classification Types, Supervised Classification (Decision trees, Naïve Bayes Classification, K-Nearest Neighbors, Support Vector Machines etc.), Unsupervised Classification (K Means, K Median, Hierarchical and Divisive Clustering, Kohonen Self Organizing maps), outlier & anomaly detection, Web and Social Network Mining, Data Mining Trends and Research Frontiers. Implementing concepts using Python",

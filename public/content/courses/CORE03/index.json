@@ -9,19 +9,23 @@
   "clos": [
     {
       "id": "CLO-1",
-      "text": "Explain fundamental database concepts."
+      "text": "Explain fundamental database concepts.",
+      "taxonomy": "C2 (Explain)"
     },
     {
       "id": "CLO-2",
-      "text": "Design conceptual, logical and physical database schemas using different data models."
+      "text": "Design conceptual, logical and physical database schemas using different data models.",
+      "taxonomy": "C5 (Design)"
     },
     {
       "id": "CLO-3",
-      "text": "Identify functional dependencies and resolve database anomalies by normalizing database tables."
+      "text": "Identify functional dependencies and resolve database anomalies by normalizing database tables.",
+      "taxonomy": "C2 (Identify)"
     },
     {
       "id": "CLO-4",
-      "text": "Use Structured Query Language (SQL) for database definition and manipulation in any DBMS"
+      "text": "Use Structured Query Language (SQL) for database definition and manipulation in any DBMS",
+      "taxonomy": "C4 (Use)"
     }
   ],
   "outline": "Basic database concepts, Database approach vs. file based system, database architecture, three level schema architecture, data independence, relational data model, attributes, schemas, tuples, domains, relation instances, keys of relations, integrity constraints, relational algebra, selection, projection, Cartesian product, types of joins, normalization, functional dependencies, normal forms, entity relationship model, entity sets, attributes, relationship, entity-relationship diagrams, Structured Query Language (SQL), Joins and sub-queries in SQL, Grouping and aggregation in SQL, concurrency control, database backup and recovery, indexes, NoSQL systems.",
