@@ -1,18 +1,20 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useChat } from '@ai-sdk/react';
-import { Loader2, Send, Sparkles } from 'lucide-react';
+import { KeyRound, Loader2, Send, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
-import { createChatTransport, isByokReady } from '@/lib/ai/client';
+import { createChatTransport } from '@/lib/ai/client';
+import { hasByok, useSettings } from '@/lib/settings/store';
 import { tutorSystemPrompt } from '@/lib/ai/tutor';
 import { recordUsage } from '@/lib/ai/usage';
 import { useCourseSearch } from '@/lib/retrieval/useSearch';
 import { buildContext, estimateTokens, type CitedChunk } from '@/lib/retrieval/types';
 import { saveChatThread, deleteChatThread } from '@/lib/db/mutations';
+import { ByokDialog } from '@/components/settings/byok-dialog';
 import { useChatThreads } from '@/lib/db/queries';
 import type { CourseIndex } from '@/lib/content/types';
 import type { TutorMessage } from '@/lib/ai/chat';
@@ -25,7 +27,7 @@ const ACTIONS = [
 ] as const;
 
 export function TutorPanel({ course, scopeRef, scopeLabel }: { course: CourseIndex; scopeRef?: string; scopeLabel: string }) {
-  const ready = isByokReady();
+  const ready = hasByok(useSettings().byok);
   const search = useCourseSearch(course.courseId);
   const threads = useChatThreads(course.courseId);
   const [input, setInput] = useState('');
@@ -33,6 +35,9 @@ export function TutorPanel({ course, scopeRef, scopeLabel }: { course: CourseInd
   const [prepError, setPrepError] = useState<string | null>(null);
   const [threadId, setThreadId] = useState<number | undefined>(undefined);
   const [showPreview, setShowPreview] = useState(false);
+  const [confirmDeleteId, setConfirmDeleteId] = useState<number | undefined>(undefined);
+  const logRef = useRef<HTMLDivElement>(null);
+  const stickRef = useRef(true);
 
   const transport = useMemo(() => createChatTransport(), []);
 
@@ -52,6 +57,50 @@ export function TutorPanel({ course, scopeRef, scopeLabel }: { course: CourseInd
     const id = await saveChatThread({ id: threadId, courseId: course.courseId, scope: scopeLabel, title, messages: messages as TutorMessage[], updatedAt: new Date().toISOString() });
     setThreadId(id);
   }
+
+  function openThread(id: number | undefined, messages: TutorMessage[]): void {
+    if (chat.status === 'streaming' || chat.status === 'submitted') return;
+    chat.setMessages(messages);
+    setThreadId(id);
+    setConfirmDeleteId(undefined);
+    setLastResults([]);
+    stickRef.current = true;
+  }
+
+  function newChat(): void {
+    if (chat.status === 'streaming' || chat.status === 'submitted') return;
+    chat.setMessages([]);
+    setThreadId(undefined);
+    setLastResults([]);
+    setInput('');
+    setConfirmDeleteId(undefined);
+    stickRef.current = true;
+  }
+
+  async function removeThread(id: number | undefined): Promise<void> {
+    if (id === undefined) return;
+    await deleteChatThread(id);
+    setConfirmDeleteId(undefined);
+    if (id === threadId) newChat();
+  }
+
+  const messageCount = chat.messages.length;
+  const lastTextLength = chat.messages.length > 0 ? chat.messages[chat.messages.length - 1].parts.reduce((n, part) => n + ('text' in part ? part.text.length : 0), 0) : 0;
+
+  useEffect(() => {
+    const el = logRef.current;
+    if (el && stickRef.current) el.scrollTop = el.scrollHeight;
+  }, [messageCount, lastTextLength, chat.status]);
+
+  useEffect(() => {
+    const el = logRef.current;
+    if (!el) return;
+    const onScroll = (): void => {
+      stickRef.current = el.scrollHeight - el.scrollTop - el.clientHeight < 80;
+    };
+    el.addEventListener('scroll', onScroll, { passive: true });
+    return () => el.removeEventListener('scroll', onScroll);
+  }, []);
 
   async function send(text: string): Promise<void> {
     const clean = text.trim();
@@ -93,13 +142,13 @@ export function TutorPanel({ course, scopeRef, scopeLabel }: { course: CourseInd
 
       <div className="flex flex-wrap gap-2">
         {ACTIONS.map((label) => (
-          <Button key={label} size="sm" variant="outline" disabled={!ready || chat.status === 'streaming'} onClick={() => void send(label)}>
+          <Button key={label} size="sm" variant="outline" disabled={!ready || chat.status === 'streaming'} onClick={() => { setInput(label); document.getElementById('tutor-input')?.focus(); }}>
             <Sparkles /> {label}
           </Button>
         ))}
       </div>
 
-      <div className="grid max-h-96 gap-3 overflow-y-auto rounded-md bg-muted/40 p-3" role="log" aria-live="polite" aria-label="Tutor conversation">
+      <div ref={logRef} className="grid max-h-96 gap-3 overflow-y-auto rounded-md bg-muted/40 p-3" role="log" aria-live="polite" aria-label="Tutor conversation">
         {chat.messages.length === 0 ? <p className="text-sm text-muted-foreground">Ask a question about {scopeLabel}. The tutor will ask a guiding question first instead of giving the answer away.</p> : null}
         {chat.messages.map((m) => (
           <div key={m.id} className={m.role === 'user' ? 'justify-self-end' : 'justify-self-start'}>
@@ -129,7 +178,7 @@ export function TutorPanel({ course, scopeRef, scopeLabel }: { course: CourseInd
               </li>
             ))}
           </ul>
-          <button type="button" className="justify-self-start text-xs text-primary underline-offset-4 hover:underline" onClick={() => setShowPreview((v) => !v)} aria-expanded={showPreview}>
+          <button type="button" className="inline-flex min-h-11 items-center justify-self-start text-sm text-primary underline-offset-4 hover:underline" onClick={() => setShowPreview((v) => !v)} aria-expanded={showPreview}>
             {showPreview ? 'Hide' : 'Show'} context preview (~{contextTokens} tokens sent)
           </button>
           {showPreview ? <pre className="max-h-64 overflow-auto whitespace-pre-wrap rounded-md bg-muted p-3 text-xs">{contextText}</pre> : null}
@@ -159,23 +208,48 @@ export function TutorPanel({ course, scopeRef, scopeLabel }: { course: CourseInd
                 void send(input);
               }
             }}
-            placeholder={ready ? `e.g. Explain loops in ${course.nsctTitle}…` : 'Add your API key above to enable the tutor'}
+            placeholder={ready ? `e.g. Explain loops in ${course.nsctTitle}…` : 'Add your API key to enable the tutor'}
             disabled={!ready}
+            aria-describedby={!ready ? 'tutor-needs-key' : undefined}
           />
           <Button type="submit" disabled={!ready || !input.trim() || chat.status === 'streaming'} aria-label="Send message">
             <Send /> Send
           </Button>
         </div>
+        {!ready ? (
+          <p id="tutor-needs-key" className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+            <KeyRound className="size-4" aria-hidden /> Tutor needs your API key.
+            <ByokDialog triggerLabel="Add API key" />
+          </p>
+        ) : null}
       </form>
 
       {threads.length > 0 ? (
         <div className="grid gap-1">
-          <p className="text-xs font-medium text-muted-foreground">Saved chats on this device</p>
+          <div className="flex flex-wrap items-center gap-2">
+            <p className="text-sm font-medium text-muted-foreground">Saved chats on this device</p>
+            <Button size="sm" variant="outline" onClick={newChat} disabled={chat.status === 'streaming'}>New chat</Button>
+          </div>
           <ul className="grid gap-1">
             {threads.slice(0, 5).map((t) => (
-              <li key={t.id} className="flex items-center gap-2 text-sm">
-                <span className="min-w-0 flex-1 truncate">{t.title} <span className="text-muted-foreground">· {new Date(t.updatedAt).toLocaleDateString()}</span></span>
-                <Button size="sm" variant="ghost" onClick={() => { if (t.id) void deleteChatThread(t.id); }}>Delete</Button>
+              <li key={t.id} className="flex flex-wrap items-center gap-2 text-sm">
+                <button
+                  type="button"
+                  className="min-h-11 min-w-0 flex-1 cursor-pointer text-left hover:underline"
+                  onClick={() => openThread(t.id, t.messages as TutorMessage[])}
+                  aria-current={t.id !== undefined && t.id === threadId ? 'true' : undefined}
+                >
+                  <span className="block truncate">{t.title} <span className="text-muted-foreground">· {new Date(t.updatedAt).toLocaleDateString()}</span></span>
+                </button>
+                {confirmDeleteId === t.id ? (
+                  <>
+                    <span role="alert" className="text-sm text-destructive">Delete this chat?</span>
+                    <Button size="sm" variant="destructive" onClick={() => void removeThread(t.id)}>Yes, delete</Button>
+                    <Button size="sm" variant="outline" onClick={() => setConfirmDeleteId(undefined)}>Keep</Button>
+                  </>
+                ) : (
+                  <Button size="sm" variant="ghost" onClick={() => setConfirmDeleteId(t.id)} aria-label={`Delete chat: ${t.title}`}>Delete</Button>
+                )}
               </li>
             ))}
           </ul>
