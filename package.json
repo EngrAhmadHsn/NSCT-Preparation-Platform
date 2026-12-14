@@ -9,6 +9,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test:quiz": "node --test scripts/quiz.test.ts",
     "typecheck": "tsc --noEmit",
     "content:build": "node scripts/build-content.ts",
     "content:verify": "node scripts/verify-content.ts"

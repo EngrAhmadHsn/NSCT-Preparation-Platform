@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
-import { isByokReady, requestObject } from '@/lib/ai/client';
+import { useByokReady, requestObject } from '@/lib/ai/client';
 import { recordUsage } from '@/lib/ai/usage';
 import type { PartBJudge } from '@/lib/ai/schemas';
 import type { Framework } from '@/lib/content/server';
@@ -27,7 +27,7 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
   rubric: string;
   judgeTemplate: string;
 }) {
-  const ready = isByokReady();
+  const ready = useByokReady();
   const DRAFT_KEY = 'nsct-prep:partb-draft';
   const [draft, setDraft] = useState(() => {
     if (typeof window === 'undefined') return '';
@@ -81,7 +81,7 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
         .replaceAll('{{RUBRIC_TEXT}}', rubric)
         .replaceAll('{{STUDENT_PROMPT}}', draft);
       const system = template;
-      const { object, usage } = await requestObject<PartBJudge>('partb-judge', {
+      const { object, usage } = await requestObject('partb-judge', {
         prompt: 'Judge the student prompt in the system instructions. Output only the JSON object matching the schema.',
         system,
         maxOutputTokens: 4000,

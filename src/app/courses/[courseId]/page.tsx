@@ -93,7 +93,7 @@ export default async function CoursePage({ params }: { params: Promise<{ courseI
           <TutorPanel course={course} scopeLabel={`${course.courseId} ${course.nsctTitle}`} />
         </div>
         <div id="course-practice" className="scroll-mt-32">
-          <PracticePanel courseId={course.courseId} courseTitle={course.nsctTitle} />
+          <PracticePanel courseId={course.courseId} chapters={course.chapters.map(({ n, file }) => ({ n, file }))} />
         </div>
       </CourseSelectionProvider>
 

@@ -2,8 +2,9 @@
 
 import {
   convertToModelMessages,
-  generateObject,
+  Output,
   generateText,
+  NoObjectGeneratedError,
   streamText,
   toUIMessageStream,
   type ChatRequestOptions,
@@ -12,9 +13,9 @@ import {
   type UIMessageChunk,
 } from 'ai';
 import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import { readSettings } from '../settings/store';
+import { hasByok, readSettings, useSettings } from '../settings/store';
 import type { TutorMessage } from './chat';
-import { OBJECT_SCHEMAS, type ObjectKind } from './schemas';
+import { InvalidQuizBatchError, OBJECT_SCHEMAS, type McqGeneration, type ObjectKind, type PartBJudge } from './schemas';
 import { normalizeBaseUrl } from './presets';
 import type { TokenUsage } from './pricing';
 
@@ -58,12 +59,12 @@ export function createLanguageModel(baseUrl: string, apiKey: string, model: stri
     apiKey: apiKey || undefined,
     includeUsage: true,
     supportsStructuredOutputs: true,
+    fetch: (url, init) => fetch(url, { ...init, cache: 'no-store' }),
   })(model);
 }
 
-export function isByokReady(): boolean {
-  const { baseUrl, apiKey, model } = activeEndpoint();
-  return Boolean(baseUrl && apiKey && model);
+export function useByokReady(): boolean {
+  return hasByok(useSettings().byok);
 }
 
 interface TutorChatBody {
@@ -194,26 +195,37 @@ export async function fetchModels(baseUrl: string, apiKey: string): Promise<Mode
   }
 }
 
-export async function requestObject<T>(
-  kind: ObjectKind,
-  input: { system?: string; prompt: string; maxOutputTokens?: number },
-): Promise<ObjectResult<T>> {
+type StructuredInput = { system?: string; prompt: string; maxOutputTokens?: number; signal?: AbortSignal };
+export function requestObject(kind: 'mcq', input: StructuredInput): Promise<ObjectResult<McqGeneration>>;
+export function requestObject(kind: 'partb-judge', input: StructuredInput): Promise<ObjectResult<PartBJudge>>;
+export async function requestObject(kind: ObjectKind, input: StructuredInput): Promise<ObjectResult<McqGeneration | PartBJudge>> {
   const { baseUrl, apiKey, model } = activeEndpoint();
   if (!model) throw new Error('Missing model id. Choose a model in Settings.');
   if (!baseUrl) throw new Error('Missing base URL. Set your endpoint in Settings.');
   try {
-    const result = await generateObject({
+    const result = await generateText({
       model: createLanguageModel(baseUrl, apiKey, model),
-      schema: OBJECT_SCHEMAS[kind],
+      output: Output.object<McqGeneration | PartBJudge>({ schema: OBJECT_SCHEMAS[kind], name: kind === 'mcq' ? 'nsct_quiz' : 'part_b_judgement' }),
       system: input.system,
       prompt: input.prompt,
       maxOutputTokens: input.maxOutputTokens,
+      ...(kind === 'mcq' ? { temperature: 0.8, maxRetries: 0, abortSignal: input.signal,
+        providerOptions: { openaiCompatible: { strictJsonSchema: true } } } : {}),
     });
+    if (kind === 'mcq' && result.finishReason !== 'stop') throw new Error('The model did not complete the quiz response. No quiz was served.');
     return {
-      object: result.object as T,
+      object: result.output,
       usage: { inputTokens: result.usage.inputTokens, outputTokens: result.usage.outputTokens },
     };
   } catch (error) {
+    if (kind === 'mcq') {
+      input.signal?.throwIfAborted();
+      if (NoObjectGeneratedError.isInstance(error)) {
+        if (error.finishReason === 'content-filter') throw new Error('The model declined this request. No quiz was served.');
+        throw new InvalidQuizBatchError('The response was incomplete or did not match the question schema. Return complete JSON with four distinct choices.');
+      }
+      throw new Error('The quiz request failed. Check your connection, key, and model support for strict JSON Schema and temperature 0.8. No quiz was served.');
+    }
     throw new Error(redact(error instanceof Error ? error.message : 'The endpoint failed to answer.', apiKey));
   }
 }

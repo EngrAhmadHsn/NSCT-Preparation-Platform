@@ -1,121 +1,72 @@
 'use client';
 
-import { useCallback, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Loader2, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 import { Label } from '@/components/ui/label';
-import { fetchMcqs, shuffle, usableMcqs } from '@/lib/content/client';
-import type { Mcq } from '@/lib/content/types';
-import { isByokReady, requestObject } from '@/lib/ai/client';
-import { quizSystemPrompt } from '@/lib/ai/tutor';
-import { recordUsage } from '@/lib/ai/usage';
-import { useCourseSearch } from '@/lib/retrieval/useSearch';
-import type { McqGeneration } from '@/lib/ai/schemas';
-import { QuizRunner, type QuizQuestion } from './quiz-runner';
+import { useChapterScope } from '@/components/course/course-selection';
+import { bloomLevels } from '@/lib/quiz/nsct-blueprint';
+import type { QuizSession } from '@/lib/quiz/types';
+import { hasByok, useSettings } from '@/lib/settings/store';
+import { QuizRunner } from './quiz-runner';
 
-const LEVELS = ['Understand', 'Apply', 'Analyze', 'Evaluate'] as const;
-
-export function PracticePanel({ courseId, courseTitle }: { courseId: string; courseTitle: string }) {
-  const search = useCourseSearch(courseId);
-  const ready = isByokReady();
-  const [questions, setQuestions] = useState<QuizQuestion[] | null>(null);
-  const [sessionKey, setSessionKey] = useState(0);
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  const [level, setLevel] = useState<(typeof LEVELS)[number]>('Apply');
-  const [info, setInfo] = useState<string | null>(null);
-
-  const startStatic = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    setInfo(null);
-    try {
-      const all = await fetchMcqs(courseId);
-      const usable = usableMcqs(all);
-      if (usable.length === 0) {
-        setError('This course has no machine-verified questions yet. Try AI questions instead.');
-        setQuestions(null);
-        return;
-      }
-      const picked = shuffle(usable).slice(0, 10).map((m) => ({ ...m, courseId }));
-      setQuestions(picked);
-      setSessionKey((k) => k + 1);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Could not load questions.');
-    } finally {
-      setLoading(false);
-    }
-  }, [courseId]);
-
-  const startAi = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    setInfo(null);
-    try {
-      await search.ensureIndex();
-      let results = await search.search(`${courseTitle} ${level}`, { tokenBudget: 4000, limit: 4 });
-      if (results.length === 0) results = await search.fallbackSearch(courseTitle, { tokenBudget: 4000, limit: 4 });
-      const context = results.map((r) => r.chunk.text).join('\n\n---\n\n').slice(0, 9000);
-      const ga = level === 'Understand' ? 'GA2' : level === 'Apply' ? 'GA2/GA5' : level === 'Analyze' ? 'GA3' : 'GA4/GA5';
-      const { object, usage } = await requestObject<McqGeneration>('mcq', {
-        system: quizSystemPrompt(),
-        prompt: `Course: ${courseTitle} (${courseId}). Cognitive level: ${level} (graduate attribute ${ga}).\n\nWrite 5 practice questions grounded only in these passages. If a passage does not support a question, skip that idea.\n\nPASSAGES:\n${context}`,
-        maxOutputTokens: 2000,
-      });
-      await recordUsage('quiz', usage);
-      const aiQuestions: QuizQuestion[] = object.questions.map((q, i) => ({
-        id: `${courseId}:ai:${level.toLowerCase()}:${Date.now()}:${i}`,
-        stem: q.stem,
-        options: [q.options[0], q.options[1], q.options[2], q.options[3]] as [string, string, string, string],
-        answerIndex: q.answerIndex,
-        explanation: q.explanation,
-        source: `AI-generated (${level}, ${ga})`,
-        term: 'midterm',
-        answerConfidence: 'marker',
-        courseId,
-      }));
-      if (aiQuestions.length === 0) throw new Error('The model returned no questions. Try again.');
-      setQuestions(aiQuestions);
-      setInfo(`AI questions tagged ${level} · ${ga}.`);
-      setSessionKey((k) => k + 1);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'AI question generation failed.');
-    } finally {
-      setLoading(false);
-    }
-  }, [courseId, courseTitle, level, search]);
-
-  return (
-    <section aria-labelledby="practice-h" className="grid gap-3">
-      <div className="flex flex-wrap items-center gap-2">
-        <h2 id="practice-h" className="font-semibold">Practice quiz</h2>
-        <Badge variant="secondary">Works offline in static mode</Badge>
-      </div>
-      <p className="text-sm text-muted-foreground">
-        Static questions come from past papers with a verified answer key. Wrong answers go to your review deck and replay at the end of the session.
-      </p>
-      <div className="flex flex-wrap items-end gap-3">
-        <Button onClick={() => void startStatic()} disabled={loading}>
-          {loading ? <Loader2 className="animate-spin" /> : null} Practice (10 questions)
-        </Button>
-        <div className="grid gap-1">
-          <Label htmlFor="ai-level" className="text-xs text-muted-foreground">AI cognitive level</Label>
-          <select id="ai-level" className="h-9 rounded-md border border-input bg-card px-2 text-sm" value={level} onChange={(e) => setLevel(e.target.value as (typeof LEVELS)[number])}>
-            {LEVELS.map((l) => (<option key={l} value={l}>{l}</option>))}
-          </select>
-        </div>
-        <Button variant="outline" onClick={() => void startAi()} disabled={loading || !ready}>
-          <Sparkles /> Generate AI questions
-        </Button>
-        {!ready ? <span className="text-xs text-muted-foreground">Add an API key for AI questions.</span> : null}
-      </div>
-      {info ? <p className="text-sm text-muted-foreground" role="status">{info}</p> : null}
-      {error ? <p role="alert" className="text-sm text-destructive">{error}</p> : null}
-      {questions ? <QuizRunner key={sessionKey} questions={questions} courseId={courseId} mode={questions[0]?.source.startsWith('AI') ? 'ai' : 'practice'} /> : null}
-      {questions === null && !loading ? <p className="text-sm text-muted-foreground">Choose Practice to start a 10-question session.</p> : null}
-    </section>
-  );
+export function PracticePanel({ courseId, chapters }: { courseId: string; chapters: { file: string; n: number }[] }) {
+  const [sourceRef, select] = useChapterScope();
+  return <section aria-labelledby="practice-h" className="grid gap-3">
+    <h2 id="practice-h" className="font-semibold">Chapter-wise practice quiz</h2>
+    <Label htmlFor="quiz-chapter">Quiz scope</Label>
+    <select id="quiz-chapter" className="min-h-11 rounded-md border border-input bg-card px-2" value={sourceRef ?? ''} onChange={e => select(e.target.value || null)}>
+      <option value="">Whole course</option>
+      {chapters.map(c => <option key={c.file} value={c.file}>Chapter {c.n}</option>)}
+    </select>
+    <PracticeAttempt key={`${courseId}:${sourceRef ?? ''}`} courseId={courseId} sourceRef={sourceRef} />
+  </section>;
 }
 
-export type { Mcq };
+function PracticeAttempt({ courseId, sourceRef }: { courseId: string; sourceRef: string | null }) {
+  const { byok } = useSettings();
+  const ready = hasByok(byok);
+  const [level, setLevel] = useState('Mixed');
+  const [active, setActive] = useState<{ session: QuizSession; mode: 'ai' | 'practice' } | null>(null);
+  const [pending, setPending] = useState<'ai' | 'practice' | null>(null);
+  const [error, setError] = useState('');
+  const request = useRef<AbortController | null>(null);
+  useEffect(() => () => request.current?.abort(), []);
+
+  async function start(mode: 'ai' | 'practice') {
+    if (request.current) return;
+    const controller = new AbortController();
+    request.current = controller;
+    setPending(mode);
+    setActive(null);
+    setError('');
+    try {
+      const { generateChapter, generateBankPractice } = await import('@/lib/quiz/session');
+      controller.signal.throwIfAborted();
+      const session = mode === 'ai' ? await generateChapter(courseId, sourceRef, level, controller.signal) : await generateBankPractice(courseId, controller.signal);
+      if (!controller.signal.aborted) setActive({ session, mode });
+    } catch (cause) {
+      if (!controller.signal.aborted) setError(cause instanceof Error ? cause.message : 'Could not start this quiz.');
+    } finally {
+      request.current = null;
+      if (!controller.signal.aborted) setPending(null);
+    }
+  }
+
+  return <>
+    <p className="text-sm text-muted-foreground">Generate five questions from the selected scope. Previously served question stems are sent to your chosen AI endpoint to avoid repeats; your answers stay on this device.</p>
+    <div className="flex flex-wrap items-end gap-3">
+      <div className="grid gap-1"><Label htmlFor="ai-level">Cognitive level</Label>
+        <select id="ai-level" className="min-h-11 rounded-md border border-input bg-card px-2" value={level} disabled={pending !== null} onChange={e => { setLevel(e.target.value); setActive(null); setError(''); }}>
+          {['Mixed', ...bloomLevels].map(l => <option key={l}>{l}</option>)}
+        </select></div>
+      <Button onClick={() => void start('ai')} disabled={!ready || pending !== null} aria-describedby={!ready ? 'ai-needs-key' : undefined}>{pending === 'ai' ? <Loader2 className="animate-spin" /> : <Sparkles />} Generate AI questions</Button>
+      <Button variant="outline" disabled={pending !== null} onClick={() => void start('practice')}>{pending === 'practice' ? <Loader2 className="animate-spin" /> : null} Course-wide past-paper drill</Button>
+    </div>
+    {!ready ? <p id="ai-needs-key" className="text-sm text-muted-foreground">Add an API key and model in Settings for chapter-wise generation.</p> : null}
+    <p className="text-sm text-muted-foreground">Past-paper drills need no key and use up to ten unseen, untagged questions from the whole course, not the selected chapter.</p>
+    {pending ? <p role="status">Preparing a fresh set…</p> : null}
+    {error ? <p role="alert" className="text-sm text-destructive">{error}</p> : null}
+    {active ? <QuizRunner key={active.session.sessionNonce} questions={active.session.questions} startedAt={active.session.startedAt} courseId={courseId} mode={active.mode} /> : null}
+  </>;
+}

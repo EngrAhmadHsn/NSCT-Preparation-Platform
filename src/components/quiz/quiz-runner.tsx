@@ -1,72 +1,74 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useEffectEvent, useMemo, useRef, useState } from 'react';
 import { ArrowRight, CheckCircle2, XCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
-import type { Mcq } from '@/lib/content/types';
+import { QuizScoreProfile } from './score-profile';
+import { QuestionText } from './question-text';
+import { scoreProfile } from '@/lib/quiz/score';
+import { standardAssumptions } from '@/lib/quiz/nsct-blueprint';
+import type { QuizQuestion } from '@/lib/quiz/types';
 import type { QuizItemResult, QuizMode } from '@/lib/db/database';
 import { recordQuizAttempt, saveReviewCard } from '@/lib/db/mutations';
 import { applyRating, formatInterval, type Rating } from '@/lib/quiz/schedule';
 import { db } from '@/lib/db/database';
 import { cn } from '@/lib/utils';
 
-export interface QuizQuestion extends Mcq {
-  courseId: string;
-}
-
 export function QuizRunner({
-  questions,
-  courseId,
-  mode,
-  onFinish,
+  questions, courseId, mode, startedAt, onFinish,
 }: {
   questions: QuizQuestion[];
   courseId: string;
   mode: QuizMode;
+  startedAt: string;
   onFinish?: (results: QuizItemResult[], missed: QuizQuestion[]) => void;
 }) {
   const [index, setIndex] = useState(0);
   const [chosen, setChosen] = useState<number | null>(null);
   const [results, setResults] = useState<QuizItemResult[]>([]);
-  const [startedAt] = useState(() => new Date().toISOString());
-  const questionStartedRef = useRef(Date.now());
+  const [saveError, setSaveError] = useState('');
+  const ratingInProgress = useRef(false);
+  const questionStartedRef = useRef(Date.parse(startedAt));
   const [replay, setReplay] = useState<QuizQuestion[] | null>(null);
+  const legendRef = useRef<HTMLLegendElement>(null);
+  const firstRender = useRef(true);
 
   const active = replay ?? questions;
   const current = active[index] as QuizQuestion | undefined;
   const missed = useMemo(() => questions.filter((q) => results.some((r) => r.mcqId === q.id && !r.correct)), [questions, results]);
   const done = !current;
+  const profile = useMemo(() => results.length === questions.length
+    ? scoreProfile(questions, Object.fromEntries(results.map(r => [r.mcqId, r.chosen]))) : null, [questions, results]);
 
   useEffect(() => {
     questionStartedRef.current = Date.now();
   }, [index, replay]);
 
   useEffect(() => {
-    function onKey(event: KeyboardEvent): void {
-      if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement) return;
-      if (chosen !== null && current) {
-        const map: Record<string, Rating> = { '1': 0, '2': 1, '3': 2, '4': 3 };
-        const rating = map[event.key];
-        if (rating !== undefined) {
-          event.preventDefault();
-          void rate(rating);
-        }
-        return;
-      }
-      if (current && ['1', '2', '3', '4'].includes(event.key)) {
-        const n = Number(event.key) - 1;
-        if (n < 4) void answer(n);
-      }
+    if (firstRender.current) {
+      firstRender.current = false;
+      return;
     }
+    legendRef.current?.focus();
+  }, [index, replay]);
+
+  const handleShortcut = useEffectEvent((event: KeyboardEvent) => {
+    if (!current || event.repeat || event.altKey || event.ctrlKey || event.metaKey || !/^[1-4]$/.test(event.key)) return;
+    if (event.target instanceof Element && event.target.closest('input, textarea, select, [contenteditable="true"], [role="dialog"]')) return;
+    event.preventDefault();
+    const index = (Number(event.key) - 1) as Rating;
+    if (chosen === null) answer(index); else void rate(index);
+  });
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => handleShortcut(event);
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [chosen, current, index, active]);
+  }, []);
 
-  async function answer(option: number): Promise<void> {
-    if (!current || chosen !== null) return;
+  function answer(option: number): void {
+    if (!current || chosen !== null || ratingInProgress.current) return;
     setChosen(option);
     const correct = option === current.answerIndex;
     const result: QuizItemResult = {
@@ -75,25 +77,23 @@ export function QuizRunner({
       correct,
       ms: Date.now() - questionStartedRef.current,
     };
-    const nextResults = replay ? results : [...results, result];
-    setResults(nextResults);
-    if (!replay) {
-      const existing = await db.reviewDeck.get(current.id).catch(() => undefined);
-      const rating: Rating = correct ? 2 : 0;
-      await saveReviewCard(applyRating(existing ?? null, current.courseId, current.id, rating)).catch(() => undefined);
-    }
+    if (!replay) setResults(prev => [...prev, result]);
   }
 
   async function rate(rating: Rating): Promise<void> {
-    if (!current || chosen === null) return;
-    const existing = await db.reviewDeck.get(current.id).catch(() => undefined);
-    await saveReviewCard(applyRating(existing ?? null, current.courseId, current.id, rating)).catch(() => undefined);
-    advance();
+    if (!current || chosen === null || ratingInProgress.current) return;
+    ratingInProgress.current = true;
+    try {
+      const existing = await db.reviewDeck.get(current.id);
+      await saveReviewCard(applyRating(existing ?? null, current.courseId, current.id, chosen === current.answerIndex ? rating : 0));
+    } catch { setSaveError('Could not save a review card to this device.'); }
+    await advance();
+    ratingInProgress.current = false;
   }
 
   async function advance(): Promise<void> {
-    setChosen(null);
     if (index + 1 < active.length) {
+      setChosen(null);
       setIndex(index + 1);
       return;
     }
@@ -107,7 +107,8 @@ export function QuizRunner({
         total: questions.length,
         correct: correctCount,
         items: results,
-      }).catch(() => undefined);
+        profile: profile ?? undefined,
+      }).catch(() => setSaveError('Could not save this attempt to this device.'));
       onFinish?.(results, missed);
     }
     setIndex(active.length);
@@ -138,12 +139,11 @@ export function QuizRunner({
             >
               Replay missed ({missed.length}) <ArrowRight />
             </Button>
-            <p className="mt-2 text-xs text-muted-foreground">Lesson-end replay re-asks each miss once, like the real exam review.</p>
+            <p className="mt-2 text-xs text-muted-foreground">Replay is for revision only; it does not change your first score.</p>
           </div>
         ) : null}
-        {replayMisses ? (
-          <Button variant="outline" onClick={() => { setReplay(null); setIndex(0); setResults([]); setChosen(null); }}>Restart session</Button>
-        ) : null}
+        {profile ? <QuizScoreProfile profile={profile} /> : null}
+        {saveError ? <p role="alert" className="text-sm text-destructive">{saveError}</p> : null}
       </div>
     );
   }
@@ -155,14 +155,16 @@ export function QuizRunner({
       <div className="flex flex-wrap items-center gap-2">
         <Badge variant="secondary">Question {index + 1} of {active.length}</Badge>
         <Badge variant="outline">{current.courseId}</Badge>
-        <Badge variant="outline">{current.term}</Badge>
+        <Badge variant="outline">Section {current.section}</Badge>
+        {current.term ? <Badge variant="outline">{current.term}</Badge> : null}
         {replay ? <Badge variant="warning">Replay of misses</Badge> : null}
-        <span className="ml-auto text-xs text-muted-foreground tabular-nums">{Math.round(((index) / active.length) * 100)}% done</span>
+        <span className="ml-auto text-sm text-muted-foreground tabular-nums">Question {index + 1} of {active.length}</span>
       </div>
-      <Progress value={Math.round((index / active.length) * 100)} aria-label="Quiz progress" />
+      <Progress value={Math.round(((index + 1) / active.length) * 100)} aria-label="Quiz progress" />
+      {current.tags ? <details className="text-sm text-muted-foreground"><summary>Paper assumptions · no calculator</summary>{standardAssumptions.join('. ')}.</details> : null}
 
       <fieldset>
-        <legend className="mb-3 font-medium leading-relaxed">{current.stem}</legend>
+        <legend ref={legendRef} tabIndex={-1} className="mb-3 font-medium leading-relaxed outline-none"><QuestionText text={current.stem} /></legend>
         <div className="grid gap-2">
           {current.options.map((option, i) => {
             const isChosen = chosen === i;
@@ -171,11 +173,12 @@ export function QuizRunner({
               <button
                 key={i}
                 type="button"
-                disabled={chosen !== null}
-                onClick={() => void answer(i)}
+                aria-disabled={chosen !== null}
+                tabIndex={chosen !== null ? -1 : 0}
+                onClick={() => { if (chosen === null) void answer(i); }}
                 aria-pressed={isChosen}
                 className={cn(
-                  'flex items-start gap-3 rounded-md border px-3 py-2.5 text-left text-sm transition-colors disabled:cursor-default',
+                  'flex min-h-11 cursor-pointer items-start gap-3 rounded-md border px-3 py-2.5 text-left text-sm transition-colors aria-disabled:cursor-default',
                   isChosen && isAnswer && 'border-primary bg-primary/10',
                   isChosen && !isAnswer && 'border-destructive bg-destructive/10',
                   chosen !== null && isAnswer && !isChosen && 'border-primary/60',
@@ -183,7 +186,7 @@ export function QuizRunner({
                 )}
               >
                 <span className="font-semibold tabular-nums">{'ABCD'[i]}.</span>
-                <span className="flex-1">{option}</span>
+                <span className="flex-1"><QuestionText text={option} /></span>
                 {chosen !== null && isAnswer ? <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" aria-label="Correct answer" /> : null}
                 {isChosen && !isAnswer ? <XCircle className="mt-0.5 size-4 shrink-0 text-destructive" aria-label="Your answer" /> : null}
               </button>
@@ -198,8 +201,9 @@ export function QuizRunner({
             <p className={correct ? 'flex items-center gap-2 text-sm font-medium text-primary' : 'flex items-center gap-2 text-sm font-medium text-destructive'}>
               {correct ? <CheckCircle2 /> : <XCircle />} {correct ? 'Correct.' : `Not quite — the answer is ${'ABCD'[current.answerIndex ?? 0]}.`}
             </p>
-            {current.explanation ? <p className="text-sm text-muted-foreground">{current.explanation}</p> : null}
-            <p className="text-xs text-muted-foreground">Rate how well you knew it. Press 1–4 on the keyboard.</p>
+            {current.explanation ? <p className="text-sm text-muted-foreground"><QuestionText text={current.explanation} /></p> : null}
+            {current.tags ? <p className="text-sm text-muted-foreground">{current.tags.bloomLevel} · {current.tags.gaTag} · {current.tags.competencyTag} · {current.tags.cloCode}{current.tags.isAiArtifactReview ? ' · AI artifact review' : ''}</p> : null}
+            <p className="text-sm text-muted-foreground">Rate how well you knew it — this moves to the next question. Keyboard: press 1–4.</p>
             <div className="flex flex-wrap gap-2" role="group" aria-label="Self rating">
               {([0, 1, 2, 3] as Rating[]).map((rating) => {
                 const label = ['Again', 'Hard', 'Good', 'Easy'][rating];
@@ -210,9 +214,6 @@ export function QuizRunner({
                 );
               })}
             </div>
-            <Button onClick={() => void advance()} className="justify-self-start">
-              {index + 1 < active.length ? 'Next question' : 'Finish'} <ArrowRight />
-            </Button>
           </div>
         ) : (
           <p className="text-xs text-muted-foreground">Pick an answer, or press 1–4.</p>

@@ -26,11 +26,3 @@ export function tutorSystemPrompt(courseTitle: string, results: CitedChunk[], sc
     context,
   ].join('\n');
 }
-
-export function quizSystemPrompt(): string {
-  return [
-    'You write NSCT 2027 exam practice questions. Each question: one clear best answer, three plausible distractors based on common student errors, short realistic stem, four options of similar length.',
-    'No "all of the above". No trivia. Code fragments (if any) must be at most 15 lines and correct apart from any defect the question asks about.',
-    'Give answerIndex (0-3) and a one-sentence explanation of why the key is right and distractors are wrong.',
-  ].join('\n');
-}
