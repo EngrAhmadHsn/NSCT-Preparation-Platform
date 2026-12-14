@@ -108,25 +108,33 @@ export function PdfViewer({ url, title, initialPage = 1 }: { url: string; title:
             const n = Number(pageInput);
             if (Number.isFinite(n)) goTo(Math.round(n));
           }}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter') {
+              e.preventDefault();
+              const n = Number(pageInput);
+              if (Number.isFinite(n)) goTo(Math.round(n));
+              (e.target as HTMLInputElement).blur();
+            }
+          }}
         />
-        <span className="text-sm text-muted-foreground tabular-nums">of {numPages ?? '…'} — {title}</span>
+        <span className="text-sm text-muted-foreground tabular-nums" role="status">Page {page} of {numPages ?? '…'} — {title}</span>
         <Button variant="outline" size="sm" disabled={!numPages || page >= numPages || status !== 'ready'} onClick={() => goTo(page + 1)} aria-label="Next page">
           Next <ChevronRight />
         </Button>
         <Button variant="ghost" size="sm" onClick={() => setScale((s) => Math.max(0.7, Math.round((s - 0.2) * 10) / 10))}>Zoom −</Button>
         <Button variant="ghost" size="sm" onClick={() => setScale((s) => Math.min(3, Math.round((s + 0.2) * 10) / 10))}>Zoom +</Button>
-        <a className="ml-auto inline-flex items-center gap-1 text-sm text-primary underline-offset-4 hover:underline" href={url} target="_blank" rel="noreferrer">
-          Open original <ExternalLink className="size-3.5" />
+        <a className="ml-auto inline-flex min-h-11 items-center gap-1 text-sm font-medium text-primary underline-offset-4 hover:underline" href={url} target="_blank" rel="noreferrer" aria-label={`Open original PDF: ${title} (opens in a new tab)`}>
+          Open original <ExternalLink className="size-3.5" aria-hidden />
         </a>
       </div>
       {status === 'loading' ? (
-        <p className="flex items-center gap-2 text-sm text-muted-foreground" role="status">
+        <p className="flex items-center gap-2 text-sm text-muted-foreground" role="status" aria-busy="true">
           <Loader2 className="animate-spin" /> Loading PDF pages…
         </p>
       ) : null}
       {status === 'error' || error ? <p className="text-sm text-destructive" role="alert">{error}</p> : null}
       <div className="overflow-auto rounded-lg border border-border bg-muted/40 p-2">
-        <canvas ref={canvasRef} className="mx-auto block max-w-full" aria-label={`PDF page ${page} of ${title}`} />
+        <canvas ref={canvasRef} className="mx-auto block min-h-[50dvh] w-full max-w-full" aria-label={`PDF page ${page} of ${title}. Use Open original for an accessible text version.`} />
       </div>
     </div>
   );

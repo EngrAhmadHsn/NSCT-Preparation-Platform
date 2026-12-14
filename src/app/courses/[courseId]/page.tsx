@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Badge } from '@/components/ui/badge';
 import { getCourseIndex, getManifest } from '@/lib/content/server';
+import { CourseSelectionProvider } from '@/components/course/course-selection';
 import { Reader } from '@/components/course/reader';
 import { TutorPanel } from '@/components/course/tutor-panel';
 import { PracticePanel } from '@/components/quiz/practice-panel';
@@ -53,33 +54,57 @@ export default async function CoursePage({ params }: { params: Promise<{ courseI
         </div>
       </div>
 
-      <section className="grid gap-3 rounded-lg border border-border bg-card p-5" aria-labelledby="outcome-h">
+      <nav aria-label="On this course page" className="sticky top-[57px] z-30 -mx-4 overflow-x-auto border-y border-border bg-background/95 px-4 py-1 backdrop-blur lg:top-[53px]">
+        <ul className="flex gap-1">
+          {[
+            { href: '#course-outcomes', label: 'Outcomes' },
+            { href: '#course-read', label: 'Read' },
+            { href: '#course-tutor', label: 'Tutor' },
+            { href: '#course-practice', label: 'Practice' },
+            ...(course.supplements.length > 0 ? [{ href: '#course-supplements', label: 'Supplements' }] : []),
+          ].map((item) => (
+            <li key={item.href} className="shrink-0">
+              <a href={item.href} className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium hover:bg-accent">
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <section id="course-outcomes" className="grid scroll-mt-32 gap-3 rounded-lg border border-border bg-card p-5" aria-labelledby="outcome-h">
         <h2 id="outcome-h" className="font-semibold">Course outcomes & outline</h2>
         <ul className="grid gap-1.5">
           {course.clos.map((clo) => (
             <li key={clo.id} className="text-sm"><strong>{clo.id}:</strong> {clo.text}</li>
           ))}
         </ul>
-        <p className="text-sm leading-relaxed text-muted-foreground">{course.outline}</p>
+        <p className="max-w-[68ch] text-sm leading-relaxed text-muted-foreground">{course.outline}</p>
         <div className="flex flex-wrap gap-1.5">
           {course.outlineTopics.map((t) => <Badge key={t} variant="outline">{t}</Badge>)}
         </div>
       </section>
 
-      <Reader course={course} />
-
-      <TutorPanel course={course} scopeLabel={`${course.courseId} ${course.nsctTitle}`} />
-
-      <PracticePanel courseId={course.courseId} courseTitle={course.nsctTitle} />
+      <CourseSelectionProvider key={course.courseId}>
+        <div id="course-read" className="scroll-mt-32">
+          <Reader course={course} />
+        </div>
+        <div id="course-tutor" className="scroll-mt-32">
+          <TutorPanel course={course} scopeLabel={`${course.courseId} ${course.nsctTitle}`} />
+        </div>
+        <div id="course-practice" className="scroll-mt-32">
+          <PracticePanel courseId={course.courseId} courseTitle={course.nsctTitle} />
+        </div>
+      </CourseSelectionProvider>
 
       {course.supplements.length > 0 ? (
-        <section aria-labelledby="supp-h" className="grid gap-2">
+        <section id="course-supplements" aria-labelledby="supp-h" className="grid scroll-mt-32 gap-2">
           <h2 id="supp-h" className="font-semibold">Supplements ({course.supplements.length}) — past papers, quizzes, short notes</h2>
           <p className="text-sm text-muted-foreground">Original files in the course repository. PDFs open here via the reader above; Word files download.</p>
           <ul className="grid gap-1.5 sm:grid-cols-2">
             {course.supplements.slice(0, 40).map((s) => (
               <li key={s.file}>
-                <a href={s.url} target="_blank" rel="noreferrer" className="flex items-center gap-2 rounded-md border border-border bg-card px-3 py-2 text-sm hover:bg-accent">
+                <a href={s.url} target="_blank" rel="noreferrer" aria-label={`${s.file.split('/').pop()} (opens in a new tab)`} className="flex min-h-11 items-center gap-2 rounded-md border border-border bg-card px-3 py-2 text-sm hover:bg-accent">
                   <ExternalLink className="size-3.5 shrink-0" aria-hidden />
                   <span className="min-w-0 flex-1 truncate">{s.file.split('/').pop()}</span>
                   <span className="shrink-0 text-xs text-muted-foreground">{s.term} · {s.category}</span>

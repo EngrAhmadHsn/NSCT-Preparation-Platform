@@ -1,10 +1,11 @@
 'use client';
 
-import { useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import { BookOpen, FileText, StickyNote } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { fetchNoteText } from '@/lib/content/client';
 import type { CourseIndex } from '@/lib/content/types';
+import { useChapterScope } from './course-selection';
 import { PdfViewer } from '@/components/pdf-viewer';
 import { Markdown } from '@/components/markdown';
 import { ChapterToggle, NoteToggle } from './progress-toggles';
@@ -16,6 +17,7 @@ type Selection =
   | { kind: 'note'; path: string; title: string; sourceRef: string };
 
 export function Reader({ course }: { course: CourseIndex }) {
+  const [, selectChapter] = useChapterScope();
   const progress = useCourseProgress(course.courseId);
   const chaptersDone = new Set(progress?.chaptersDone ?? []);
   const notesRead = new Set(progress?.notesRead ?? []);
@@ -23,9 +25,18 @@ export function Reader({ course }: { course: CourseIndex }) {
   const [noteText, setNoteText] = useState<string | null>(null);
   const [noteError, setNoteError] = useState<string | null>(null);
   const [noteLoading, setNoteLoading] = useState(false);
+  const viewerRef = useRef<HTMLDivElement>(null);
+
+  const scrollToViewer = useCallback(() => {
+    if (typeof window !== 'undefined' && window.innerWidth < 1024) {
+      viewerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }, []);
 
   async function openNote(path: string, title: string, sourceRef: string): Promise<void> {
+    selectChapter(null);
     setSel({ kind: 'note', path, title, sourceRef });
+    scrollToViewer();
     setNoteText(null);
     setNoteError(null);
     setNoteLoading(true);
@@ -38,9 +49,16 @@ export function Reader({ course }: { course: CourseIndex }) {
     }
   }
 
+  const doneCount = chaptersDone.size + notesRead.size;
+  const totalCount = course.chapters.length + course.notes.length;
+
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
       <div className="grid content-start gap-6">
+        <p role="status" className="rounded-md border border-border bg-card px-3 py-2 text-sm">
+          <span className="font-medium tabular-nums">{doneCount} of {totalCount} done</span>
+          <span className="text-muted-foreground"> — mark chapters and notes as you finish them.</span>
+        </p>
         {course.handout ? (
           <section aria-labelledby="handout-h">
             <h2 id="handout-h" className="mb-2 flex items-center gap-2 font-semibold">
@@ -49,8 +67,8 @@ export function Reader({ course }: { course: CourseIndex }) {
             <div className="flex flex-wrap gap-2">
               <button
                 type="button"
-                className="rounded-md border border-border bg-card px-3 py-2 text-left text-sm hover:bg-accent"
-                onClick={() => setSel({ kind: 'handout', url: course.handout!.url, title: `${course.vuCode} handout`, key: course.courseId })}
+                className="min-h-11 cursor-pointer rounded-md border border-border bg-card px-3 py-2 text-left text-sm hover:bg-accent"
+                onClick={() => { selectChapter(null); setSel({ kind: 'handout', url: course.handout!.url, title: `${course.vuCode} handout`, key: course.courseId }); scrollToViewer(); }}
               >
                 Open handout ({course.handout.pages} pages)
               </button>
@@ -70,8 +88,8 @@ export function Reader({ course }: { course: CourseIndex }) {
                 <li key={ch.file} className="flex items-center gap-2 rounded-md border border-border bg-card px-3 py-2">
                   <button
                     type="button"
-                    className="min-w-0 flex-1 text-left text-sm hover:underline"
-                    onClick={() => setSel({ kind: 'chapter', file: ch.file, url: ch.url, title: `Chapter ${ch.n} (Lecture ${ch.lecture})`, sourceRef: ch.file })}
+                    className="min-h-11 min-w-0 flex-1 cursor-pointer text-left text-sm hover:underline"
+                    onClick={() => { selectChapter(ch.file); setSel({ kind: 'chapter', file: ch.file, url: ch.url, title: `Chapter ${ch.n} (Lecture ${ch.lecture})`, sourceRef: ch.file }); scrollToViewer(); }}
                   >
                     <span className="font-medium">Ch. {ch.n}</span>
                     <span className="text-muted-foreground"> · Lecture {ch.lecture}{ch.pages ? ` · ${ch.pages} pp.` : ''}{ch.preview ? ` · ${ch.preview}` : ''}</span>
@@ -91,7 +109,7 @@ export function Reader({ course }: { course: CourseIndex }) {
                 <li key={n.slug} className="flex items-center gap-2 rounded-md border border-border bg-card px-3 py-2">
                   <button
                     type="button"
-                    className="min-w-0 flex-1 text-left text-sm hover:underline"
+                    className="min-h-11 min-w-0 flex-1 cursor-pointer text-left text-sm hover:underline"
                     onClick={() => void openNote(n.path, n.title, n.sourceRef)}
                   >
                     <span className="flex flex-wrap items-center gap-1.5">
@@ -108,7 +126,7 @@ export function Reader({ course }: { course: CourseIndex }) {
         ) : null}
       </div>
 
-      <div className="grid content-start gap-3">
+      <div ref={viewerRef} className="grid scroll-mt-32 content-start gap-3">
         {sel === null ? (
           <div className="rounded-lg border border-dashed border-border p-6 text-sm text-muted-foreground">
             <FileText className="mb-2 size-5" aria-hidden />
@@ -117,7 +135,15 @@ export function Reader({ course }: { course: CourseIndex }) {
         ) : sel.kind === 'note' ? (
           <article className="rounded-lg border border-border bg-card p-5">
             <h3 className="mb-3 flex items-center gap-2 font-semibold"><StickyNote className="size-4" /> {sel.title}</h3>
-            {noteLoading ? <p role="status" className="text-sm text-muted-foreground">Loading note…</p> : null}
+            {noteLoading ? (
+              <div role="status" aria-label="Loading note" className="grid gap-2" aria-busy="true">
+                <span className="sr-only">Loading note…</span>
+                <span aria-hidden className="h-4 w-3/4 animate-pulse rounded bg-muted" />
+                <span aria-hidden className="h-4 w-full animate-pulse rounded bg-muted" />
+                <span aria-hidden className="h-4 w-5/6 animate-pulse rounded bg-muted" />
+                <span aria-hidden className="h-4 w-2/3 animate-pulse rounded bg-muted" />
+              </div>
+            ) : null}
             {noteError ? <p role="alert" className="text-sm text-destructive">{noteError}</p> : null}
             {noteText ? <Markdown>{noteText}</Markdown> : null}
           </article>
