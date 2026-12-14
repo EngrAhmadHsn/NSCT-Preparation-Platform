@@ -18,6 +18,7 @@ export function SettingsPanel({ programmes }: { programmes: Array<{ name: string
   const [message, setMessage] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [confirmErase, setConfirmErase] = useState(false);
 
   async function doExport(): Promise<void> {
     setBusy(true); setError(null); setMessage(null);
@@ -41,7 +42,7 @@ export function SettingsPanel({ programmes }: { programmes: Array<{ name: string
   }
 
   async function doErase(): Promise<void> {
-    if (!window.confirm('Erase all study data and settings on this device? This cannot be undone.')) return;
+    setConfirmErase(false);
     setBusy(true); setError(null); setMessage(null);
     try {
       await eraseAllData();
@@ -63,7 +64,7 @@ export function SettingsPanel({ programmes }: { programmes: Array<{ name: string
         <p className="text-sm text-muted-foreground">Section II is 25% of Part A: your 3 Domain Core courses at 8.33% each. This drives the mock exam.</p>
         <div className="grid gap-1">
           <Label htmlFor="programme-select">Programme</Label>
-          <select id="programme-select" className="h-10 max-w-xl rounded-md border border-input bg-card px-2 text-sm" value={settings.examProfile.programme} onChange={(e) => setProgramme(e.target.value)}>
+          <select id="programme-select" className="min-h-11 max-w-xl rounded-md border border-input bg-card px-2 text-base" value={settings.examProfile.programme} onChange={(e) => setProgramme(e.target.value)}>
             <option value="">Choose your programme…</option>
             {programmes.map((p) => <option key={p.name} value={p.name}>{p.name}</option>)}
           </select>
@@ -77,7 +78,7 @@ export function SettingsPanel({ programmes }: { programmes: Array<{ name: string
         <div className="flex flex-wrap items-end gap-3">
           <div className="grid gap-1">
             <Label htmlFor="theme-select">Theme</Label>
-            <select id="theme-select" className="h-9 rounded-md border border-input bg-card px-2 text-sm" value={settings.ui.theme} onChange={(e) => updateSettings((prev) => ({ ...prev, ui: { ...prev.ui, theme: e.target.value as ThemePreference } }))}>
+            <select id="theme-select" className="min-h-11 rounded-md border border-input bg-card px-2 text-base" value={settings.ui.theme} onChange={(e) => updateSettings((prev) => ({ ...prev, ui: { ...prev.ui, theme: e.target.value as ThemePreference } }))}>
               <option value="system">System</option>
               <option value="light">Light</option>
               <option value="dark">Dark</option>
@@ -88,7 +89,7 @@ export function SettingsPanel({ programmes }: { programmes: Array<{ name: string
             <Label htmlFor="reduce-motion">Reduce motion</Label>
           </div>
         </div>
-        <p className="text-xs text-muted-foreground">Theme and motion apply immediately and are remembered on this device. Your OS preference is respected when set to System.</p>
+        <p className="text-sm text-muted-foreground">Theme and motion apply immediately and are remembered on this device. Your OS preference is respected when set to System.</p>
       </section>
 
       <section className="grid gap-3 rounded-lg border border-border bg-card p-5" aria-labelledby="data-h">
@@ -101,7 +102,15 @@ export function SettingsPanel({ programmes }: { programmes: Array<{ name: string
           <Button variant="outline" onClick={() => void doExport()} disabled={busy}><Download /> Export backup (no keys)</Button>
           <Button variant="outline" onClick={() => fileRef.current?.click()} disabled={busy}><Upload /> Import backup</Button>
           <input ref={fileRef} type="file" accept="application/json,.json" className="sr-only" aria-label="Import backup file" onChange={(e) => { const f = e.target.files?.[0]; if (f) void doImport(f); e.target.value = ''; }} />
-          <Button variant="destructive" onClick={() => void doErase()} disabled={busy}><Trash2 /> Erase everything</Button>
+          {confirmErase ? (
+            <>
+              <span role="alert" className="text-sm font-medium text-destructive">Erase all study data and settings on this device? This cannot be undone.</span>
+              <Button variant="destructive" onClick={() => void doErase()} disabled={busy}><Trash2 /> Yes, erase everything</Button>
+              <Button variant="outline" onClick={() => setConfirmErase(false)} disabled={busy}>Keep my data</Button>
+            </>
+          ) : (
+            <Button variant="destructive" onClick={() => setConfirmErase(true)} disabled={busy}><Trash2 /> Erase everything</Button>
+          )}
         </div>
         {message ? <p role="status" className="text-sm text-primary">{message}</p> : null}
         {error ? <p role="alert" className="text-sm text-destructive">{error}</p> : null}
