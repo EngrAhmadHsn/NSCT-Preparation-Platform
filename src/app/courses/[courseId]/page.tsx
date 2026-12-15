@@ -7,6 +7,7 @@ import { CourseSelectionProvider } from '@/components/course/course-selection';
 import { Reader } from '@/components/course/reader';
 import { TutorPanel } from '@/components/course/tutor-panel';
 import { PracticePanel } from '@/components/quiz/practice-panel';
+import { hasStarterPractice } from '@/lib/quiz/starter';
 import { ExternalLink } from 'lucide-react';
 
 export const dynamicParams = false;
@@ -49,6 +50,7 @@ export default async function CoursePage({ params }: { params: Promise<{ courseI
           <Badge variant="secondary">{course.counts.chapters} chapters</Badge>
           <Badge variant="secondary">{course.counts.notes} notes</Badge>
           <Badge variant="secondary">{course.counts.mcqsWithAnswer} verified questions</Badge>
+          {hasStarterPractice(courseId) ? <a className="text-sm text-primary underline" href="#course-practice">Starter practice · no key needed</a> : null}
           <Badge variant="outline">{course.counts.chunks.toLocaleString()} searchable passages</Badge>
           {course.handout ? <Badge variant="outline">Handout: {course.handout.pages} pages</Badge> : <Badge variant="warning">No handout — notes + supplements</Badge>}
         </div>
@@ -93,7 +95,7 @@ export default async function CoursePage({ params }: { params: Promise<{ courseI
           <TutorPanel course={course} scopeLabel={`${course.courseId} ${course.nsctTitle}`} />
         </div>
         <div id="course-practice" className="scroll-mt-32">
-          <PracticePanel courseId={course.courseId} chapters={course.chapters.map(({ n, file }) => ({ n, file }))} />
+          <PracticePanel courseId={courseId} courseName={course.nsctTitle} section={course.section} hasStarter={hasStarterPractice(courseId)} hasBank={course.counts.mcqsWithAnswer > 0} chapters={course.chapters.map(({ n, file }) => ({ n, file }))} />
         </div>
       </CourseSelectionProvider>
 

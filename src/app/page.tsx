@@ -3,6 +3,7 @@ import { BookOpen, FileWarning, ListChecks } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { getFramework, getManifest } from '@/lib/content/server';
 import { Onboarding } from '@/components/home/onboarding';
+import { hasStarterPractice } from '@/lib/quiz/starter';
 
 export const dynamic = 'force-static';
 
@@ -65,7 +66,8 @@ export default function HomePage() {
                 <span className="text-sm text-muted-foreground">{c.programme}{c.vuCode ? ` · ${c.vuCode} ${c.vuTitle}` : ''}</span>
                 <span className="text-xs text-muted-foreground tabular-nums">
                   {c.counts.chapters} chapters · {c.counts.notes} notes · {c.counts.mcqsWithAnswer} verified questions
-                  {!c.hasHandout ? ' · no handout (notes only)' : ''}
+                  {hasStarterPractice(c.courseId) ? ' · starter practice available' : ''}
+                  {!c.hasHandout ? ' · no handout' : ''}
                 </span>
               </Link>
             </li>

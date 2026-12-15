@@ -96,6 +96,7 @@ export function SettingsPanel({ programmes }: { programmes: Array<{ name: string
         <h2 id="data-h" className="font-semibold">Your data</h2>
         <p className="text-sm text-muted-foreground">
           Progress, quiz history, review deck, chats and usage never leave this browser except in a backup file you export.
+          Unfinished Part A mocks stay on this device and are cleared when you import a backup or erase your data.
           API keys are <strong>never</strong> included in backups. <Badge variant="outline" className="ml-1">Keys stay in localStorage only</Badge>
         </p>
         <div className="flex flex-wrap gap-2">

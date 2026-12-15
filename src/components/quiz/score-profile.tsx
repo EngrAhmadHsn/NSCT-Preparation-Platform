@@ -8,7 +8,7 @@ export function QuizScoreProfile({ profile }: { profile: ScoreProfile }) {
   return (
     <div className="grid gap-3" aria-label="NSCT Part A score profile">
       <p className="font-medium">Total score: {score(profile.total)}</p>
-      {profile.untagged ? <p className="text-sm text-muted-foreground">{profile.untagged} untagged past-paper questions count toward your score, not GA or competency attainment.</p> : null}
+      {profile.untagged ? <p className="text-sm text-muted-foreground">{profile.untagged} untagged questions count toward your score, not GA or competency attainment.</p> : null}
       <div className="grid gap-4 sm:grid-cols-2">
         {([['Section scores', profile.sections], ['Score by course', profile.courses], ['GA attainment', profile.graduateAttributes], ['Competency profile', profile.competencies]] as const).map(([title, rows]) => (
           <section key={title} className="rounded-md border border-border p-3">

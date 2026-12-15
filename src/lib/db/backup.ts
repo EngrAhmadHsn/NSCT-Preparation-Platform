@@ -57,7 +57,7 @@ export async function importBackup(raw: string): Promise<void> {
 
   await db.transaction(
     'rw',
-    [db.progress, db.quizAttempts, db.reviewDeck, db.chatThreads, db.bookmarks, db.usageLog, db.exposures],
+    [db.progress, db.quizAttempts, db.reviewDeck, db.chatThreads, db.bookmarks, db.usageLog, db.exposures, db.mockDrafts],
     async () => {
       await Promise.all([
         db.progress.clear(),
@@ -67,6 +67,7 @@ export async function importBackup(raw: string): Promise<void> {
         db.bookmarks.clear(),
         db.usageLog.clear(),
         db.exposures.clear(),
+        db.mockDrafts.clear(),
       ]);
       await Promise.all([
         db.progress.bulkPut(parsed.progress ?? []),
@@ -90,7 +91,7 @@ export async function importBackup(raw: string): Promise<void> {
 export async function eraseAllData(): Promise<void> {
   await db.transaction(
     'rw',
-    [db.progress, db.quizAttempts, db.reviewDeck, db.chatThreads, db.bookmarks, db.usageLog, db.exposures],
+    [db.progress, db.quizAttempts, db.reviewDeck, db.chatThreads, db.bookmarks, db.usageLog, db.exposures, db.mockDrafts],
     async () => {
       await Promise.all([
         db.progress.clear(),
@@ -100,6 +101,7 @@ export async function eraseAllData(): Promise<void> {
         db.bookmarks.clear(),
         db.usageLog.clear(),
         db.exposures.clear(),
+        db.mockDrafts.clear(),
       ]);
     },
   );

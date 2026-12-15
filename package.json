@@ -7,9 +7,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node scripts/normalize-export.mjs",
     "start": "next start",
     "lint": "eslint",
-    "test:quiz": "node --test scripts/quiz.test.ts",
+    "test:quiz": "node --test scripts/*.test.ts",
     "typecheck": "tsc --noEmit",
     "content:build": "node scripts/build-content.ts",
     "content:verify": "node scripts/verify-content.ts"

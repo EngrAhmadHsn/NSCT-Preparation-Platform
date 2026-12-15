@@ -1,23 +1,23 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Flag, Loader2, Timer } from 'lucide-react';
 import { MockProgrammeGate, type MockProgramme } from '@/components/mock/mock-gate';
 import { QuestionText } from '@/components/quiz/question-text';
-import { QuizScoreProfile } from '@/components/quiz/score-profile';
+import { MockResult } from '@/components/mock/mock-result';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { recordQuizAttempt } from '@/lib/db/mutations';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { db } from '@/lib/db/database';
+import { finishMock, saveMockChange, startMock } from '@/lib/db/mock';
+import { secondsRemaining, type MockChange, type MockDraft, type MockRun } from '@/lib/quiz/mock-draft';
 import { partA, standardAssumptions } from '@/lib/quiz/nsct-blueprint';
-import { scoreProfile } from '@/lib/quiz/score';
-import type { QuizSession } from '@/lib/quiz/types';
 import { hasByok, useSettings } from '@/lib/settings/store';
 import { cn } from '@/lib/utils';
 
-type MockSource = 'ai' | 'bank';
-type MockRun = { session: QuizSession; source: MockSource; programme: string };
+type MockSource = MockRun['source'];
 
 function formatClock(seconds: number): string {
   const m = Math.floor(seconds / 60);
@@ -29,24 +29,26 @@ export function MockExam({ programmes }: { programmes: MockProgramme[] }) {
   const settings = useSettings();
   const programme = programmes.find((p) => p.name === settings.examProfile.programme);
   const hasKey = hasByok(settings.byok);
-  const [run, setRun] = useState<MockRun | null>(null);
+  const draft = useLiveQuery(() => db.mockDrafts.get('part-a').then(row => row ?? null).catch(() => 'unavailable' as const), []);
+  const [opened, setOpened] = useState<string | null>(null);
 
-  if (run) {
-    return <MockRunner key={run.session.sessionNonce} run={run} onRestart={() => setRun(null)} />;
-  }
+  if (draft === undefined) return <p role="status">Checking this device for an unfinished mock…</p>;
+  if (draft === 'unavailable') return <p role="alert">Browser storage is unavailable. Allow site storage to start or resume a mock.</p>;
+  if (draft?.finishedAt) return <MockResult key={draft.session.sessionNonce} draft={draft} />;
+  if (draft) return <MockRunner key={draft.session.sessionNonce} draft={draft} opened={opened === draft.session.sessionNonce} onResume={() => setOpened(draft.session.sessionNonce)} />;
 
   return (
     <>
       <MockProgrammeGate programmes={programmes} current={programme} />
-      <MockSetup key={programme?.name ?? ''} programme={programme?.name} hasKey={hasKey} onStart={setRun} />
+      <MockSetup key={programme?.name ?? ''} programme={programme?.name} hasKey={hasKey} onOpen={setOpened} />
     </>
   );
 }
 
-function MockSetup({ programme, hasKey, onStart }: {
+function MockSetup({ programme, hasKey, onOpen }: {
   programme?: string;
   hasKey: boolean;
-  onStart: (run: MockRun) => void;
+  onOpen: (nonce: string) => void;
 }) {
   const [totalInput, setTotalInput] = useState(String(partA.defaultCount));
   const [pending, setPending] = useState<MockSource | null>(null);
@@ -71,7 +73,9 @@ function MockSetup({ programme, hasKey, onStart }: {
       const session = source === 'ai'
         ? await generateMock(programme, total, controller.signal)
         : await generateBankMock(programme, total, controller.signal);
-      if (!controller.signal.aborted) onStart({ session, source, programme });
+      if (controller.signal.aborted) return;
+      onOpen(session.sessionNonce);
+      await startMock({ session, source, programme });
     } catch (cause) {
       if (!controller.signal.aborted) setError(cause instanceof Error ? cause.message : 'Could not start this quiz. Please retry.');
     } finally {
@@ -124,88 +128,59 @@ function MockSetup({ programme, hasKey, onStart }: {
   );
 }
 
-function MockRunner({ run: { session, programme, source }, onRestart }: { run: MockRun; onRestart: () => void }) {
-  const { questions, startedAt } = session;
-  const name = source === 'ai' ? 'Blueprint mock' : 'Past-paper drill';
-  const [index, setIndex] = useState(0);
-  const [answers, setAnswers] = useState<Record<string, number | null>>(() => Object.fromEntries(questions.map((q) => [q.id, null])));
-  const [flags, setFlags] = useState<Set<string>>(() => new Set());
-  const [secondsLeft, setSecondsLeft] = useState(partA.minutes * 60);
+function MockRunner({ draft, opened, onResume }: { draft: MockDraft; opened: boolean; onResume: () => void }) {
+  const { session: { questions, sessionNonce }, deadline, answers, flags } = draft;
+  const [viewIndex, setViewIndex] = useState<number | null>(null);
+  const index = viewIndex ?? draft.index;
+  const name = draft.source === 'ai' ? 'Blueprint mock' : 'Past-paper drill';
+  const [secondsLeft, setSecondsLeft] = useState<number | null>(null);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
-  const [result, setResult] = useState<{ profile: ReturnType<typeof scoreProfile>; correct: number } | null>(null);
-  const [saveStatus, setSaveStatus] = useState<'saving' | 'saved' | 'error'>('saving');
-  const submitted = useRef(false);
-  const finished = result !== null;
+  const [error, setError] = useState('');
+  const submitting = useRef(false);
   const current = questions[index];
-  const answeredCount = useMemo(() => questions.filter((q) => answers[q.id] != null).length, [questions, answers]);
+  const answeredCount = Object.keys(answers).length;
 
-  const finish = useCallback(async (): Promise<void> => {
-    if (submitted.current) return;
-    submitted.current = true;
-    const profile = scoreProfile(questions, answers);
-    const items = questions.map((q) => ({
-      mcqId: q.id,
-      chosen: answers[q.id] ?? null,
-      correct: answers[q.id] === q.answerIndex,
-      ms: 0,
-    }));
-    const correct = items.filter((item) => item.correct).length;
-    setResult({ profile, correct });
-    try {
-      await recordQuizAttempt({
-        courseId: 'MOCK',
-        mode: source === 'ai' ? 'mock' : 'practice',
-        startedAt,
-        finishedAt: new Date().toISOString(),
-        total: questions.length,
-        correct,
-        items,
-        profile,
-      });
-      setSaveStatus('saved');
-    } catch {
-      setSaveStatus('error');
-    }
-  }, [questions, answers, source, startedAt]);
+  const finish = useCallback(async () => {
+    if (submitting.current) return;
+    submitting.current = true;
+    try { await finishMock(sessionNonce); }
+    catch { setError('Could not save your score. Your saved answers are still on this device.'); }
+    finally { submitting.current = false; }
+  }, [sessionNonce]);
 
   useEffect(() => {
-    if (finished) return;
-    const deadline = Date.parse(startedAt) + partA.minutes * 60_000;
-    const tick = setInterval(() => {
-      setSecondsLeft(Math.max(0, Math.ceil((deadline - Date.now()) / 1000)));
-    }, 1000);
-    return () => clearInterval(tick);
-  }, [finished, startedAt]);
-
-  useEffect(() => {
-    if (secondsLeft === 0 && !finished) {
-      const timer = setTimeout(() => void finish(), 0);
-      return () => clearTimeout(timer);
+    let timer: ReturnType<typeof setTimeout>;
+    function tick() {
+      const remaining = secondsRemaining(deadline, Date.now());
+      setSecondsLeft(remaining);
+      if (remaining === 0) void finish();
+      else timer = setTimeout(tick, 1000);
     }
-  }, [secondsLeft, finished, finish]);
+    timer = setTimeout(tick, 0);
+    return () => clearTimeout(timer);
+  }, [deadline, finish]);
 
-  const timeWarning = secondsLeft <= 60 && secondsLeft > 0
-    ? 'One minute left — your answers will submit automatically.'
-    : secondsLeft <= 600 && secondsLeft > 60 ? 'Ten minutes left.' : null;
-
-  if (result) {
-    return (
-      <section className="grid gap-4 rounded-lg border border-border bg-card p-5" aria-labelledby="mock-result-h">
-        <h2 id="mock-result-h" className="font-semibold">{name} results — {result.correct}/{questions.length} ({Math.round((result.correct / questions.length) * 100)}%)</h2>
-        <p className="text-sm text-muted-foreground">{programme}{source === 'bank' ? ' · Untagged bank questions do not measure cognitive levels or graduate attributes.' : null}</p>
-        <QuizScoreProfile profile={result.profile} />
-        <details className="grid gap-3"><summary>Review questions and answers</summary><ol className="grid gap-3 pt-3">{questions.map((q, i) => <li key={q.id} className="rounded-md border border-border p-3 text-sm">
-          <p className="font-medium">{i + 1}. <QuestionText text={q.stem} /></p>
-          <p>Your answer: <QuestionText text={answers[q.id] == null ? 'Blank' : q.options[answers[q.id]!]} /></p>
-          <p>Correct answer: <QuestionText text={q.options[q.answerIndex]} /></p>
-          {q.tags ? <p className="text-muted-foreground">{q.tags.bloomLevel} · {q.tags.gaTag} · {q.tags.competencyTag} · {q.tags.cloCode}{q.tags.isAiArtifactReview ? ' · AI artifact review' : ''}</p> : null}
-          {q.explanation ? <p><QuestionText text={q.explanation} /></p> : null}
-        </li>)}</ol></details>
-        <p role="status" className="text-sm text-muted-foreground">{saveStatus === 'saved' ? 'Saved to this device.' : saveStatus === 'error' ? 'Could not save this attempt to this device.' : 'Saving attempt…'}</p>
-        <Button className="justify-self-start" onClick={onRestart}>Back to mock setup</Button>
-      </section>
-    );
+  async function change(action: MockChange) {
+    setError('');
+    if (action.kind === 'move') setViewIndex(action.index);
+    try { await saveMockChange(sessionNonce, action); }
+    catch {
+      if (action.kind === 'move') setViewIndex(null);
+      setError('Could not save that change on this device. Please try again.');
+    }
   }
+
+  if (secondsLeft === null) return <p role="status">Checking the exam clock…</p>;
+  if (secondsLeft === 0) return error ? <div role="alert">{error} <Button onClick={() => void finish()}>Retry saving score</Button></div> : <p role="status">Time is up. Scoring your saved answers…</p>;
+  if (!opened) return (
+    <section className="grid gap-3 rounded-lg border border-border bg-card p-5" aria-labelledby="resume-mock-h">
+      <h2 id="resume-mock-h" className="font-semibold">Resume your Part A sitting</h2>
+      <p className="text-sm">{name} · {draft.programme} · {answeredCount}/{questions.length} answered · {flags.length} flagged</p>
+      <p className="text-sm text-muted-foreground">{formatClock(secondsLeft)} left. The clock kept running while you were away.</p>
+      <Button className="justify-self-start" onClick={onResume}>Resume mock</Button>
+    </section>
+  );
+  const timeWarning = secondsLeft <= 60 ? 'One minute left — your answers will submit automatically.' : secondsLeft <= 600 ? 'Ten minutes left.' : null;
 
   return (
     <section className="grid gap-4" aria-labelledby="mock-live-h">
@@ -213,12 +188,14 @@ function MockRunner({ run: { session, programme, source }, onRestart }: { run: M
         <h2 id="mock-live-h" className="font-semibold">{name}</h2>
         <Badge variant="secondary"><Timer className="size-3.5" /> <span className="tabular-nums">{formatClock(secondsLeft)}</span></Badge>
         <span className="text-sm text-muted-foreground tabular-nums">{answeredCount}/{questions.length} answered</span>
-        <Button size="sm" variant="outline" onClick={() => { if (current) setFlags((prev) => { const next = new Set(prev); if (next.has(current.id)) next.delete(current.id); else next.add(current.id); return next; }); }} aria-pressed={current ? flags.has(current.id) : false}>
-          <Flag /> {current && flags.has(current.id) ? 'Flagged' : 'Flag for review'}
+        <Button size="sm" variant="outline" onClick={() => void change({ kind: 'flag', id: current.id })} aria-pressed={flags.includes(current.id)}>
+          <Flag /> {flags.includes(current.id) ? 'Flagged' : 'Flag for review'}
         </Button>
         <Button size="sm" className="ml-auto" onClick={() => setConfirmSubmit(true)} disabled={confirmSubmit}>Submit mock</Button>
       </div>
 
+      <p className="text-sm text-muted-foreground">Answers and flags save on this device. Leaving the page does not pause the clock.</p>
+      {error ? <p role="alert">{error}</p> : null}
       <details className="rounded-md border border-border px-4 py-2 text-sm"><summary>Paper assumptions · no calculator</summary>{standardAssumptions.join('. ')}.</details>
       {timeWarning ? (
         <p role="alert" className="rounded-md border border-warning/40 bg-warning/10 px-3 py-2 text-sm font-medium text-warning">{timeWarning}</p>
@@ -227,7 +204,7 @@ function MockRunner({ run: { session, programme, source }, onRestart }: { run: M
         <div role="alertdialog" aria-labelledby="confirm-submit-h" aria-describedby="confirm-submit-d" className="grid gap-3 rounded-lg border border-destructive/50 bg-card p-4">
           <h3 id="confirm-submit-h" className="font-semibold">Submit this mock now?</h3>
           <p id="confirm-submit-d" className="text-sm">
-            {questions.length - answeredCount} unanswered · {flags.size} flagged · {answeredCount} of {questions.length} answered. Blank answers score as wrong, like the real CBT.
+            {questions.length - answeredCount} unanswered · {flags.length} flagged · {answeredCount} of {questions.length} answered. Blank answers score as wrong, like the real CBT.
           </p>
           <div className="flex flex-wrap gap-2">
             <Button variant="destructive" onClick={() => void finish()}>Yes, submit mock</Button>
@@ -247,7 +224,7 @@ function MockRunner({ run: { session, programme, source }, onRestart }: { run: M
                   key={i}
                   type="button"
                   aria-pressed={answers[current.id] === i}
-                  onClick={() => setAnswers((prev) => ({ ...prev, [current.id]: i }))}
+                  onClick={() => void change({ kind: 'answer', id: current.id, option: i })}
                   className={cn('flex min-h-11 cursor-pointer items-start gap-3 rounded-md border px-3 py-2.5 text-left text-sm hover:bg-accent', answers[current.id] === i && 'border-primary bg-primary/10')}
                 >
                   <span className="font-semibold tabular-nums">{'ABCD'[i]}.</span><span><QuestionText text={option} /></span>
@@ -255,8 +232,8 @@ function MockRunner({ run: { session, programme, source }, onRestart }: { run: M
               ))}
             </div>
             <div className="mt-4 flex gap-2">
-              <Button variant="outline" disabled={index === 0} onClick={() => setIndex((i) => i - 1)}>Previous</Button>
-              <Button disabled={index >= questions.length - 1} onClick={() => setIndex((i) => i + 1)}>Next</Button>
+              <Button variant="outline" disabled={index === 0} onClick={() => void change({ kind: 'move', index: index - 1 })}>Previous</Button>
+              <Button disabled={index >= questions.length - 1} onClick={() => void change({ kind: 'move', index: index + 1 })}>Next</Button>
             </div>
           </fieldset>
 
@@ -267,9 +244,9 @@ function MockRunner({ run: { session, programme, source }, onRestart }: { run: M
                 <button
                   key={q.id}
                   type="button"
-                  aria-label={`Question ${i + 1}${answers[q.id] != null ? ', answered' : ''}${flags.has(q.id) ? ', flagged' : ''}`}
+                  aria-label={`Question ${i + 1}${answers[q.id] != null ? ', answered' : ''}${flags.includes(q.id) ? ', flagged' : ''}`}
                   aria-current={i === index ? 'true' : undefined}
-                  onClick={() => setIndex(i)}
+                  onClick={() => void change({ kind: 'move', index: i })}
                   className={cn(
                     'relative size-11 rounded-md border text-sm font-medium tabular-nums',
                     i === index && 'border-primary bg-primary text-primary-foreground',
@@ -277,7 +254,7 @@ function MockRunner({ run: { session, programme, source }, onRestart }: { run: M
                   )}
                 >
                   {i + 1}
-                  {flags.has(q.id) ? <Flag className="absolute -right-1 -top-1 size-3.5 fill-warning text-warning" aria-hidden /> : null}
+                  {flags.includes(q.id) ? <Flag className="absolute -right-1 -top-1 size-3.5 fill-warning text-warning" aria-hidden /> : null}
                 </button>
               ))}
             </div>

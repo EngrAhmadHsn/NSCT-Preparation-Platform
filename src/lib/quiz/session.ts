@@ -2,19 +2,11 @@
 
 import { fetchChunks, fetchMcqs, shuffle, usableMcqs } from '../content/client';
 import { generateQuestions } from './generate';
-import { loadExposures, reserveQuestions } from './history';
+import { loadExposures, presentQuestions } from './history';
 import { courseCatalogue, type BlueprintCourse } from './appendix';
 import { SeenStems } from './novelty';
 import { chapterPlan, mockPlan, type Slot } from './plan';
-import type { QuizQuestion, QuizSession } from './types';
-import { shuffleAnswers } from './shuffle';
-
-async function present(questions: QuizQuestion[], nonce: string, sourceRef: string | null, signal?: AbortSignal): Promise<QuizSession> {
-  signal?.throwIfAborted();
-  const shuffled = shuffleAnswers(questions);
-  await reserveQuestions(shuffled, sourceRef, nonce);
-  return { sessionNonce: nonce, startedAt: new Date().toISOString(), questions: shuffled };
-}
+import type { QuizQuestion } from './types';
 
 async function generate(plan: Slot[], sourceRef: string | null, feature: 'quiz' | 'mock', signal?: AbortSignal) {
   const nonce = crypto.randomUUID();
@@ -34,7 +26,7 @@ async function generate(plan: Slot[], sourceRef: string | null, feature: 'quiz' 
         return object;
       },
     });
-    return await present(questions, nonce, sourceRef, combined);
+    return await presentQuestions(questions, nonce, sourceRef, combined);
   } finally { controller.abort(); }
 }
 
@@ -63,7 +55,7 @@ async function bank(groups: { course: BlueprintCourse; count: number }[], signal
     }
   }
   if (!questions.length) throw new Error('No unseen verified past-paper questions remain for this selection. Choose another course or generate with AI.');
-  return present(questions, nonce, null, signal);
+  return presentQuestions(questions, nonce, null, signal);
 }
 
 export function generateBankPractice(courseId: string, signal?: AbortSignal) {

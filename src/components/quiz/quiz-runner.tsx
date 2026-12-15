@@ -157,6 +157,7 @@ export function QuizRunner({
         <Badge variant="outline">{current.courseId}</Badge>
         <Badge variant="outline">Section {current.section}</Badge>
         {current.term ? <Badge variant="outline">{current.term}</Badge> : null}
+        {current.starterNote ? <Badge variant="outline">Starter practice</Badge> : null}
         {replay ? <Badge variant="warning">Replay of misses</Badge> : null}
         <span className="ml-auto text-sm text-muted-foreground tabular-nums">Question {index + 1} of {active.length}</span>
       </div>
@@ -202,6 +203,7 @@ export function QuizRunner({
               {correct ? <CheckCircle2 /> : <XCircle />} {correct ? 'Correct.' : `Not quite — the answer is ${'ABCD'[current.answerIndex ?? 0]}.`}
             </p>
             {current.explanation ? <p className="text-sm text-muted-foreground"><QuestionText text={current.explanation} /></p> : null}
+            {current.starterNote ? <p className="text-sm text-muted-foreground">Course note: {current.starterNote.title} · {current.starterNote.heading}</p> : null}
             {current.tags ? <p className="text-sm text-muted-foreground">{current.tags.bloomLevel} · {current.tags.gaTag} · {current.tags.competencyTag} · {current.tags.cloCode}{current.tags.isAiArtifactReview ? ' · AI artifact review' : ''}</p> : null}
             <p className="text-sm text-muted-foreground">Rate how well you knew it — this moves to the next question. Keyboard: press 1–4.</p>
             <div className="flex flex-wrap gap-2" role="group" aria-label="Self rating">

@@ -18,6 +18,7 @@ export interface QuizQuestion {
   options: [string, string, string, string];
   answerIndex: number;
   explanation?: string;
+  starterNote?: { title: string; heading: string; sourceRef: string };
   term?: SupplementTerm;
   tags?: QuizTags;
 }
