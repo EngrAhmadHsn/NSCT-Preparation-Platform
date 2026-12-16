@@ -21,7 +21,7 @@ export function UsageMeter() {
   const lifetime = useUsageTotals();
 
   return (
-    <div className="hidden grid gap-0.5 min-[420px]:grid" aria-label="Token usage">
+    <div className="grid gap-1.5" aria-label="Token usage">
       <Line
         label="This session"
         tokens={session.inputTokens + session.outputTokens}

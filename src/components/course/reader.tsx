@@ -29,7 +29,7 @@ export function Reader({ course }: { course: CourseIndex }) {
 
   const scrollToViewer = useCallback(() => {
     if (typeof window !== 'undefined' && window.innerWidth < 1024) {
-      viewerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      viewerRef.current?.scrollIntoView({ block: 'start' });
     }
   }, []);
 

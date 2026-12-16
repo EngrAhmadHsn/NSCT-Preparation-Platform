@@ -1,94 +1,51 @@
+import Image from 'next/image';
 import Link from 'next/link';
-import { BookOpen, FileWarning, ListChecks } from 'lucide-react';
-import { Badge } from '@/components/ui/badge';
+import { ArrowDown, ArrowRight, BookOpen, Layers3, ListChecks } from 'lucide-react';
+import { CourseLibrary } from '@/components/home/course-library';
+import { StudyDesk } from '@/components/home/study-desk';
 import { getFramework, getManifest } from '@/lib/content/server';
-import { Onboarding } from '@/components/home/onboarding';
 import { hasStarterPractice } from '@/lib/quiz/starter';
+import terrace from './study-terrace.webp';
 
 export const dynamic = 'force-static';
 
 export default function HomePage() {
   const manifest = getManifest();
   const framework = getFramework();
-  const sectionI = manifest.courses.filter((c) => c.section === 'I');
-  const sectionII = manifest.courses.filter((c) => c.section === 'II');
+  const programmes = framework.sectionII.programmes;
+  const courses = manifest.courses.map(({ courseId, nsctTitle, section, programme, vuCode, vuTitle, counts, hasHandout }) => ({
+    id: courseId, title: nsctTitle, section, programme, vuCode, vuTitle, hasHandout,
+    chapters: counts.chapters, notes: counts.notes, questions: counts.mcqsWithAnswer, starter: hasStarterPractice(courseId),
+  }));
 
   return (
-    <main id="main" tabIndex={-1} className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8 outline-none">
-      <div className="grid gap-3">
-        <h1 className="text-3xl font-semibold tracking-tight">NSCT 2027 Prep</h1>
-        <p className="max-w-3xl text-muted-foreground">
-          Study the 40-course syllabus with your own API key. Read chapters and notes, ask a tutor grounded in your sources,
-          practise past-paper questions offline, then sit timed mocks built to the real blueprint — 75% Computing Core, 25% your programme.
-        </p>
-        <div className="flex flex-wrap gap-2">
-          <Badge variant="secondary">Part A · 2h · 50–70 MCQs</Badge>
-          <Badge variant="secondary">Part B · 30 min · 300–600 words</Badge>
-          <Badge variant="outline">No account · key stays in your browser</Badge>
+    <main id="main" tabIndex={-1} className="home-page site-width outline-none">
+      <section className="atlas-cover" aria-labelledby="atlas-title">
+        <div className="cover-copy">
+          <h1 id="atlas-title">The NSCT<br /><em>study atlas.</em></h1>
+          <p>Read a chapter, practise past papers, or sit a timed mock for the 2027 National Skill Competency Test.</p>
+          <div className="cover-actions">
+            <a className="cover-primary" href="#course-library">Browse courses <ArrowDown aria-hidden="true" /></a>
+            <Link className="cover-secondary" href="/syllabus">Exam blueprint <ArrowRight aria-hidden="true" /></Link>
+          </div>
         </div>
+        <figure className="cover-art">
+          <Image src={terrace} alt="An open notebook on a sunlit terrace overlooking the Margalla foothills, painted in strokes of blue, violet and gold." preload sizes="(max-width: 47.99rem) 100vw, (max-width: 84rem) 52vw, 660px" />
+          <figcaption><span className="pigment-sample" aria-hidden="true"><i /><i /><i /></span> Margalla foothills</figcaption>
+        </figure>
+      </section>
+
+      <ul className="atlas-facts" aria-label="Inside the atlas">
+        <li><BookOpen aria-hidden="true" /><span><strong>{manifest.courseCount}</strong> courses</span></li>
+        <li><Layers3 aria-hidden="true" /><span><strong>{programmes.length}</strong> programmes</span></li>
+        <li><ListChecks aria-hidden="true" /><span><strong>{manifest.totals.mcqsWithAnswer.toLocaleString('en-US')}</strong> verified questions</span></li>
+      </ul>
+
+      <div className="atlas-index" id="course-library" tabIndex={-1}>
+        <CourseLibrary courses={courses} />
+        <StudyDesk starterId={courses.find(course => course.starter)?.id} />
       </div>
-
-      <Onboarding programmeCount={framework.sectionII.programmes.length} />
-
-      <section aria-labelledby="sec1-h">
-        <div className="mb-3 flex flex-wrap items-baseline gap-2">
-          <h2 id="sec1-h" className="text-xl font-semibold">Section I — Computing Core</h2>
-          <span className="text-sm text-muted-foreground">Common to every candidate · 75% of Part A · 10% each</span>
-        </div>
-        <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-          {sectionI.map((c) => (
-            <li key={c.courseId}>
-              <Link href={`/courses/${c.courseId}`} className="grid min-h-11 cursor-pointer gap-1 rounded-lg border border-border bg-card p-4 transition-colors hover:bg-accent active:bg-accent">
-                <span className="flex items-center gap-2 font-semibold">
-                  <BookOpen className="size-4" aria-hidden /> {c.courseId} · {c.nsctTitle}
-                </span>
-                <span className="text-sm text-muted-foreground">{c.vuCode} {c.vuTitle}</span>
-                <span className="text-xs text-muted-foreground tabular-nums">
-                  {c.counts.chapters} chapters · {c.counts.notes} notes · {c.counts.mcqsWithAnswer} verified questions
-                  {!c.hasHandout ? ' · no handout (notes only)' : ''}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="sec2-h">
-        <div className="mb-3 flex flex-wrap items-baseline gap-2">
-          <h2 id="sec2-h" className="text-xl font-semibold">Section II — your Domain Core</h2>
-          <span className="text-sm text-muted-foreground">25% of Part A · pick your programme on the Syllabus page</span>
-        </div>
-        <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-          {sectionII.map((c) => (
-            <li key={c.courseId}>
-              <Link href={`/courses/${c.courseId}`} className="grid min-h-11 cursor-pointer gap-1 rounded-lg border border-border bg-card p-4 transition-colors hover:bg-accent active:bg-accent">
-                <span className="font-semibold">{c.courseId} · {c.nsctTitle}</span>
-                <span className="text-sm text-muted-foreground">{c.programme}{c.vuCode ? ` · ${c.vuCode} ${c.vuTitle}` : ''}</span>
-                <span className="text-xs text-muted-foreground tabular-nums">
-                  {c.counts.chapters} chapters · {c.counts.notes} notes · {c.counts.mcqsWithAnswer} verified questions
-                  {hasStarterPractice(c.courseId) ? ' · starter practice available' : ''}
-                  {!c.hasHandout ? ' · no handout' : ''}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="grid gap-3 rounded-lg border border-border bg-card p-5 sm:grid-cols-3" aria-label="Exam at a glance">
-        <div>
-          <h3 className="flex items-center gap-2 font-semibold"><ListChecks className="size-4" /> Cognitive mix</h3>
-          <p className="mt-1 text-sm text-muted-foreground">Understand 25% · Apply 30% · Analyze 25% · Evaluate 20%</p>
-        </div>
-        <div>
-          <h3 className="font-semibold">Graduate attributes</h3>
-          <p className="mt-1 text-sm text-muted-foreground">GA2 40% · GA3 25% · GA4 17% · GA5 18%</p>
-        </div>
-        <div>
-          <h3 className="flex items-center gap-2 font-semibold"><FileWarning className="size-4" /> Languages</h3>
-          <p className="mt-1 text-sm text-muted-foreground">C · C++ · Java · Python · SQL — assumptions are stated on the Syllabus page.</p>
-        </div>
-      </section>
+      <footer className="atlas-footer"><span>NSCT Prep · 2027 edition</span><a className="text-link" href="#atlas-title">Back to the cover <ArrowDown className="rotate-180" aria-hidden="true" /></a></footer>
     </main>
   );
 }

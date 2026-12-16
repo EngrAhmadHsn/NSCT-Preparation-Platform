@@ -7,7 +7,9 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Label } from '@/components/ui/label';
 import { Switch } from '@/components/ui/switch';
-import { useSettings, updateSettings } from '@/lib/settings/store';
+import { hasByok, useSettings, updateSettings } from '@/lib/settings/store';
+import { ByokDialog } from './byok-dialog';
+import { UsageMeter } from './usage-meter';
 import type { ThemePreference } from '@/lib/settings/types';
 import { eraseAllData, exportBackup, importBackup } from '@/lib/db/backup';
 import { dbDownload } from './backup-download';
@@ -90,6 +92,17 @@ export function SettingsPanel({ programmes }: { programmes: Array<{ name: string
           </div>
         </div>
         <p className="text-sm text-muted-foreground">Theme and motion apply immediately and are remembered on this device. Your OS preference is respected when set to System.</p>
+      </section>
+
+      <section id="ai-tools" tabIndex={-1} className="study-panel grid gap-4" aria-labelledby="ai-tools-h">
+        <h2 id="ai-tools-h">Optional AI tools</h2>
+        <div className="grid items-start gap-5 sm:grid-cols-2">
+          <div className="grid justify-items-start gap-2">
+            <p className="text-sm text-muted-foreground">{hasByok(settings.byok) ? `Connected: ${settings.byok.label || 'Custom provider'} · ${settings.byok.model}` : 'No API key set. Reading, starter questions and past-paper drills work without one.'}</p>
+            <ByokDialog />
+          </div>
+          <div className="grid gap-2"><h3 className="font-semibold">Token usage</h3><UsageMeter /></div>
+        </div>
       </section>
 
       <section className="grid gap-3 rounded-lg border border-border bg-card p-5" aria-labelledby="data-h">

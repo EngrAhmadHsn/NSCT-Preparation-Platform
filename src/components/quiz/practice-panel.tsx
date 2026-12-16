@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
+import Link from 'next/link';
 import { Loader2, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Label } from '@/components/ui/label';
@@ -82,7 +83,7 @@ function PracticeAttempt({ courseId, courseName, section, hasStarter, hasBank, s
       <Button onClick={() => void start('ai')} disabled={!ready || unavailable} aria-describedby={!ready ? 'ai-needs-key' : undefined}>{pending === 'ai' ? <Loader2 className="animate-spin" /> : <Sparkles />} Generate AI questions</Button>
       {hasBank ? <Button variant="outline" disabled={unavailable} onClick={() => void start('practice')}>{pending === 'practice' ? <Loader2 className="animate-spin" /> : null} Course-wide past-paper drill</Button> : null}
     </div>
-    {!ready ? <p id="ai-needs-key" className="text-sm text-muted-foreground">Add an API key and model in Settings for AI generation.</p> : null}
+    {!ready ? <p id="ai-needs-key" className="text-sm text-muted-foreground"><Link href="/settings#ai-tools" className="text-primary underline">Connect an API key in Settings</Link> to generate AI questions.</p> : null}
     {hasBank ? <p className="text-sm text-muted-foreground">Past-paper drills need no key and use up to ten unseen questions from the whole course, not the selected chapter.</p> : <p className="text-sm text-muted-foreground">There are no verified past-paper questions for this course yet.</p>}
     {pending ? <p role="status">Preparing a fresh set…</p> : null}
     {error ? <p role="alert" className="text-sm text-destructive">{error}</p> : null}

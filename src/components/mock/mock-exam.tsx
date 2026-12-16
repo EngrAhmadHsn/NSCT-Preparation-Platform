@@ -103,19 +103,21 @@ function MockSetup({ programme, hasKey, onOpen }: {
         <Input id="mock-total" type="number" inputMode="numeric" min={partA.min} max={partA.max} step={1} value={totalInput} disabled={pending !== null}
           onChange={(e) => setTotalInput(e.target.value)} onBlur={() => setTotalInput(String(total))} className="w-28 tabular-nums" />
       </div>
-      <div className="grid gap-2">
-        <p id="mock-ai-help" className="text-sm text-muted-foreground">
-          Generate a practice paper to the official blueprint. Each course sends its passages and previously served stems to your AI endpoint; it may need more than one request. {!hasKey && <Link href="/settings" className="text-primary underline">Add an API key in Settings.</Link>}
-        </p>
-        <Button className="justify-self-start" aria-describedby="mock-ai-help" onClick={() => void start('ai')} disabled={!programme || !hasKey || pending !== null}>
-          {pending === 'ai' ? <Loader2 className="animate-spin" aria-hidden /> : null} Generate blueprint mock
-        </Button>
-      </div>
-      <div className="grid gap-2">
-        <p id="mock-bank-help" className="text-sm text-muted-foreground">Practise with unseen past-paper questions, without AI. The bank is untagged and some courses have no items, so this drill may be shorter and is not blueprint-scored.</p>
-        <Button variant="outline" className="justify-self-start" aria-describedby="mock-bank-help" onClick={() => void start('bank')} disabled={!programme || pending !== null}>
-          {pending === 'bank' ? <Loader2 className="animate-spin" aria-hidden /> : null} Start past-paper drill
-        </Button>
+      <div className="practice-paths">
+        <div>
+          <h3>Past-paper practice</h3>
+          <p id="mock-bank-help">Answer unseen questions from the verified bank without a key. Some courses have fewer questions, so the drill may be shorter and is not scored against the blueprint.</p>
+          <Button className="justify-self-start" aria-describedby="mock-bank-help" onClick={() => void start('bank')} disabled={!programme || pending !== null}>
+            {pending === 'bank' ? <Loader2 className="animate-spin" aria-hidden /> : null} Start past-paper drill
+          </Button>
+        </div>
+        <div>
+          <h3>Blueprint mock</h3>
+          <p id="mock-ai-help">Generate a paper with the official course and skill weights. Passages and previously served questions go to your AI provider, sometimes in multiple requests. {!hasKey && <Link href="/settings#ai-tools" className="text-primary underline">Add a key in Settings.</Link>}</p>
+          <Button variant="outline" className="justify-self-start" aria-describedby="mock-ai-help" onClick={() => void start('ai')} disabled={!programme || !hasKey || pending !== null}>
+            {pending === 'ai' ? <Loader2 className="animate-spin" aria-hidden /> : null} Generate blueprint mock
+          </Button>
+        </div>
       </div>
       {pending ? (
         <div className="flex flex-wrap items-center gap-2">

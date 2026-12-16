@@ -1,13 +1,9 @@
 'use client';
 
+import { useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { KeyRound } from 'lucide-react';
-import { ByokDialog } from '@/components/settings/byok-dialog';
-import { UsageMeter } from '@/components/settings/usage-meter';
-import { Badge } from '@/components/ui/badge';
-import { hasByok, useSettings } from '@/lib/settings/store';
-import { cn } from '@/lib/utils';
+import { BookOpen, Menu, SlidersHorizontal, X } from 'lucide-react';
 
 const NAV = [
   { href: '/', label: 'Courses' },
@@ -19,51 +15,30 @@ const NAV = [
 ] as const;
 
 export function AppHeader() {
-  const settings = useSettings();
   const pathname = usePathname();
-  const ready = hasByok(settings.byok);
+  const [open, setOpen] = useState(false);
+  const menu = useRef<HTMLButtonElement>(null);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-card/95 backdrop-blur">
-      <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-x-3 gap-y-1 px-4 py-2">
-        <Link href="/" className="flex min-h-11 items-center gap-2 font-semibold" aria-label="NSCT Prep 2027 home">
-          <span className="rounded-md bg-primary px-2 py-1 text-xs text-primary-foreground">NSCT</span>
-          Prep 2027
+    <header className="atlas-header" onKeyDown={event => {
+      if (open && event.key === 'Escape') { setOpen(false); menu.current?.focus(); }
+    }} onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false); }}>
+      <div className="site-width header-inner">
+        <Link href="/" className="atlas-brand" aria-label="NSCT Prep 2027 home" onClick={() => setOpen(false)}>
+          <span className="brand-mark"><BookOpen aria-hidden="true" /></span>
+          <span>NSCT Prep</span><span className="brand-edition">2027</span>
         </Link>
-
-        <nav aria-label="Primary" className="order-3 -mb-1 flex w-full gap-1 overflow-x-auto pb-1 lg:order-none lg:mb-0 lg:w-auto lg:overflow-visible lg:pb-0">
-          {NAV.map((item) => {
-            const active = item.href === '/' ? pathname === '/' || pathname.startsWith('/courses') : pathname.startsWith(item.href);
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                aria-current={active ? 'page' : undefined}
-                className={cn(
-                  'inline-flex min-h-11 shrink-0 items-center whitespace-nowrap rounded-md px-3 text-sm font-medium hover:bg-accent',
-                  active && 'bg-accent font-semibold text-foreground underline underline-offset-4',
-                )}
-              >
-                {item.label}
-              </Link>
-            );
+        <button ref={menu} type="button" className="menu-trigger" aria-label="Menu" aria-expanded={open} aria-controls="primary-nav" onClick={() => setOpen(!open)}>
+          {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />} <span>Menu</span>
+        </button>
+        <nav id="primary-nav" aria-label="Primary" className="atlas-nav" data-open={open}>
+          {NAV.map(item => {
+            const active = item.href === '/' ? pathname === '/' || pathname.startsWith('/courses/') : pathname.replace(/\/$/, '') === item.href;
+            return <Link key={item.href} href={item.href} aria-current={active ? 'page' : undefined} className={item.href === '/settings' ? 'nav-settings' : undefined} onClick={() => setOpen(false)}>
+              {item.href === '/settings' && <SlidersHorizontal aria-hidden="true" />}{item.label}
+            </Link>;
           })}
         </nav>
-
-        <div className="flex flex-wrap items-center gap-3">
-          <UsageMeter />
-          {ready ? (
-            <Badge variant="secondary">
-              {settings.byok.label || 'Custom'} · {settings.byok.model}
-            </Badge>
-          ) : (
-            <Badge variant="warning">
-              <KeyRound className="size-3" />
-              No API key yet
-            </Badge>
-          )}
-          <ByokDialog />
-        </div>
       </div>
     </header>
   );

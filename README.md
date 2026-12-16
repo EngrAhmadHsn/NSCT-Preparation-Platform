@@ -21,9 +21,11 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 
-Then add your own API key (header, “Add API key”) and pick your Section II
-programme on the Syllabus page. Static quizzes and reading work with no key
-at all.
+Browse the course library by title, code, or programme. Reading, starter
+questions, and past-paper practice work without a key. Pick your Section II
+programme on the Syllabus page before starting a mock. For AI tutoring,
+generated questions, or Part B feedback, open **Settings & data → Optional AI
+tools → API key & model**.
 
 ### Commands
 

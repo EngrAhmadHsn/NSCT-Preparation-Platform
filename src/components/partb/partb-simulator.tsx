@@ -1,6 +1,7 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
+import Link from 'next/link';
 import { Loader2, Scale, Timer } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -20,6 +21,23 @@ function clock(seconds: number): string {
   return `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
 }
 
+const DRAFT_KEY = 'nsct-prep:partb-draft';
+let savedDraft = '';
+
+function subscribeDraft(notify: () => void) {
+  function refresh() {
+    try { savedDraft = window.localStorage.getItem(DRAFT_KEY) ?? ''; }
+    catch { savedDraft = ''; }
+    notify();
+  }
+  function onStorage(event: StorageEvent) {
+    if (event.key === DRAFT_KEY || event.key === null) refresh();
+  }
+  refresh();
+  window.addEventListener('storage', onStorage);
+  return () => window.removeEventListener('storage', onStorage);
+}
+
 export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplate }: {
   framework: Framework;
   scenario: string;
@@ -28,24 +46,18 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
   judgeTemplate: string;
 }) {
   const ready = useByokReady();
-  const DRAFT_KEY = 'nsct-prep:partb-draft';
-  const [draft, setDraft] = useState(() => {
-    if (typeof window === 'undefined') return '';
-    try { return window.localStorage.getItem(DRAFT_KEY) ?? ''; } catch { return ''; }
-  });
-  const [draftRestored, setDraftRestored] = useState(false);
-  const draftRef = useRef(draft);
+  const restored = useSyncExternalStore(subscribeDraft, () => savedDraft, () => '');
+  const [change, setChange] = useState<string | null>(null);
+  const draft = change ?? restored;
+  const draftRestored = change === null && Boolean(restored);
 
-  useEffect(() => {
-    draftRef.current = draft;
+  function editDraft(text: string) {
+    setChange(text);
     try {
-      if (draft) window.localStorage.setItem(DRAFT_KEY, draft);
-    } catch { /* private mode: draft stays in memory only */ }
-  }, [draft]);
-
-  useEffect(() => {
-    if (draftRef.current) setDraftRestored(true);
-  }, []);
+      if (text) window.localStorage.setItem(DRAFT_KEY, text);
+      else window.localStorage.removeItem(DRAFT_KEY);
+    } catch { /* Keep the editable draft in memory. */ }
+  }
   const [started, setStarted] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState(30 * 60);
   const [judging, setJudging] = useState(false);
@@ -54,16 +66,16 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
   const words = wordCount(draft);
   const inRange = words >= framework.partB.wordRange[0] && words <= framework.partB.wordRange[1];
 
+  const hasDraft = Boolean(draft.trim());
   useEffect(() => {
+    if (!hasDraft) return;
     function onBeforeUnload(e: BeforeUnloadEvent): void {
-      if (draftRef.current.trim()) {
-        e.preventDefault();
-        e.returnValue = '';
-      }
+      e.preventDefault();
+      e.returnValue = '';
     }
     window.addEventListener('beforeunload', onBeforeUnload);
     return () => window.removeEventListener('beforeunload', onBeforeUnload);
-  }, []);
+  }, [hasDraft]);
 
   useEffect(() => {
     if (!started || result) return;
@@ -131,7 +143,7 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
           id="partb-draft"
           rows={12}
           value={draft}
-          onChange={(e) => setDraft(e.target.value)}
+          onChange={(e) => editDraft(e.target.value)}
           placeholder="I am a … graduate. You are my technical partner…"
           aria-describedby="partb-help"
         />
@@ -141,7 +153,7 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
         {draftRestored ? (
           <p role="status" className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
             Draft restored from this device — it autosaves as you type.
-            <Button size="sm" variant="ghost" onClick={() => { setDraft(''); setDraftRestored(false); try { window.localStorage.removeItem(DRAFT_KEY); } catch { /* ignore */ } }}>Clear draft</Button>
+            <Button size="sm" variant="ghost" onClick={() => editDraft('')}>Clear draft</Button>
           </p>
         ) : (
           <p className="text-sm text-muted-foreground">Your draft autosaves to this device as you type, so navigating away will not lose it.</p>
@@ -150,7 +162,7 @@ export function PartBSimulator({ framework, scenario, task, rubric, judgeTemplat
           <Button onClick={() => void judge()} disabled={!ready || judging || words < 30}>
             {judging ? <Loader2 className="animate-spin" /> : <Scale />} Judge my prompt with my key
           </Button>
-          {!ready ? <span className="text-sm text-muted-foreground">Add an API key in the header to run the judge.</span> : null}
+          {!ready ? <span className="text-sm text-muted-foreground"><Link href="/settings#ai-tools" className="text-primary underline">Connect an API key in Settings</Link> to get rubric feedback.</span> : null}
           {!inRange ? <span className="text-sm text-warning">Exam range is 300–600 words; you have {words}.</span> : null}
         </div>
         {error ? <p role="alert" className="text-sm text-destructive">{error}</p> : null}

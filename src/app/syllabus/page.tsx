@@ -11,24 +11,23 @@ export default function SyllabusPage() {
   const byId = new Map(manifest.courses.map((c) => [c.courseId, c]));
 
   return (
-    <main id="main" tabIndex={-1} className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8 outline-none">
-      <div className="grid gap-2">
-        <h1 className="text-3xl font-semibold tracking-tight">Exam blueprint</h1>
-        <p className="max-w-3xl text-muted-foreground">
-          One sitting, {framework.exam.totalMinutes} minutes. Part A is two hours of MCQs; Part B is a 30-minute prompt-writing task.
-          Source: {framework.source}.
-        </p>
-      </div>
+    <main id="main" tabIndex={-1} className="study-page">
+      <header className="study-intro">
+        <h1>Exam blueprint</h1>
+        <p>Plan one {framework.exam.totalMinutes}-minute sitting: a multiple-choice paper followed by a prompt-writing task.</p>
+        <p className="study-meta">Source: {framework.source}</p>
+      </header>
 
-      <section className="grid gap-3 rounded-lg border border-border bg-card p-5 sm:grid-cols-2" aria-label="Exam structure">
+      <section className="exam-spread" aria-label="Exam structure">
         {framework.exam.parts.map((part) => (
           <article key={part.id}>
-            <h2 className="font-semibold">Part {part.id} — {part.title} ({part.minutes} min)</h2>
-            <p className="mt-1 text-sm text-muted-foreground">
-              {part.scoring ?? ''} {part.mode ?? ''}
-              {part.questionCount ? ` ${part.questionCount.min}–${part.questionCount.max} questions, 4 options each.` : ''}
-              {part.wordRange ? ` ${part.wordRange[0]}–${part.wordRange[1]} words, ${part.marks} marks.` : ''}
+            <div className="exam-spread-meta"><span>Part {part.id}</span><span>{part.minutes} minutes</span></div>
+            <h2>{part.title}</h2>
+            <p>{part.questionCount ? `${part.questionCount.min}–${part.questionCount.max} questions, 4 options each.` : ''}
+              {part.wordRange ? `${part.wordRange[0]}–${part.wordRange[1]} words, ${part.marks} marks.` : ''}
+              {' '}{part.scoring ?? ''}{part.scoring ? ' · ' : ''}{part.mode}
             </p>
+            <Link href={part.id === 'A' ? '/mock' : '/part-b'} className="text-link">{part.id === 'A' ? 'Open mock exam' : 'Open writing studio'}</Link>
           </article>
         ))}
         <p className="text-sm text-muted-foreground sm:col-span-2">

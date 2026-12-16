@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: '%s · NSCT 2027 Prep',
   },
   description:
-    'Bring-your-own-key study app for the National Skill Competency Test (NSCT) 2027. Your API key and your progress never leave your browser.',
+    'Study for the 2027 National Skill Competency Test with course notes, verified practice questions and timed mocks. No account required. AI tools are optional.',
   openGraph: {
     title: 'NSCT 2027 Prep',
     description:
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#fafaf9' },
-    { media: '(prefers-color-scheme: dark)', color: '#0c0a09' },
+    { media: '(prefers-color-scheme: light)', color: '#f9faf6' },
+    { media: '(prefers-color-scheme: dark)', color: '#17252b' },
   ],
 };
 

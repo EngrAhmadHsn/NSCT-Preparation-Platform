@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useState } from 'react';
 import { BookMarked, Loader2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -55,14 +56,11 @@ export function ReviewPanel({ courseId }: { courseId: string | null }) {
   }
 
   return (
-    <div className="grid gap-3 rounded-lg border border-border bg-card p-5">
-      <h3 className="flex items-center gap-2 font-semibold"><BookMarked className="size-4" /> Due today: {due.length}</h3>
-      <p className="text-sm text-muted-foreground">
-        Missed and self-rated questions return here at spaced intervals. There is no streak to lose — just today’s count.
-      </p>
+    <div className="study-panel review-sheet grid gap-3">
+      <h2 className="flex items-center gap-2"><BookMarked className="size-5" aria-hidden="true" /> Due today: {due.length}</h2>
       {error ? <p role="alert" className="text-sm text-destructive">{error}</p> : null}
       {due.length === 0 ? (
-        <p className="text-sm text-muted-foreground">Nothing due. Practice a quiz and missed items will land here.</p>
+        <div><p className="text-muted-foreground">Nothing due today. Practise a quiz to add questions to this deck.</p><Link className="text-link" href="/#course-library">Browse the course library</Link></div>
       ) : (
         <ul className="grid gap-1.5">
           {due.slice(0, 8).map((card) => (

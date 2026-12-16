@@ -36,27 +36,29 @@ export default async function CoursePage({ params }: { params: Promise<{ courseI
   }
 
   return (
-    <main id="main" tabIndex={-1} className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8 outline-none">
-      <div className="grid gap-2">
-        <p className="text-sm text-muted-foreground">
-          <Link href="/" className="text-primary underline-offset-4 hover:underline">All courses</Link> · Section {course.section} · {course.programme}
-        </p>
-        <h1 className="text-3xl font-semibold tracking-tight">{course.courseId} — {course.nsctTitle}</h1>
-        <p className="text-muted-foreground">
-          VU {course.vuCode} {course.vuTitle} · Appendix {course.appendix} · {course.creditHours} credit hours
+    <main id="main" tabIndex={-1} className="study-page">
+      <header className="study-intro course-intro">
+        <nav aria-label="Breadcrumbs" className="course-crumb"><ol>
+          <li><Link href="/#course-library">All courses</Link></li>
+          <li><Link href={`/courses/${course.courseId}`} aria-current="page">{course.courseId}</Link></li>
+        </ol></nav>
+        <h1>{course.nsctTitle}</h1>
+        <p>Section {course.section} · {course.programme} · Appendix {course.appendix} · {course.creditHours} credit hours
+          {course.vuCode ? ` · ${course.vuCode} ${course.vuTitle}` : ''}
           {course.prerequisites && course.prerequisites !== 'None' ? ` · Prerequisites: ${course.prerequisites}` : ''}
         </p>
-        <div className="flex flex-wrap gap-2">
-          <Badge variant="secondary">{course.counts.chapters} chapters</Badge>
-          <Badge variant="secondary">{course.counts.notes} notes</Badge>
-          <Badge variant="secondary">{course.counts.mcqsWithAnswer} verified questions</Badge>
-          {hasStarterPractice(courseId) ? <a className="text-sm text-primary underline" href="#course-practice">Starter practice · no key needed</a> : null}
-          <Badge variant="outline">{course.counts.chunks.toLocaleString()} searchable passages</Badge>
-          {course.handout ? <Badge variant="outline">Handout: {course.handout.pages} pages</Badge> : <Badge variant="warning">No handout — notes + supplements</Badge>}
+        <div className="study-meta">
+          <span>{course.counts.chapters} chapters</span><span>{course.counts.notes} notes</span>
+          <span>{course.counts.mcqsWithAnswer} verified questions</span><span>{course.counts.chunks.toLocaleString('en-US')} searchable passages</span>
+          {course.handout ? <span>Handout: {course.handout.pages} pages</span> : <Badge variant="warning">No handout — notes + supplements</Badge>}
         </div>
-      </div>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-1">
+          <a className="cover-primary" href="#course-read">Open study materials</a>
+          <a className="text-link" href="#course-practice">{hasStarterPractice(courseId) ? 'Starter practice · no key needed' : 'Go to practice'}</a>
+        </div>
+      </header>
 
-      <nav aria-label="On this course page" className="sticky top-[57px] z-30 -mx-4 overflow-x-auto border-y border-border bg-background/95 px-4 py-1 backdrop-blur lg:top-[53px]">
+      <nav aria-label="On this course page" className="course-nav">
         <ul className="flex gap-1">
           {[
             { href: '#course-outcomes', label: 'Outcomes' },
@@ -94,7 +96,7 @@ export default async function CoursePage({ params }: { params: Promise<{ courseI
         <div id="course-tutor" className="scroll-mt-32">
           <TutorPanel course={course} scopeLabel={`${course.courseId} ${course.nsctTitle}`} />
         </div>
-        <div id="course-practice" className="scroll-mt-32">
+        <div id="course-practice" tabIndex={-1} className="scroll-mt-32">
           <PracticePanel courseId={courseId} courseName={course.nsctTitle} section={course.section} hasStarter={hasStarterPractice(courseId)} hasBank={course.counts.mcqsWithAnswer > 0} chapters={course.chapters.map(({ n, file }) => ({ n, file }))} />
         </div>
       </CourseSelectionProvider>
@@ -103,9 +105,9 @@ export default async function CoursePage({ params }: { params: Promise<{ courseI
         <section id="course-supplements" aria-labelledby="supp-h" className="grid scroll-mt-32 gap-2">
           <h2 id="supp-h" className="font-semibold">Supplements ({course.supplements.length}) — past papers, quizzes, short notes</h2>
           <p className="text-sm text-muted-foreground">Original files in the course repository. PDFs open here via the reader above; Word files download.</p>
-          <ul className="grid gap-1.5 sm:grid-cols-2">
+          <ul className="grid min-w-0 grid-cols-1 gap-1.5 sm:grid-cols-2">
             {course.supplements.slice(0, 40).map((s) => (
-              <li key={s.file}>
+              <li key={s.file} className="min-w-0">
                 <a href={s.url} target="_blank" rel="noreferrer" aria-label={`${s.file.split('/').pop()} (opens in a new tab)`} className="flex min-h-11 items-center gap-2 rounded-md border border-border bg-card px-3 py-2 text-sm hover:bg-accent">
                   <ExternalLink className="size-3.5 shrink-0" aria-hidden />
                   <span className="min-w-0 flex-1 truncate">{s.file.split('/').pop()}</span>

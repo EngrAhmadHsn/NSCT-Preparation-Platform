@@ -25,7 +25,7 @@ export interface ByokSettings {
   baseUrl: string;
   apiKey: string;
   model: string;
-  /** Optional free-form label shown in the header (e.g. "OpenAI", "Groq"). */
+  /** Optional display name for this connection. */
   label: string;
 }
 
