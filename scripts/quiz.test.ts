@@ -25,7 +25,8 @@ for (const kind of ['chapter', 'mock'] as const) {
     let retries = 0;
     const second = await generateQuestions(plan(), scope, crypto.randomUUID(), previous, { chunks: courseChunks, request: async ({ prompt }) => {
       const p = JSON.parse(prompt);
-      assert.ok(p.avoidStems.length && p.coveredScenarios.length);
+      assert.ok(!('avoidStems' in p) && !('coveredScenarios' in p));
+      assert.ok(previous.every(q => !prompt.includes(q.stem)), 'previous questions must stay on-device even on retries');
       if (scope) assert.ok(p.passages.every((v: { sourceRef: string }) => v.sourceRef === scope));
       const output = fixtureResponse(prompt);
       if (p.attempt === 1) output.questions[0].questionStem = previous.find(q => q.courseId === p.slots[0].id.split('-')[1])!.stem;
