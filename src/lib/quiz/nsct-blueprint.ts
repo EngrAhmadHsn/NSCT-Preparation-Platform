@@ -7,6 +7,11 @@ export const partA = {
   sectionIShare: rules.sectionI.weightOfPartA, sectionIIShare: rules.sectionII.weightOfPartA,
   coreCount: rules.sectionI.courseCount, domainCount: rules.sectionII.courseCount,
 };
+
+export const mockModes = {
+  mini_20: { count: 20, minutes: 20, coreCount: 15, domainCount: 5 },
+  full: { count: partA.defaultCount, minutes: partA.minutes, coreCount: Math.round(partA.defaultCount * partA.sectionIShare), domainCount: partA.defaultCount - Math.round(partA.defaultCount * partA.sectionIShare) },
+} as const;
 export const bloomLevels = rules.cognitiveLevels.map(row => row.level);
 export const gaTags = rules.graduateAttributes.map(row => row.id);
 export const competencies = rules.competencies;

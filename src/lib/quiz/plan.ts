@@ -1,12 +1,19 @@
 import { shuffle } from '../content/client.ts';
-import { bloomLevels, matrix, partA } from './nsct-blueprint.ts';
+import { bloomLevels, matrix, mockModes, partA } from './nsct-blueprint.ts';
 import { courseCatalogue, programmeCourses, type BlueprintCourse } from './appendix.ts';
+import type { MockComposition, MockMode, QuizQuestion } from './types';
+import { SeenStems } from './novelty.ts';
 
 export interface Slot {
   course: BlueprintCourse;
   bloomLevel: string;
   gaTag: string;
   isAiArtifactReview: boolean;
+}
+
+export interface MockPlan {
+  slots: Slot[];
+  composition: MockComposition;
 }
 
 // Largest remainders conserve the integer total; random ties do not always favour the first course.
@@ -70,6 +77,77 @@ export function mockPlan(programme: string, total: number): Slot[] {
   const { core, domain } = programmeCourses(programme);
   const n = Math.round(total * partA.sectionIShare);
   return tagSlots([...distribute(core, n), ...distribute(domain, total - n)], bloomLevels);
+}
+
+function targetSlots(programme: string, mode: MockMode): Slot[] {
+  const { core, domain } = programmeCourses(programme);
+  const config = mockModes[mode];
+  return tagSlots([...distribute(core, config.coreCount), ...distribute(domain, config.domainCount)], bloomLevels);
+}
+
+export function modeMockPlan(programme: string, mode: MockMode): MockPlan {
+  const slots = targetSlots(programme, mode);
+  const config = mockModes[mode];
+  return {
+    slots,
+    composition: {
+      targetCoreQuestions: config.coreCount,
+      targetDomainQuestions: config.domainCount,
+      coreQuestions: config.coreCount,
+      domainQuestions: config.domainCount,
+      fallbackQuestions: 0,
+      fallbackReason: null,
+    },
+  };
+}
+
+export function drawBankPaper(programme: string, mode: MockMode, pools: ReadonlyMap<string, QuizQuestion[]>, prior: (string | Pick<QuizQuestion, 'id' | 'stem'>)[], total = mockModes[mode].count) {
+  const { core, domain } = programmeCourses(programme);
+  if (mode === 'mini_20' ? total !== mockModes.mini_20.count : !Number.isInteger(total) || total < partA.min || total > partA.max) {
+    throw new Error('Invalid paper length.');
+  }
+  const targetCoreQuestions = mode === 'mini_20' ? mockModes.mini_20.coreCount : Math.round(total * partA.sectionIShare);
+  const targetDomainQuestions = total - targetCoreQuestions;
+  const seen = new SeenStems(prior.map(row => typeof row === 'string' ? row : row.stem));
+  const ids = new Set(prior.flatMap(row => typeof row === 'string' ? [] : [row.id]));
+
+  function draw(courses: BlueprintCourse[], count: number) {
+    const queues = shuffle(courses).map(course => ({ course, pool: shuffle(pools.get(course.courseId) ?? []) }));
+    const picked: QuizQuestion[] = [];
+    // Give each course one turn per round until its unseen pool runs out.
+    while (queues.length && picked.length < count) {
+      const queue = queues.shift()!;
+      const { course, pool } = queue;
+      while (pool.length) {
+        const q = pool.pop()!;
+        if (q.courseId !== course.courseId || q.section !== course.section || ids.has(q.id) || seen.has(q.stem)) continue;
+        seen.add(q.stem);
+        ids.add(q.id);
+        picked.push(q);
+        break;
+      }
+      if (pool.length) queues.push(queue);
+    }
+    return picked;
+  }
+
+  const domainItems = draw(domain, targetDomainQuestions);
+  const coreItems = draw(core, total - domainItems.length);
+  if (coreItems.length + domainItems.length !== total) {
+    throw new Error(`Not enough distinct unseen verified questions for this ${total}-question paper. Try course practice or AI generation. No questions were reserved.`);
+  }
+  const fallbackIds = coreItems.slice(targetCoreQuestions).map(q => q.id);
+  return {
+    questions: [...shuffle(coreItems), ...shuffle(domainItems)],
+    composition: {
+      targetCoreQuestions, targetDomainQuestions,
+      coreQuestions: coreItems.length, domainQuestions: domainItems.length,
+      fallbackQuestions: fallbackIds.length, fallbackIds,
+      fallbackReason: fallbackIds.length
+        ? `Computing Core replaced ${fallbackIds.length} Domain Core question${fallbackIds.length === 1 ? '' : 's'} because the programme had too few unseen bank questions.`
+        : null,
+    },
+  };
 }
 
 export function chapterPlan(courseId: string, level: string): Slot[] {

@@ -90,6 +90,7 @@ export interface Chunk {
 
 export interface Mcq {
   id: string;
+  tags?: import('../quiz/types').QuizTags;
   stem: string;
   options: [string, string, string, string];
   answerIndex: number | null;
