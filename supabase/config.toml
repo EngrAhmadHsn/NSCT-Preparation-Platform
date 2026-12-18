@@ -1,0 +1,12 @@
+project_id = "nsct-prep"
+
+[auth]
+site_url = "https://engrahmadhsn.github.io/NSCT-Preparation-Platform/"
+additional_redirect_urls = ["http://localhost:3000/", "https://engrahmadhsn.github.io/NSCT-Preparation-Platform/"]
+
+# Supply OAuth credentials in the Git-ignored supabase/.env file.
+[auth.external.google]
+enabled = true
+client_id = "env(SUPABASE_AUTH_EXTERNAL_GOOGLE_CLIENT_ID)"
+secret = "env(SUPABASE_AUTH_EXTERNAL_GOOGLE_CLIENT_SECRET)"
+skip_nonce_check = false
