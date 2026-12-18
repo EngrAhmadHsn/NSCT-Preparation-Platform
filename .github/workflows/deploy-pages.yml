@@ -29,10 +29,22 @@ jobs:
       - name: Build static export
         env:
           GITHUB_PAGES: "1"
-          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
-          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL || vars.NEXT_PUBLIC_SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY || vars.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
           NEXT_PUBLIC_CF_BEACON_TOKEN: ${{ secrets.NEXT_PUBLIC_CF_BEACON_TOKEN }}
-        run: npm run build
+        run: |
+          if [[ "${GITHUB_REPOSITORY,,}" == "engrahmadhsn/nsct-preparation-platform" ]]; then
+            # These two values are public in the browser. Never use a server key here.
+            if [[ -z "$NEXT_PUBLIC_SUPABASE_URL" && -z "$NEXT_PUBLIC_SUPABASE_ANON_KEY" ]]; then
+              export NEXT_PUBLIC_SUPABASE_URL="https://cdcgihiewbborprizgxf.supabase.co"
+              export NEXT_PUBLIC_SUPABASE_ANON_KEY="sb_publishable_jwUH16L_zvau_qv6FUQyfQ_BuqHTfN-"
+            fi
+            if [[ -z "$NEXT_PUBLIC_SUPABASE_URL" || -z "$NEXT_PUBLIC_SUPABASE_ANON_KEY" ]]; then
+              printf '%s\n' "::error::Set both Supabase browser values or leave both unset." >&2
+              exit 1
+            fi
+          fi
+          npm run build
       - uses: actions/configure-pages@v5
         with:
           # Creates the Pages site (workflow source) if it does not exist yet,

@@ -128,11 +128,14 @@ npx supabase config diff --remote
 Confirm the linked project and review the diff locally before running
 `npx supabase config push --yes`. Do not share the credential file or raw diff.
 
-No callback route or server is needed. Copy `.env.example` to `.env.local`
-for development and set the same names as GitHub Actions repository secrets
-for Pages. `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` must
-both be present. Use only the public anon/publishable key, never a service-role
-or secret key. `NEXT_PUBLIC_CF_BEACON_TOKEN` independently enables Cloudflare
+No callback route or server is needed. For local development, copy
+`.env.example` to `.env.local` if the file does not exist, then set both
+`NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
+The original repository’s Pages workflow defaults to the NSCT public URL and
+browser publishable key. Override both together using GitHub Actions variables
+or secrets of the same names. Forks do not inherit these defaults. Never use
+a Supabase service-role key, a secret key, or a Google client secret here.
+`NEXT_PUBLIC_CF_BEACON_TOKEN` independently enables Cloudflare
 Web Analytics. These values are public in the built site; rebuild after changes.
 
 ## Privacy model
