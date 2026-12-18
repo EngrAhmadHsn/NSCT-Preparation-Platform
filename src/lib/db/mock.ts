@@ -1,11 +1,10 @@
 import { db } from './database';
-import { changeMockDraft, createMockDraft, missedQuestions, scoreMock, type MockChange, type MockRun } from '../quiz/mock-draft';
+import { reserveQuestions } from '../quiz/history';
+import { changeMockDraft, createMockDraft, missedQuestions, mockSubmission, scoreMock, type MockChange, type MockRun } from '../quiz/mock-draft';
 
-export async function startMock(run: MockRun) {
-  await db.transaction('rw', db.mockDrafts, async () => {
-    if (await db.mockDrafts.get('part-a')) throw new Error('A Part A sitting is already open on this device. Return to it before starting another.');
-    await db.mockDrafts.add(createMockDraft(run));
-  });
+export async function startMock(run: MockRun, displayedAccountId: string | null = null, signal?: AbortSignal) {
+  const draft = createMockDraft(run, displayedAccountId);
+  await reserveQuestions(draft.session, null, signal, draft);
 }
 
 export async function saveMockChange(nonce: string, change: MockChange) {
@@ -18,12 +17,16 @@ export async function saveMockChange(nonce: string, change: MockChange) {
 }
 
 export async function finishMock(nonce: string) {
-  await db.transaction('rw', db.mockDrafts, db.quizAttempts, async () => {
+  return db.transaction('rw', db.mockDrafts, db.quizAttempts, db.mockSubmissions, async () => {
     const draft = await db.mockDrafts.get('part-a');
     if (draft?.session.sessionNonce !== nonce || draft.finishedAt) return;
     const finishedAt = new Date(Math.min(Date.now(), draft.deadline)).toISOString();
-    await db.quizAttempts.add(scoreMock(draft, finishedAt));
+    const score = scoreMock(draft, finishedAt);
+    const submission = mockSubmission(draft, score);
+    await db.quizAttempts.add(score);
+    if (submission) await db.mockSubmissions.add(submission);
     await db.mockDrafts.update('part-a', { finishedAt });
+    return { source: draft.source, queued: Boolean(submission) };
   });
 }
 

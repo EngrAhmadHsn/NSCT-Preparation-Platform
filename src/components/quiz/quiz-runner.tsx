@@ -9,19 +9,25 @@ import { QuizScoreProfile } from './score-profile';
 import { QuestionText } from './question-text';
 import { scoreProfile } from '@/lib/quiz/score';
 import { standardAssumptions } from '@/lib/quiz/nsct-blueprint';
-import type { QuizQuestion } from '@/lib/quiz/types';
-import type { QuizItemResult, QuizMode } from '@/lib/db/database';
+import { questionDimensions, type QuizQuestion } from '@/lib/quiz/types';
+import type { QuizItemResult, LearningMode, QuizSource } from '@/lib/db/database';
 import { recordQuizAttempt, saveReviewCard } from '@/lib/db/mutations';
+import { ReportQuestion } from '@/components/FeedbackDrawer';
 import { applyRating, formatInterval, type Rating } from '@/lib/quiz/schedule';
 import { db } from '@/lib/db/database';
 import { cn } from '@/lib/utils';
 
 export function QuizRunner({
-  questions, courseId, mode, startedAt, onFinish,
+  questions, courseId, mode, startedAt, onFinish, clientAttemptId, source, ownerId, programme, isAdaptive,
 }: {
   questions: QuizQuestion[];
   courseId: string;
-  mode: QuizMode;
+  mode: LearningMode | 'starter';
+  clientAttemptId?: string;
+  source?: QuizSource;
+  ownerId?: string | null;
+  programme?: string | null;
+  isAdaptive?: boolean;
   startedAt: string;
   onFinish?: (results: QuizItemResult[], missed: QuizQuestion[]) => void;
 }) {
@@ -75,7 +81,9 @@ export function QuizRunner({
       mcqId: current.id,
       chosen: option,
       correct,
-      ms: Date.now() - questionStartedRef.current,
+      ms: Math.max(0, Date.now() - questionStartedRef.current),
+      dimensions: questionDimensions(current, programme),
+      answerSequence: 1,
     };
     if (!replay) setResults(prev => [...prev, result]);
   }
@@ -87,29 +95,25 @@ export function QuizRunner({
       const existing = await db.reviewDeck.get(current.id);
       await saveReviewCard(applyRating(existing ?? null, current.courseId, current.id, chosen === current.answerIndex ? rating : 0));
     } catch { setSaveError('Could not save a review card to this device.'); }
-    await advance();
+    const rated = results.map(item => item.mcqId === current.id ? { ...item, reviewRating: rating } : item);
+    if (!replay) setResults(rated);
+    await advance(rated);
     ratingInProgress.current = false;
   }
 
-  async function advance(): Promise<void> {
+  async function advance(rated: QuizItemResult[]): Promise<void> {
     if (index + 1 < active.length) {
       setChosen(null);
       setIndex(index + 1);
       return;
     }
     if (!replay) {
-      const correctCount = results.filter((r) => r.correct).length;
       await recordQuizAttempt({
-        courseId,
-        mode,
-        startedAt,
-        finishedAt: new Date().toISOString(),
-        total: questions.length,
-        correct: correctCount,
-        items: results,
-        profile: profile ?? undefined,
+        clientAttemptId, ownerId, courseId, programme, mode: mode === 'starter' ? 'practice' : mode, source, isAdaptive,
+        startedAt, finishedAt: new Date().toISOString(), total: questions.length,
+        correct: rated.filter(item => item.correct).length, items: rated, profile: profile ?? undefined,
       }).catch(() => setSaveError('Could not save this attempt to this device.'));
-      onFinish?.(results, missed);
+      onFinish?.(rated, missed);
     }
     setIndex(active.length);
   }
@@ -159,7 +163,7 @@ export function QuizRunner({
         {current.term ? <Badge variant="outline">{current.term}</Badge> : null}
         {current.starterNote ? <Badge variant="outline">Starter practice</Badge> : null}
         {replay ? <Badge variant="warning">Replay of misses</Badge> : null}
-        <span className="ml-auto text-sm text-muted-foreground tabular-nums">Question {index + 1} of {active.length}</span>
+        <ReportQuestion courseCode={current.courseId} questionId={current.id} number={index + 1} />
       </div>
       <Progress value={Math.round(((index + 1) / active.length) * 100)} aria-label="Quiz progress" />
       {current.tags ? <details className="text-sm text-muted-foreground"><summary>Paper assumptions · no calculator</summary>{standardAssumptions.join('. ')}.</details> : null}
