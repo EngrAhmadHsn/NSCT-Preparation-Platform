@@ -3,7 +3,7 @@ import type { ReviewCardRecord } from '@/lib/db/database';
 export type Rating = 0 | 1 | 2 | 3; // again, hard, good, easy
 
 export function nextIntervalDays(card: ReviewCardRecord | null, rating: Rating): number {
-  if (!card) return rating === 0 ? 0 : rating === 1 ? 1 : rating === 2 ? 3 : 7;
+  if (!card || card.intervalDays <= 0) return rating === 0 ? 0 : rating === 1 ? 1 : rating === 2 ? 3 : 7;
   if (rating === 0) return 0;
   if (rating === 1) return Math.max(1, Math.round(card.intervalDays * 1.2));
   if (rating === 2) return Math.max(1, Math.round(card.intervalDays * card.ease));

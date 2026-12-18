@@ -8,6 +8,7 @@ import {
   type ReviewCardRecord,
   type UsageRecord,
 } from './database';
+import { learningRecords } from './evidence';
 
 async function readProgress(courseId: string): Promise<ProgressRecord> {
   const existing = await db.progress.get(courseId);
@@ -57,7 +58,16 @@ export async function setLastOpened(courseId: string, sourceRef: string): Promis
 }
 
 export async function recordQuizAttempt(attempt: Omit<QuizAttemptRecord, 'id'>): Promise<number> {
-  return db.quizAttempts.add(attempt);
+  const row = { ...attempt, clientAttemptId: attempt.clientAttemptId ?? crypto.randomUUID() };
+  const records = learningRecords(row);
+  return db.transaction('rw', db.quizAttempts, db.learningAttempts, db.learningItems, async () => {
+    const id = await db.quizAttempts.add(row);
+    if (records) {
+      await db.learningAttempts.add(records.attempt);
+      await db.learningItems.bulkAdd(records.items);
+    }
+    return id;
+  });
 }
 
 export async function saveReviewCard(card: ReviewCardRecord): Promise<void> {
