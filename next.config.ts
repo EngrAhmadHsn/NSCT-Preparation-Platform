@@ -2,7 +2,7 @@ import type { NextConfig } from 'next';
 
 // GitHub Pages serves this project site from /NSCT-Preparation-Platform/.
 // Local `next dev`/`next build` without GITHUB_PAGES stays at the root.
-const basePath = process.env.GITHUB_PAGES ? '/NSCT-Preparation-Platform' : '';
+const basePath = process.env.GITHUB_PAGES === '1' ? '/NSCT-Preparation-Platform' : '';
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,

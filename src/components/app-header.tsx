@@ -4,6 +4,7 @@ import { useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { BookOpen, Menu, SlidersHorizontal, X } from 'lucide-react';
+import { AuthButton } from './AuthButton';
 
 const NAV = [
   { href: '/', label: 'Courses' },
@@ -14,7 +15,7 @@ const NAV = [
   { href: '/settings', label: 'Settings & data' },
 ] as const;
 
-export function AppHeader() {
+export function AppHeader({ programmes }: { programmes: string[] }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const menu = useRef<HTMLButtonElement>(null);
@@ -39,6 +40,7 @@ export function AppHeader() {
             </Link>;
           })}
         </nav>
+        <div className="shrink-0"><AuthButton programmes={programmes} /></div>
       </div>
     </header>
   );

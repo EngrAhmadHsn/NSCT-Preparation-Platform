@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from 'next';
+import { getFramework } from '@/lib/content/server';
 import { AppHeader } from '@/components/app-header';
+import { AuthProvider } from '@/components/AuthProvider';
 import { ThemeApplier } from '@/components/theme-applier';
 import { RouteFocus } from '@/components/route-focus';
 import './globals.css';
@@ -12,7 +14,7 @@ export const metadata: Metadata = {
     template: '%s · NSCT 2027 Prep',
   },
   description:
-    'Study for the 2027 National Skill Competency Test with course notes, verified practice questions and timed mocks. No account required. AI tools are optional.',
+    'Prepare for NSCT 2027 with course notes, adaptive practice and timed Mini and Full Mocks. Study as a guest or sign in for private practice sync and public mock rankings.',
   openGraph: {
     title: 'NSCT 2027 Prep',
     description:
@@ -43,13 +45,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body className="min-h-dvh bg-background text-foreground antialiased" suppressHydrationWarning>
-        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-card focus:px-3 focus:py-2 focus:text-sm">
-          Skip to main content
-        </a>
-        <ThemeApplier />
-        <RouteFocus />
-        <AppHeader />
-        {children}
+        <AuthProvider>
+          <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-card focus:px-3 focus:py-2 focus:text-sm">
+              Skip to main content
+          </a>
+          <ThemeApplier />
+          <RouteFocus />
+          <AppHeader programmes={getFramework().sectionII.programmes.map(({ name }) => name)} />
+            {children}
+        </AuthProvider>
       </body>
     </html>
   );
