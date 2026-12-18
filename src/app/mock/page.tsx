@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import { getFramework } from '@/lib/content/server';
 import { MockExam } from '@/components/mock/mock-exam';
 
@@ -11,9 +12,9 @@ export default function MockPage() {
       <header className="study-intro">
         <h1>Mock exam</h1>
         <p>Choose your programme, then sit a timed Part A paper. You can return to an unfinished sitting on this device; the clock keeps running.</p>
-        <p className="study-meta">2 hours · 75% Computing Core · 25% Domain Core</p>
+        <p className="study-meta">Mini-Mock · 20 minutes / Full Mock · 120 minutes</p>
       </header>
-      <MockExam programmes={programmes} />
+      <Suspense fallback={<p role="status">Checking for an unfinished mock…</p>}><MockExam programmes={programmes} /></Suspense>
     </main>
   );
 }

@@ -16,7 +16,7 @@ export function ProgrammePicker({ programmes }: { programmes: Array<{ name: stri
   return (
     <section className="grid gap-3 rounded-lg border border-border bg-card p-5" aria-labelledby="pick-h">
       <h2 id="pick-h" className="font-semibold">Your programme</h2>
-      <p className="text-sm text-muted-foreground">Used for Section II in mock exams. Saved on this device only.</p>
+      <p className="text-sm text-muted-foreground">Sets Section II for mocks on this device. Your programme appears with signed-in mock scores and is included in private practice sync if you opt in.</p>
       <div className="grid max-w-xl gap-1">
         <Label htmlFor="syllabus-programme">Programme (Section II paper)</Label>
         <select id="syllabus-programme" className="min-h-11 rounded-md border border-input bg-card px-2 text-base" value={current} onChange={(e) => pick(e.target.value)}>

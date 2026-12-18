@@ -2,18 +2,24 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import { useSearchParams } from 'next/navigation';
 import { Flag, Loader2, Timer } from 'lucide-react';
 import { MockProgrammeGate, type MockProgramme } from '@/components/mock/mock-gate';
 import { QuestionText } from '@/components/quiz/question-text';
 import { MockResult } from '@/components/mock/mock-result';
-import { Input } from '@/components/ui/input';
+import { useAuth } from '@/components/AuthProvider';
+import { AuthButton } from '@/components/AuthButton';
+import { ReportQuestion } from '@/components/FeedbackDrawer';
+import { notifyMockSaved } from '@/components/MockSync';
+import { trackEvent } from '@/lib/supabase';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db } from '@/lib/db/database';
 import { finishMock, saveMockChange, startMock } from '@/lib/db/mock';
 import { secondsRemaining, type MockChange, type MockDraft, type MockRun } from '@/lib/quiz/mock-draft';
-import { partA, standardAssumptions } from '@/lib/quiz/nsct-blueprint';
+import { mockModes, partA, standardAssumptions } from '@/lib/quiz/nsct-blueprint';
+import type { MockMode } from '@/lib/quiz/types';
 import { hasByok, useSettings } from '@/lib/settings/store';
 import { cn } from '@/lib/utils';
 
@@ -27,7 +33,9 @@ function formatClock(seconds: number): string {
 
 export function MockExam({ programmes }: { programmes: MockProgramme[] }) {
   const settings = useSettings();
-  const programme = programmes.find((p) => p.name === settings.examProfile.programme);
+  const queryMode = useSearchParams().get('mode');
+  const requestedMode = queryMode === 'full' || queryMode === 'mini_20' ? queryMode : null;
+  const programme = programmes.find(p => p.name === settings.examProfile.programme);
   const hasKey = hasByok(settings.byok);
   const draft = useLiveQuery(() => db.mockDrafts.get('part-a').then(row => row ?? null).catch(() => 'unavailable' as const), []);
   const [opened, setOpened] = useState<string | null>(null);
@@ -35,29 +43,31 @@ export function MockExam({ programmes }: { programmes: MockProgramme[] }) {
   if (draft === undefined) return <p role="status">Checking this device for an unfinished mock…</p>;
   if (draft === 'unavailable') return <p role="alert">Browser storage is unavailable. Allow site storage to start or resume a mock.</p>;
   if (draft?.finishedAt) return <MockResult key={draft.session.sessionNonce} draft={draft} />;
-  if (draft) return <MockRunner key={draft.session.sessionNonce} draft={draft} opened={opened === draft.session.sessionNonce} onResume={() => setOpened(draft.session.sessionNonce)} />;
+  if (draft) return <>
+    {requestedMode && requestedMode !== draft.mode && opened !== draft.session.sessionNonce && <p role="status">Finish the saved sitting first. Resume your {draft.mode === 'mini_20' ? 'Mini-Mock' : 'Full Mock'} below before starting a different mode.</p>}
+    <MockRunner key={draft.session.sessionNonce} draft={draft} opened={opened === draft.session.sessionNonce} onResume={() => setOpened(draft.session.sessionNonce)} />
+  </>;
 
   return (
     <>
       <MockProgrammeGate programmes={programmes} current={programme} />
-      <MockSetup key={programme?.name ?? ''} programme={programme?.name} hasKey={hasKey} onOpen={setOpened} />
+      <MockSetup key={requestedMode} initialMode={requestedMode ?? 'mini_20'} programme={programme?.name} hasKey={hasKey} onOpen={setOpened} />
     </>
   );
 }
 
-function MockSetup({ programme, hasKey, onOpen }: {
+function MockSetup({ initialMode, programme, hasKey, onOpen }: {
+  initialMode: MockMode;
   programme?: string;
   hasKey: boolean;
   onOpen: (nonce: string) => void;
 }) {
-  const [totalInput, setTotalInput] = useState(String(partA.defaultCount));
+  const { configured, user, profile, loading } = useAuth();
+  const accountId = configured && !loading && user && profile?.id === user.id ? user.id : null;
+  const [mode, setMode] = useState<MockMode>(initialMode);
   const [pending, setPending] = useState<MockSource | null>(null);
   const [error, setError] = useState<string | null>(null);
   const request = useRef<AbortController | null>(null);
-  const count = Number(totalInput);
-  const total = totalInput.trim() && Number.isFinite(count)
-    ? Math.max(partA.min, Math.min(partA.max, Math.round(count)))
-    : partA.defaultCount;
 
   useEffect(() => () => request.current?.abort(), []);
 
@@ -68,14 +78,15 @@ function MockSetup({ programme, hasKey, onOpen }: {
     setPending(source);
     setError(null);
     try {
-      const { generateMock, generateBankMock } = await import('@/lib/quiz/session');
+      const { generateModeMock, generateBankModeMock } = await import('@/lib/quiz/session');
       if (controller.signal.aborted) return;
       const session = source === 'ai'
-        ? await generateMock(programme, total, controller.signal)
-        : await generateBankMock(programme, total, controller.signal);
+        ? await generateModeMock(programme, mode, controller.signal)
+        : await generateBankModeMock(programme, mode, controller.signal);
       if (controller.signal.aborted) return;
+      await startMock({ session, source, programme, mode }, accountId, controller.signal);
+      void trackEvent('mock_started', { source });
       onOpen(session.sessionNonce);
-      await startMock({ session, source, programme });
     } catch (cause) {
       if (!controller.signal.aborted) setError(cause instanceof Error ? cause.message : 'Could not start this quiz. Please retry.');
     } finally {
@@ -94,28 +105,33 @@ function MockSetup({ programme, hasKey, onOpen }: {
 
   return (
     <section className="grid gap-3 rounded-lg border border-border bg-card p-5" aria-labelledby="mock-h">
-      <h2 id="mock-h" className="font-semibold">Part A setup · {partA.minutes} minutes</h2>
-      <p className="text-sm text-muted-foreground">
-        The official blueprint assigns {partA.sectionIShare * 100}% to the Computing Core and {partA.sectionIIShare * 100}% to Section II{programme ? ` (${programme})` : ''}. There is no negative marking; blank answers score as wrong.
-      </p>
-      <div className="grid gap-1 text-sm">
-        <label htmlFor="mock-total" className="font-medium">Questions ({partA.min}–{partA.max})</label>
-        <Input id="mock-total" type="number" inputMode="numeric" min={partA.min} max={partA.max} step={1} value={totalInput} disabled={pending !== null}
-          onChange={(e) => setTotalInput(e.target.value)} onBlur={() => setTotalInput(String(total))} className="w-28 tabular-nums" />
+      <h2 id="mock-h" className="font-semibold">Part A mock setup</h2>
+      <p className="text-sm text-muted-foreground">The official blueprint assigns {partA.sectionIShare * 100}% to Computing Core and {partA.sectionIIShare * 100}% to Section II{programme ? ` (${programme})` : ''}. Blank answers score as wrong.</p>
+      <div className="grid gap-2 sm:grid-cols-2" aria-label="Mock mode">
+        {(['mini_20', 'full'] as const).map(option => <button key={option} type="button" aria-pressed={mode === option} disabled={pending !== null} onClick={() => setMode(option)} className={cn('grid gap-1 rounded-lg border p-4 text-left', mode === option ? 'border-primary bg-primary/10' : 'border-border bg-card hover:bg-accent')}>
+          <span className="font-semibold">{option === 'mini_20' ? 'Mini-Mock' : 'Full Blueprint Mock'}</span>
+          <span className="text-sm text-muted-foreground">{mockModes[option].count} questions · {mockModes[option].minutes} minutes · {mockModes[option].coreCount}/{mockModes[option].domainCount} core/domain</span>
+        </button>)}
+      </div>
+      <div className="grid gap-2 rounded-md bg-muted p-3 text-sm" id="mock-publication">
+        {accountId ? <p><strong>Public leaderboard:</strong> Starting as {profile?.full_name} submits your score and paper summary when you finish. Your best score per mode can appear publicly with your profile, programme, source and fallback count. Questions and answers stay on this device. Mocks under 30 seconds stay local. Sign out before starting to keep your score private.</p> : <>
+          <p>This mock will stay on this device. Signing in later won’t publish it.</p>
+          {configured && !loading && !user && <div className="flex flex-wrap items-center gap-2"><AuthButton /> before starting to compete on the public leaderboard.</div>}
+        </>}
       </div>
       <div className="practice-paths">
         <div>
-          <h3>Past-paper practice</h3>
-          <p id="mock-bank-help">Answer unseen questions from the verified bank without a key. Some courses have fewer questions, so the drill may be shorter and is not scored against the blueprint.</p>
-          <Button className="justify-self-start" aria-describedby="mock-bank-help" onClick={() => void start('bank')} disabled={!programme || pending !== null}>
-            {pending === 'bank' ? <Loader2 className="animate-spin" aria-hidden /> : null} Start past-paper drill
+          <h3>Verified bank</h3>
+          <p id="mock-bank-help">Use unseen past-paper questions without a key. If a domain bank is sparse, the result records every Computing Core fallback.</p>
+          <Button className="justify-self-start" aria-describedby="mock-bank-help mock-publication" onClick={() => void start('bank')} disabled={!programme || pending !== null}>
+            {pending === 'bank' ? <Loader2 className="animate-spin" aria-hidden /> : null} Start {mode === 'mini_20' ? 'Mini-Mock' : 'Full Mock'} from bank
           </Button>
         </div>
         <div>
-          <h3>Blueprint mock</h3>
-          <p id="mock-ai-help">Generate a paper with the official course and skill weights. Passages and previously served questions go to your AI provider, sometimes in multiple requests. {!hasKey && <Link href="/settings#ai-tools" className="text-primary underline">Add a key in Settings.</Link>}</p>
-          <Button variant="outline" className="justify-self-start" aria-describedby="mock-ai-help" onClick={() => void start('ai')} disabled={!programme || !hasKey || pending !== null}>
-            {pending === 'ai' ? <Loader2 className="animate-spin" aria-hidden /> : null} Generate blueprint mock
+          <h3>AI blueprint paper</h3>
+          <p id="mock-ai-help">Generate the selected official composition from your own endpoint. {!hasKey && <Link href="/settings#ai-tools" className="text-primary underline">Add a key in Settings.</Link>}</p>
+          <Button variant="outline" className="justify-self-start" aria-describedby="mock-ai-help mock-publication" onClick={() => void start('ai')} disabled={!programme || !hasKey || pending !== null}>
+            {pending === 'ai' ? <Loader2 className="animate-spin" aria-hidden /> : null} Generate {mode === 'mini_20' ? 'Mini-Mock' : 'Full Mock'}
           </Button>
         </div>
       </div>
@@ -134,7 +150,7 @@ function MockRunner({ draft, opened, onResume }: { draft: MockDraft; opened: boo
   const { session: { questions, sessionNonce }, deadline, answers, flags } = draft;
   const [viewIndex, setViewIndex] = useState<number | null>(null);
   const index = viewIndex ?? draft.index;
-  const name = draft.source === 'ai' ? 'Blueprint mock' : 'Past-paper drill';
+  const name = `${draft.mode === 'mini_20' ? 'Mini-Mock' : 'Full Mock'} · ${draft.source === 'ai' ? 'AI blueprint' : 'Verified bank'}`;
   const [secondsLeft, setSecondsLeft] = useState<number | null>(null);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
   const [error, setError] = useState('');
@@ -145,8 +161,13 @@ function MockRunner({ draft, opened, onResume }: { draft: MockDraft; opened: boo
   const finish = useCallback(async () => {
     if (submitting.current) return;
     submitting.current = true;
-    try { await finishMock(sessionNonce); }
-    catch { setError('Could not save your score. Your saved answers are still on this device.'); }
+    try {
+      const saved = await finishMock(sessionNonce);
+      if (saved) {
+        void trackEvent('mock_completed', { source: saved.source });
+        if (saved.queued) notifyMockSaved(sessionNonce);
+      }
+    } catch { setError('Could not save your score. Your saved answers are still on this device.'); }
     finally { submitting.current = false; }
   }, [sessionNonce]);
 
@@ -218,8 +239,11 @@ function MockRunner({ draft, opened, onResume }: { draft: MockDraft; opened: boo
       {current ? (
         <div className="grid gap-4 rounded-lg border border-border bg-card p-5 lg:grid-cols-[minmax(0,1fr)_220px]">
           <fieldset>
-            <legend className="mb-1 text-sm font-medium text-muted-foreground">Question {index + 1} of {questions.length} · {current.courseId}</legend>
-            <p className="mb-3 font-medium leading-relaxed"><QuestionText text={current.stem} /></p>
+            <legend className="mb-1 text-sm font-medium text-muted-foreground">Question {index + 1} of {questions.length} · {current.courseId}{draft.composition.fallbackIds?.includes(current.id) && ' · Computing Core fallback'}</legend>
+            <div className="mb-3 flex items-start justify-between gap-2">
+              <p className="font-medium leading-relaxed"><QuestionText text={current.stem} /></p>
+              <ReportQuestion courseCode={current.courseId} questionId={current.id} number={index + 1} />
+            </div>
             <div className="grid gap-2">
               {current.options.map((option, i) => (
                 <button

@@ -19,7 +19,7 @@ export function MockProgrammeGate({ programmes, current }: { programmes: MockPro
   return (
     <section className="grid gap-2 rounded-lg border border-border bg-card p-4" aria-label="Section II programme">
       <div className="flex flex-wrap items-end gap-3">
-        <div className="grid gap-1">
+        <div className="grid min-w-0 gap-1">
           <Label htmlFor="mock-programme">Section II programme</Label>
           <select id="mock-programme" className="min-h-11 rounded-md border border-input bg-card px-2 text-base" value={current?.name ?? ''} onChange={(e) => pick(e.target.value)}>
             <option value="">Choose your programme…</option>

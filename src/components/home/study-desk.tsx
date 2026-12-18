@@ -15,7 +15,8 @@ export function StudyDesk({ starterId }: { starterId?: string }) {
       <ul className="desk-actions">
         {starterId && <li><Link href={`/courses/${starterId}#course-practice`}><Waypoints aria-hidden="true" /><span><strong>Starter practice</strong><small>Six questions · No key needed</small></span><ArrowUpRight aria-hidden="true" /></Link></li>}
         <li><Link href="/review"><BookMarked aria-hidden="true" /><span><strong>Review deck</strong><small>{due > 0 ? `${due} due today` : 'Nothing due today'}</small></span><ArrowUpRight aria-hidden="true" /></Link></li>
-        <li><Link href="/mock"><Timer aria-hidden="true" /><span><strong>Part A mock</strong><small>Timed multiple choice · 2 hours</small></span><ArrowUpRight aria-hidden="true" /></Link></li>
+        <li><Link href="/mock?mode=mini_20"><Timer aria-hidden="true" /><span><strong>Mini-Mock</strong><small>20 questions · 20 minutes</small></span><ArrowUpRight aria-hidden="true" /></Link></li>
+        <li><Link href="/mock?mode=full"><Timer aria-hidden="true" /><span><strong>Full blueprint mock</strong><small>60 questions · 120 minutes</small></span><ArrowUpRight aria-hidden="true" /></Link></li>
         <li><Link href="/part-b"><Feather aria-hidden="true" /><span><strong>Part B writing</strong><small>One prompt · 30 minutes</small></span><ArrowUpRight aria-hidden="true" /></Link></li>
       </ul>
       <div className="desk-programme">

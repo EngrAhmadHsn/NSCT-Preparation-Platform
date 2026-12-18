@@ -4,7 +4,6 @@ import { useRef, useState } from 'react';
 import Link from 'next/link';
 import { Download, Trash2, Upload } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 import { Label } from '@/components/ui/label';
 import { Switch } from '@/components/ui/switch';
 import { hasByok, useSettings, updateSettings } from '@/lib/settings/store';
@@ -108,9 +107,8 @@ export function SettingsPanel({ programmes }: { programmes: Array<{ name: string
       <section className="grid gap-3 rounded-lg border border-border bg-card p-5" aria-labelledby="data-h">
         <h2 id="data-h" className="font-semibold">Your data</h2>
         <p className="text-sm text-muted-foreground">
-          Progress, quiz history, review deck, chats and usage never leave this browser except in a backup file you export.
-          Unfinished Part A mocks stay on this device and are cleared when you import a backup or erase your data.
-          API keys are <strong>never</strong> included in backups. <Badge variant="outline" className="ml-1">Keys stay in localStorage only</Badge>
+          Guest mocks and all mock answers stay on this device. New signed-in mocks submit a score summary for the public leaderboard, with your name, avatar, programme and optional roll number. Change roll-number visibility in your profile. Practice uploads only after you choose private sync. Reports and basic usage events may be sent even as a guest.
+          Your AI provider receives the requests you make. Backups include study data and chats, but exclude API keys and mocks. Import keeps your device’s mocks and replaces other study data. Local import or erase does not delete remote records.
         </p>
         <div className="flex flex-wrap gap-2">
           <Button variant="outline" onClick={() => void doExport()} disabled={busy}><Download /> Export backup (no keys)</Button>
