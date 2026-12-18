@@ -7,4 +7,12 @@ export default defineConfig([
   ...nextTs,
   globalIgnores([".next/**","node_modules/**","public/**",".content-cache/**"]),
   { rules: { "react-hooks/exhaustive-deps": "warn" } },
+  {
+    files: ["src/**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}"],
+    rules: {
+      "no-eval": "error",
+      "no-implied-eval": "error",
+      "no-new-func": "error",
+    },
+  },
 ]);

@@ -7,7 +7,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "postbuild": "node scripts/normalize-export.mjs",
+    "postbuild": "node scripts/normalize-export.mjs && npm run verify:policies",
+    "verify:policies": "node scripts/verify-policies.mjs",
     "start": "next start",
     "lint": "eslint",
     "test:quiz": "node --test scripts/*.test.ts",

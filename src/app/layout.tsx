@@ -5,6 +5,7 @@ import { RouteFocus } from '@/components/route-focus';
 import './globals.css';
 
 export const metadata: Metadata = {
+  referrer: 'same-origin',
   metadataBase: new URL('https://engrahmadhsn.github.io/NSCT-Preparation-Platform/'),
   title: {
     default: 'NSCT 2027 Prep',
@@ -31,6 +32,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <meta
+          httpEquiv="Content-Security-Policy"
+          content="base-uri 'none'; object-src 'none'; form-action 'self'; script-src-attr 'none'"
+        />
         <script
           dangerouslySetInnerHTML={{
             __html: `(function(){try{var s=JSON.parse(localStorage.getItem('nsct-prep:settings:v1')||'{}');var t=s&&s.ui&&s.ui.theme;var dark=t==='dark'||((t!=='light')&&window.matchMedia('(prefers-color-scheme: dark)').matches);if(dark){document.documentElement.classList.add('dark')}if(s&&s.ui&&s.ui.reduceMotion){document.documentElement.classList.add('reduce-motion')}}catch(e){}})();`,
