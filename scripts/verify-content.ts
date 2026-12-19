@@ -1,7 +1,8 @@
 import fsp from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { Chunk, ContentManifest, CourseIndex, Mcq } from '../src/lib/content/types.ts';
+import { verifyReviewedBank } from './lib/reviewed-answers.ts';
+import type { BuildReport, Chunk, ContentManifest, CourseIndex, Mcq } from '../src/lib/content/types.ts';
 
 interface VerifyOptions {
   out: string;
@@ -53,7 +54,7 @@ async function main(): Promise<void> {
 
   const manifest = await readJson<ContentManifest>(path.join(options.out, 'manifest.json'));
   const framework = await readJson<Record<string, unknown>>(path.join(options.out, 'framework.json'));
-  await fsp.access(path.join(options.out, 'build-report.json'));
+  const report = await readJson<BuildReport>(path.join(options.out, 'build-report.json'));
 
   if (manifest.courseCount !== manifest.courses.length) fail('manifest courseCount does not match courses length');
 
@@ -119,12 +120,17 @@ async function main(): Promise<void> {
       if (!refs.has(chunk.sourceRef)) fail(`${id}: chunk ${chunk.id} references unknown source ${chunk.sourceRef}`);
     }
 
+    const reported = report.courses.find(course => course.courseId === id);
+    if (!reported || reported.mcqs !== mcqs.length || reported.mcqsWithAnswer !== index.counts.mcqsWithAnswer) {
+      fail(`${id}: build report counts differ from index`);
+    }
+    verifyReviewedBank(id, mcqs, fail);
     for (const mcq of mcqs) {
       if (mcq.options.length !== 4) fail(`${id}: mcq ${mcq.id} does not have 4 options`);
       if (new Set(mcq.options.map((option) => option.toLowerCase())).size !== 4) {
         fail(`${id}: mcq ${mcq.id} has duplicate options`);
       }
-      if (mcq.answerIndex !== null && (mcq.answerIndex < 0 || mcq.answerIndex > 3)) {
+      if (mcq.answerIndex !== null && (!Number.isInteger(mcq.answerIndex) || mcq.answerIndex < 0 || mcq.answerIndex > 3)) {
         fail(`${id}: mcq ${mcq.id} has out-of-range answerIndex`);
       }
       if ((mcq.answerIndex === null) !== (mcq.answerConfidence === 'unknown')) {
@@ -139,6 +145,7 @@ async function main(): Promise<void> {
 
   if (chunksTotal !== manifest.totals.chunks) fail('manifest chunk total mismatch');
   if (mcqsTotal !== manifest.totals.mcqs) fail('manifest mcq total mismatch');
+  if (answeredTotal !== report.totals.mcqsWithAnswer) fail('build report answered total mismatch');
   if (answeredTotal !== manifest.totals.mcqsWithAnswer) fail('manifest answered total mismatch');
 
   for (const url of urls) {

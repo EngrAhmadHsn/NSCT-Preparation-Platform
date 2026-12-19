@@ -1,14 +1,15 @@
 'use client';
 
 import { fetchChunks, fetchMcqs, shuffle, usableMcqs } from '../content/client';
+import { toQuestion } from './bank';
 import { generateQuestions } from './generate';
 import { loadExposures, presentQuestions } from './history';
-import { courseCatalogue, programmeCourses, type BlueprintCourse } from './appendix';
+import { courseCatalogue, programmeCourses } from './appendix';
 import { SeenStems } from './novelty';
 import { selectPractice, type AdaptiveProfile } from './adaptive';
 import { chapterPlan, drawBankPaper, mockPlan, modeMockPlan, type Slot } from './plan';
 import { mockModes } from './nsct-blueprint';
-import type { MockComposition, MockMode, QuizQuestion } from './types';
+import type { MockComposition, MockMode } from './types';
 
 async function generate(
   plan: Slot[],
@@ -54,21 +55,6 @@ export function generateModeMock(programme: string, mode: MockMode = 'full', sig
 
 export function generateChapter(courseId: string, sourceRef: string | null, level: string, signal?: AbortSignal, guidance?: string) {
   return generate(chapterPlan(courseId, level), sourceRef, 'quiz', signal, { guidance });
-}
-
-function toQuestion(course: BlueprintCourse, item: Awaited<ReturnType<typeof fetchMcqs>>[number]): QuizQuestion {
-  return {
-    id: item.id,
-    courseId: course.courseId,
-    courseName: course.courseName,
-    section: course.section,
-    stem: item.stem,
-    options: item.options,
-    answerIndex: item.answerIndex!,
-    term: item.term,
-    tags: item.tags,
-    explanation: item.explanation,
-  };
 }
 
 export async function generateBankPractice(courseId: string, signal?: AbortSignal, profile?: AdaptiveProfile, programme: string | null = null) {

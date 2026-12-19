@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-12T21:27:24.115Z",
-  "durationMs": 5087,
+  "generatedAt": "2026-12-18T19:09:50.354Z",
+  "durationMs": 4405,
   "extractor": "pdftotext",
   "courses": [
     {
       "courseId": "CORE01",
       "chunks": 2601,
       "mcqs": 141,
-      "mcqsWithAnswer": 32,
+      "mcqsWithAnswer": 17,
       "unparsedPdfs": [
         "courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/CS201_MIDTERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS201_Programming_Fundamentals/supplements/midterm/past-papers/CS201_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
@@ -23,7 +23,7 @@
       "courseId": "CORE02",
       "chunks": 1422,
       "mcqs": 403,
-      "mcqsWithAnswer": 78,
+      "mcqsWithAnswer": 54,
       "unparsedPdfs": [
         "courses/CS304_Object_Oriented_Programming/supplements/midterm/past-papers/CS304_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS304_Object_Oriented_Programming/supplements/midterm/past-papers/CS304_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
@@ -40,7 +40,7 @@
       "courseId": "CORE03",
       "chunks": 1836,
       "mcqs": 587,
-      "mcqsWithAnswer": 198,
+      "mcqsWithAnswer": 136,
       "unparsedPdfs": [
         "courses/CS403_Database_Systems/supplements/midterm/past-papers/CS403_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS403_Database_Systems/supplements/midterm/past-papers/CS403_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
@@ -55,7 +55,7 @@
       "courseId": "CORE04",
       "chunks": 2604,
       "mcqs": 156,
-      "mcqsWithAnswer": 78,
+      "mcqsWithAnswer": 52,
       "unparsedPdfs": [
         "courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS301_Data_Structures/supplements/midterm/past-papers/CS301_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
@@ -73,7 +73,7 @@
       "courseId": "CORE05",
       "chunks": 3191,
       "mcqs": 69,
-      "mcqsWithAnswer": 8,
+      "mcqsWithAnswer": 5,
       "unparsedPdfs": [
         "courses/CS205_Information_Security/supplements/midterm/past-papers/CS205_MIDTERM_CURRENT_PAPER_OBJECTIVE_2023_SOLVED_BY_PRINCE_ALVI.pdf",
         "courses/CS205_Information_Security/supplements/midterm/past-papers/Cs205_Abrivation_M_QASIM.pdf",
@@ -91,7 +91,7 @@
       "courseId": "CORE06",
       "chunks": 562,
       "mcqs": 401,
-      "mcqsWithAnswer": 160,
+      "mcqsWithAnswer": 109,
       "unparsedPdfs": [
         "courses/CS607_Artificial_Intelligence/supplements/midterm/past-papers/CS607_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS607_Artificial_Intelligence/supplements/midterm/past-papers/CS607_MIDTERM_CURRENT_PAPERS_FALL_2023_SOLVED_BY_PRINCE_ALVI.pdf",
@@ -111,7 +111,7 @@
       "courseId": "CORE07",
       "chunks": 1070,
       "mcqs": 530,
-      "mcqsWithAnswer": 358,
+      "mcqsWithAnswer": 258,
       "unparsedPdfs": [
         "courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_MIDTERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS610_Computer_Networks/supplements/midterm/past-papers/CS610_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
@@ -132,7 +132,7 @@
       "courseId": "CORE08",
       "chunks": 1529,
       "mcqs": 1039,
-      "mcqsWithAnswer": 543,
+      "mcqsWithAnswer": 409,
       "unparsedPdfs": [
         "courses/CS504_Software_Engineering/supplements/midterm/past-papers/CS504_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS504_Software_Engineering/supplements/midterm/past-papers/CS504_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
@@ -149,7 +149,7 @@
       "courseId": "CORE09",
       "chunks": 917,
       "mcqs": 637,
-      "mcqsWithAnswer": 191,
+      "mcqsWithAnswer": 172,
       "unparsedPdfs": [
         "courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_CURRENT_PAPER_SUBJECTIVE_2023_SOLVED_BY_PRINCE_ALVI.pdf",
         "courses/CS604_Operating_Systems/supplements/midterm/past-papers/CS604_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
@@ -171,7 +171,7 @@
       "courseId": "CORE10",
       "chunks": 790,
       "mcqs": 1941,
-      "mcqsWithAnswer": 837,
+      "mcqsWithAnswer": 639,
       "unparsedPdfs": [
         "courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS502_Analysis_Of_Algorithms/supplements/midterm/past-papers/CS502_MIDTERM_FILE_10_SOLVED_BY_TEAM_HADI.pdf",
@@ -242,7 +242,7 @@
       "courseId": "BI03",
       "chunks": 664,
       "mcqs": 10,
-      "mcqsWithAnswer": 1,
+      "mcqsWithAnswer": 0,
       "unparsedPdfs": [
         "courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/past-papers/bio_301_past_solved_paper_mid_term.pdf",
         "courses/BIO301_Fundamentals_Of_Genetics/supplements/midterm/quizzes-mcqs/BIO301_Quiz_1_Fall_21_22.pdf",
@@ -272,7 +272,7 @@
       "courseId": "CE01",
       "chunks": 3079,
       "mcqs": 491,
-      "mcqsWithAnswer": 67,
+      "mcqsWithAnswer": 49,
       "unparsedPdfs": [
         "courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS302_Digital_Logic_Design/supplements/final-term/past-papers/CS302_FINAL_TERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
@@ -289,7 +289,7 @@
       "courseId": "CE02",
       "chunks": 1005,
       "mcqs": 572,
-      "mcqsWithAnswer": 285,
+      "mcqsWithAnswer": 246,
       "unparsedPdfs": [
         "courses/CS401_Computer_Architecture_CE02/supplements/midterm/quizzes-mcqs/CS401_Quiz_1_Solution_Spring_2020_by_Sohail_Zubair.pdf",
         "courses/CS401_Computer_Architecture_CE02/supplements/midterm/short-notes/CS401_Short_Notes_Ch_3_1.pdf",
@@ -318,7 +318,7 @@
       "courseId": "CS01",
       "chunks": 1137,
       "mcqs": 251,
-      "mcqsWithAnswer": 148,
+      "mcqsWithAnswer": 97,
       "unparsedPdfs": [
         "courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/past-papers/CS402_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS402_Theory_Of_Automata_Formal_Languages/supplements/midterm/past-papers/CS402_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
@@ -331,7 +331,7 @@
       "courseId": "CS02",
       "chunks": 2305,
       "mcqs": 650,
-      "mcqsWithAnswer": 237,
+      "mcqsWithAnswer": 215,
       "unparsedPdfs": [
         "courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI_2.pdf",
         "courses/CS401_Computer_Architecture/supplements/midterm/past-papers/CS401_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
@@ -370,7 +370,7 @@
       "courseId": "CY01",
       "chunks": 3430,
       "mcqs": 236,
-      "mcqsWithAnswer": 178,
+      "mcqsWithAnswer": 159,
       "unparsedPdfs": [],
       "rejectedMcqBlocks": 14
     },
@@ -418,7 +418,7 @@
       "courseId": "ISY01",
       "chunks": 1411,
       "mcqs": 406,
-      "mcqsWithAnswer": 143,
+      "mcqsWithAnswer": 118,
       "unparsedPdfs": [
         "courses/CS507_System_Analysis/supplements/midterm/past-papers/CS507_MIDTERM_FILE_3_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS507_System_Analysis/supplements/midterm/past-papers/CS507_MIDTERM_FILE_4_SOLVED_BY_TEAM_HADI.pdf",
@@ -450,7 +450,7 @@
       "courseId": "IT01",
       "chunks": 1379,
       "mcqs": 361,
-      "mcqsWithAnswer": 131,
+      "mcqsWithAnswer": 109,
       "unparsedPdfs": [
         "courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_MIDTERM_FILE_1_SOLVED_BY_TEAM_HADI.pdf",
         "courses/CS506_Web_Technologies/supplements/midterm/past-papers/CS506_MIDTERM_FILE_2_SOLVED_BY_TEAM_HADI.pdf",
@@ -527,7 +527,7 @@
       "courseId": "SE02",
       "chunks": 296,
       "mcqs": 259,
-      "mcqsWithAnswer": 229,
+      "mcqsWithAnswer": 206,
       "unparsedPdfs": [
         "courses/CS611_Software_Quality_Engineering/supplements/final-term/past-papers/CS611_Final_Software_Quality_Engineering_By_Black_Vigo.pdf",
         "courses/CS611_Software_Quality_Engineering/supplements/midterm/short-notes/CS611Mid_term_notes_by_SabahatSaad.pdf"
@@ -548,7 +548,7 @@
     "pdfsWithoutText": 199,
     "mcqBlocksSeen": 25479,
     "mcqsKept": 9241,
-    "mcqsWithAnswer": 3904,
+    "mcqsWithAnswer": 3052,
     "mcqBlocksRejected": 16238
   }
 }

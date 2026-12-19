@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:27:24.115Z",
+  "generatedAt": "2026-12-18T19:09:50.354Z",
   "sourceRepo": "EngrAhmadHsn/NSCT-Course-Content",
   "rawBaseUrl": "https://raw.githubusercontent.com/EngrAhmadHsn/NSCT-Course-Content/main/",
   "courseCount": 40,
@@ -8,7 +8,7 @@
     "notes": 217,
     "supplements": 942,
     "mcqs": 9241,
-    "mcqsWithAnswer": 3904,
+    "mcqsWithAnswer": 3052,
     "chunks": 36950,
     "bytes": 3113375639
   },
@@ -27,7 +27,7 @@
         "notes": 5,
         "supplements": 60,
         "mcqs": 141,
-        "mcqsWithAnswer": 32,
+        "mcqsWithAnswer": 17,
         "chunks": 2601
       }
     },
@@ -45,7 +45,7 @@
         "notes": 3,
         "supplements": 58,
         "mcqs": 403,
-        "mcqsWithAnswer": 78,
+        "mcqsWithAnswer": 54,
         "chunks": 1422
       }
     },
@@ -63,7 +63,7 @@
         "notes": 2,
         "supplements": 59,
         "mcqs": 587,
-        "mcqsWithAnswer": 198,
+        "mcqsWithAnswer": 136,
         "chunks": 1836
       }
     },
@@ -81,7 +81,7 @@
         "notes": 12,
         "supplements": 60,
         "mcqs": 156,
-        "mcqsWithAnswer": 78,
+        "mcqsWithAnswer": 52,
         "chunks": 2604
       }
     },
@@ -99,7 +99,7 @@
         "notes": 3,
         "supplements": 34,
         "mcqs": 69,
-        "mcqsWithAnswer": 8,
+        "mcqsWithAnswer": 5,
         "chunks": 3191
       }
     },
@@ -117,7 +117,7 @@
         "notes": 2,
         "supplements": 36,
         "mcqs": 401,
-        "mcqsWithAnswer": 160,
+        "mcqsWithAnswer": 109,
         "chunks": 562
       }
     },
@@ -135,7 +135,7 @@
         "notes": 4,
         "supplements": 52,
         "mcqs": 530,
-        "mcqsWithAnswer": 358,
+        "mcqsWithAnswer": 258,
         "chunks": 1070
       }
     },
@@ -153,7 +153,7 @@
         "notes": 2,
         "supplements": 52,
         "mcqs": 1039,
-        "mcqsWithAnswer": 543,
+        "mcqsWithAnswer": 409,
         "chunks": 1529
       }
     },
@@ -171,7 +171,7 @@
         "notes": 2,
         "supplements": 51,
         "mcqs": 637,
-        "mcqsWithAnswer": 191,
+        "mcqsWithAnswer": 172,
         "chunks": 917
       }
     },
@@ -189,7 +189,7 @@
         "notes": 3,
         "supplements": 81,
         "mcqs": 1941,
-        "mcqsWithAnswer": 837,
+        "mcqsWithAnswer": 639,
         "chunks": 790
       }
     },
@@ -297,7 +297,7 @@
         "notes": 3,
         "supplements": 43,
         "mcqs": 10,
-        "mcqsWithAnswer": 1,
+        "mcqsWithAnswer": 0,
         "chunks": 664
       }
     },
@@ -315,7 +315,7 @@
         "notes": 3,
         "supplements": 59,
         "mcqs": 491,
-        "mcqsWithAnswer": 67,
+        "mcqsWithAnswer": 49,
         "chunks": 3079
       }
     },
@@ -333,7 +333,7 @@
         "notes": 15,
         "supplements": 36,
         "mcqs": 572,
-        "mcqsWithAnswer": 285,
+        "mcqsWithAnswer": 246,
         "chunks": 1005
       }
     },
@@ -369,7 +369,7 @@
         "notes": 4,
         "supplements": 42,
         "mcqs": 251,
-        "mcqsWithAnswer": 148,
+        "mcqsWithAnswer": 97,
         "chunks": 1137
       }
     },
@@ -387,7 +387,7 @@
         "notes": 15,
         "supplements": 67,
         "mcqs": 650,
-        "mcqsWithAnswer": 237,
+        "mcqsWithAnswer": 215,
         "chunks": 2305
       }
     },
@@ -423,7 +423,7 @@
         "notes": 5,
         "supplements": 2,
         "mcqs": 236,
-        "mcqsWithAnswer": 178,
+        "mcqsWithAnswer": 159,
         "chunks": 3430
       }
     },
@@ -531,7 +531,7 @@
         "notes": 1,
         "supplements": 50,
         "mcqs": 406,
-        "mcqsWithAnswer": 143,
+        "mcqsWithAnswer": 118,
         "chunks": 1411
       }
     },
@@ -585,7 +585,7 @@
         "notes": 6,
         "supplements": 54,
         "mcqs": 361,
-        "mcqsWithAnswer": 131,
+        "mcqsWithAnswer": 109,
         "chunks": 1379
       }
     },
@@ -711,7 +711,7 @@
         "notes": 4,
         "supplements": 6,
         "mcqs": 259,
-        "mcqsWithAnswer": 229,
+        "mcqsWithAnswer": 206,
         "chunks": 296
       }
     },

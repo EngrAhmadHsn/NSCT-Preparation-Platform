@@ -6,7 +6,6 @@ import { BookMarked, Loader2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { useReviewQueue } from '@/lib/db/queries';
-import { fetchMcqs, usableMcqs } from '@/lib/content/client';
 import { db } from '@/lib/db/database';
 import { shuffleAnswers } from '@/lib/quiz/shuffle';
 import type { QuizQuestion } from '@/lib/quiz/types';
@@ -23,19 +22,10 @@ export function ReviewPanel({ courseId }: { courseId: string | null }) {
     setError(null);
     try {
       const stored = await db.exposures.where('question.id').anyOf(due.map(c => c.mcqId)).toArray();
-      const byId = new Map(stored.map(r => [r.question.id, r.question]));
-      const legacy = new Set(due.filter(c => !byId.has(c.mcqId)).map(c => c.courseId));
-      const catalogue = legacy.size ? (await import('@/lib/quiz/appendix')).courseCatalogue : [];
-      await Promise.all([...legacy].map(async cid => {
-        const course = catalogue.find(c => c.courseId === cid);
-        if (!course) return;
-        for (const m of usableMcqs(await fetchMcqs(cid))) {
-          if (m.answerIndex !== null && !byId.has(m.id)) byId.set(m.id, { ...m, courseId: cid, courseName: course.courseName, section: course.section, answerIndex: m.answerIndex });
-        }
-      }));
-      const questions = due.flatMap(card => byId.get(card.mcqId) ?? []);
+      const { resolveReviewQuestions } = await import('@/lib/quiz/bank');
+      const questions = await resolveReviewQuestions(due, stored.map(row => row.question));
       if (questions.length === 0) {
-        setError('These older review cards have no saved question text and are no longer in the verified bank.');
+        setError('None of these cards have a current reviewed question. Try a new practice session.');
         return;
       }
       setSession({ questions: shuffleAnswers(questions), startedAt: new Date().toISOString() });

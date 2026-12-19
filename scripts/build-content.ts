@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chunkMarkdown, chunkPageText, chunkPlainText } from './lib/chunk.ts';
 import { parseMcqsFromPages } from './lib/mcq.ts';
+import { applyReview } from './lib/reviewed-answers.ts';
 import { detectExtractor, extractPages, mapPool } from './lib/pdf-text.ts';
 import type {
   BuildReport,
@@ -413,7 +414,7 @@ async function buildCourse(
     });
     mcqBlocksSeen += parsed.blocksSeen;
     rejectedMcqBlocks += parsed.rejected;
-    mcqs.push(...parsed.items);
+    mcqs.push(...parsed.items.map(applyReview));
   }
 
   chunkPlainText(syllabusText(course)).forEach((chunk, chunkIndex) => {

@@ -6,7 +6,7 @@ export type SupplementCategory = 'quizzes-mcqs' | 'short-notes' | 'past-papers' 
 
 export type SourceType = 'chapter' | 'handout' | 'note' | 'supplement' | 'syllabus';
 
-export type AnswerConfidence = 'marker' | 'answer-key' | 'page-ref' | 'unknown';
+export type AnswerConfidence = 'reviewed' | 'marker' | 'answer-key' | 'page-ref' | 'unknown';
 
 export interface CourseClosingOutcome {
   id: string;
